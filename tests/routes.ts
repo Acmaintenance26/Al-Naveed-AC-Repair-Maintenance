@@ -31,6 +31,16 @@ export const AREAS = [
   "dubai-hills-estate",
   "arabian-ranches",
   "international-city",
+  "al-qusais",
+  "dubai-silicon-oasis",
+  "discovery-gardens",
+  "al-furjan",
+  "dubai-sports-city",
+  "motor-city",
+  "the-springs",
+  "the-greens",
+  "dubai-investments-park",
+  "al-warqa",
 ];
 
 /** Still status: "draft" in src/content/posts.ts — hidden, noindex, awaiting approval. */

@@ -19,6 +19,16 @@ import { jumeirah } from "./area-pages/jumeirah";
 import { jvc } from "./area-pages/jvc";
 import { naif } from "./area-pages/naif";
 import { palmJumeirah } from "./area-pages/palm-jumeirah";
+import { alQusais } from "./area-pages/al-qusais";
+import { dubaiSiliconOasis } from "./area-pages/dubai-silicon-oasis";
+import { discoveryGardens } from "./area-pages/discovery-gardens";
+import { alFurjan } from "./area-pages/al-furjan";
+import { dubaiSportsCity } from "./area-pages/dubai-sports-city";
+import { motorCity } from "./area-pages/motor-city";
+import { theSprings } from "./area-pages/the-springs";
+import { theGreens } from "./area-pages/the-greens";
+import { dubaiInvestmentsPark } from "./area-pages/dubai-investments-park";
+import { alWarqa } from "./area-pages/al-warqa";
 
 /**
  * Drawn landmark scenes available for area pages (see AreaScenes.tsx).
@@ -101,6 +111,16 @@ export const areas: Area[] = [
   dubaiHillsEstate,
   arabianRanches,
   internationalCity,
+  alQusais,
+  dubaiSiliconOasis,
+  discoveryGardens,
+  alFurjan,
+  dubaiSportsCity,
+  motorCity,
+  theSprings,
+  theGreens,
+  dubaiInvestmentsPark,
+  alWarqa,
 ];
 
 /** Shown first on the homepage and in the menu. */
