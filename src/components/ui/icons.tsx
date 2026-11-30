@@ -37,7 +37,7 @@ export function Stars({ rating, size = 18, className = "" }: { rating: number; s
     <span className={`relative inline-block align-middle ${className}`} style={{ width: size * 5, height: size }}>
       <span className="absolute inset-0">{row("#C9D3DF")}</span>
       <span className="absolute inset-0 overflow-hidden" style={{ width: `${pct}%` }}>
-        {row("#F5B301")}
+        {row("#C5A46D")}
       </span>
     </span>
   );

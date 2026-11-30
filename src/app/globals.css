@@ -2,20 +2,20 @@
 
 /* Design tokens. Documented in DESIGN-SYSTEM.md. */
 @theme {
-  --color-navy: #101c2c;
-  --color-navy-800: #172639;
-  --color-navy-700: #22344b;
-  --color-blue: #1769aa;
-  --color-blue-700: #11517f;
-  --color-sky: #35a8e8;
-  --color-sky-200: #a9d9f5;
-  --color-mist: #f5f8fc;
+  --color-navy: #0b1426;
+  --color-navy-800: #121e33;
+  --color-navy-700: #1d2c45;
+  --color-blue: #163b63;
+  --color-blue-700: #102c4a;
+  --color-sky: #38a6d9;
+  --color-sky-200: #a5d7ee;
+  --color-mist: #f5f7fa;
   --color-ink: #273449;
   --color-slate: #55647a;
-  --color-line: #dce4ee;
+  --color-line: #dce5ef;
   --color-whatsapp: #25d366;
   --color-danger: #b42318;
-  --color-success: #0b6b46;
+  --color-success: #079b70;
 
   --font-sans: var(--font-manrope), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 
@@ -177,7 +177,7 @@
     text-decoration: underline;
     text-decoration-thickness: 1px;
     text-underline-offset: 0.22em;
-    text-decoration-color: rgb(23 105 170 / 0.35);
+    text-decoration-color: rgb(22 59 99 / 0.35);
     transition: text-decoration-color 0.15s;
   }
 
@@ -187,7 +187,7 @@
 
   .on-dark .link {
     color: var(--color-sky);
-    text-decoration-color: rgb(53 168 232 / 0.4);
+    text-decoration-color: rgb(56 166 217 / 0.4);
   }
 
   /* Form controls */
@@ -218,7 +218,7 @@
   .field:focus-visible {
     outline: none;
     border-color: var(--color-blue);
-    box-shadow: 0 0 0 3px rgb(53 168 232 / 0.3);
+    box-shadow: 0 0 0 3px rgb(56 166 217 / 0.3);
   }
 
   .field[aria-invalid="true"] {
