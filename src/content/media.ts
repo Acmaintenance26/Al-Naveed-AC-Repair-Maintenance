@@ -22,8 +22,7 @@ export type Photo = {
   name?: string;
 };
 
-export type MediaSlot =
-  "hero" | "residential" | "commercial" | "about" | "technician";
+export type MediaSlot = "hero" | "residential" | "commercial" | "about" | "technician";
 
 export const media: Record<MediaSlot, Photo | null> = {
   // The hero keeps the drawn cooling scene.
@@ -160,6 +159,70 @@ export const postPhotos: Record<string, Photo> = {
  * if the licence requires one.
  */
 export const areaPhotos: Record<string, Photo> = {
+  "al-furjan": {
+    src: "/images/areas/al-furjan.jpg",
+    alt: "Cream villas with arched windows and tiled roofs behind flowering bougainvillea beds in Al Furjan",
+    width: 1600,
+    height: 900,
+    name: "Al Furjan",
+    caption: "Villas and flowering gardens in Al Furjan.",
+  },
+  "dubai-investments-park": {
+    src: "/images/areas/dubai-investments-park.jpg",
+    alt: "Low-rise apartment buildings with balconies along a cobbled street in Green Community, Dubai Investments Park",
+    width: 1600,
+    height: 1067,
+    name: "Dubai Investments Park",
+    caption: "Apartment buildings along a quiet street in Dubai Investments Park.",
+  },
+  "discovery-gardens": {
+    src: "/images/areas/discovery-gardens.jpg",
+    alt: "Colourful Mediterranean-style apartment buildings around a courtyard with date palms in Discovery Gardens",
+    width: 1200,
+    height: 900,
+    name: "Discovery Gardens",
+    caption: "Colourful apartment buildings around a courtyard in Discovery Gardens.",
+  },
+  "al-warqa": {
+    src: "/images/areas/al-warqa.jpg",
+    alt: "Rows of mid-rise apartment buildings beside a paved promenade with flower beds and trees in Al Warqa",
+    width: 1504,
+    height: 1000,
+    name: "Al Warqa",
+    caption: "A paved promenade beside apartment buildings in Al Warqa.",
+  },
+  "the-greens": {
+    src: "/images/areas/the-greens.jpg",
+    alt: "Apartment towers and low-rise buildings reflected in a calm canal with palm trees in The Greens and The Views",
+    width: 1600,
+    height: 1199,
+    name: "The Greens",
+    caption: "A canal between apartment buildings in The Greens and The Views.",
+  },
+  "the-springs": {
+    src: "/images/areas/the-springs.jpg",
+    alt: "Row of peach-coloured townhouses beside a lake at sunset in The Springs",
+    width: 1000,
+    height: 660,
+    name: "The Springs",
+    caption: "Townhouses beside a lake in The Springs.",
+  },
+  "motor-city": {
+    src: "/images/areas/motor-city.jpg",
+    alt: "Yellow Mediterranean-style townhouses along a wide street with street lamps in Motor City",
+    width: 1536,
+    height: 1024,
+    name: "Motor City",
+    caption: "A street of townhouses in Motor City.",
+  },
+  "al-qusais": {
+    src: "/images/areas/al-qusais.jpg",
+    alt: "Aerial view of rows of warehouse units and roads with the Dubai skyline in the distance near Al Qusais",
+    width: 1589,
+    height: 1000,
+    name: "Al Qusais",
+    caption: "Warehouse units and roads in the Al Qusais area.",
+  },
   "international-city": {
     src: "/images/areas/international-city.jpg",
     alt: "Low-rise apartment clusters around a roundabout garden in International City",
@@ -200,7 +263,7 @@ export const areaPhotos: Record<string, Photo> = {
     name: "Barsha Heights",
     caption: "Towers around a roundabout in Barsha Heights.",
   },
-  "satwa": {
+  satwa: {
     src: "/images/areas/satwa.jpg",
     alt: "Satwa Street with orange and yellow bunting hung across the road above shops and traffic",
     width: 1600,
@@ -224,7 +287,7 @@ export const areaPhotos: Record<string, Photo> = {
     name: "Bur Dubai",
     caption: "A heritage lane with a wind tower in old Bur Dubai.",
   },
-  "karama": {
+  karama: {
     src: "/images/areas/karama.jpg",
     alt: "Al Karama street with a road sign, low-rise apartment blocks and ground-floor shops",
     width: 1600,
@@ -232,7 +295,7 @@ export const areaPhotos: Record<string, Photo> = {
     name: "Karama",
     caption: "A street in Karama, with low-rise blocks and shops at street level.",
   },
-  "mirdif": {
+  mirdif: {
     src: "/images/areas/mirdif.jpg",
     alt: "Quiet street of two-storey villas with terracotta roofs and gardens in Mirdif",
     width: 1440,
@@ -245,8 +308,7 @@ export const areaPhotos: Record<string, Photo> = {
     alt: "Towers along the Dubai Canal in Business Bay, with Burj Khalifa rising in the distance",
     width: 1200,
     height: 803,
-    caption:
-      "Business Bay towers along the Dubai Canal, with Burj Khalifa in the distance.",
+    caption: "Business Bay towers along the Dubai Canal, with Burj Khalifa in the distance.",
   },
   naif: {
     src: "/images/areas/naif.jpg",
@@ -254,8 +316,7 @@ export const areaPhotos: Record<string, Photo> = {
     width: 1280,
     height: 720,
     name: "Naif Market",
-    caption:
-      "The Naif Market entrance, one of the best-known buildings in Naif.",
+    caption: "The Naif Market entrance, one of the best-known buildings in Naif.",
   },
   "palm-jumeirah": {
     src: "/images/areas/palm-jumeirah.jpg",
@@ -263,8 +324,7 @@ export const areaPhotos: Record<string, Photo> = {
     width: 820,
     height: 497,
     name: "Palm Jumeirah",
-    caption:
-      "Aerial view of the island: the trunk, the fronds and the crescent.",
+    caption: "Aerial view of the island: the trunk, the fronds and the crescent.",
   },
   jumeirah: {
     src: "/images/areas/jumeirah.jpg",
@@ -292,8 +352,7 @@ export const areaPhotos: Record<string, Photo> = {
     alt: "Aerial view of the circular park and ring of white villas in Jumeirah Village Circle, with towers behind",
     width: 960,
     height: 640,
-    caption:
-      "Aerial view of a circle of villas around a park in Jumeirah Village Circle.",
+    caption: "Aerial view of a circle of villas around a park in Jumeirah Village Circle.",
   },
   deira: {
     src: "/images/areas/deira.jpg",
