@@ -87,7 +87,7 @@ Until one is published, the Guides link does not appear in the navigation and `/
 
 ## 6. Area page facts worth a second look
 
-The area pages describe the buildings and cooling systems typical of each district, hedged with "many" and "often". Cooling arrangements for Dubai Hills Estate, Arabian Ranches and International City were not confirmed, so the pages tell readers to check with building or community management. The ten Step 5 areas, and any earlier area without a supplied photo, use drawn illustrations until real photos are supplied. The Dubai Sports City photo is AI-generated and should be replaced with a real one. They were written from general knowledge of Dubai, not from your job records. Two things to check in particular:
+The area pages describe the buildings and cooling systems typical of each district, hedged with "many" and "often". Cooling arrangements for Dubai Hills Estate, Arabian Ranches and International City were not confirmed, so the pages tell readers to check with building or community management. Al Garhoud, Oud Metha and Dubai Production City still use drawn illustrations until their photos are matched. The Dubai Sports City photo is AI-generated and should be replaced with a real one. They were written from general knowledge of Dubai, not from your job records. Two things to check in particular:
 
 - Which towers and communities you actually visit in each area
 - Whether building management rules (work permits, contractor registration) are described the way your team experiences them
