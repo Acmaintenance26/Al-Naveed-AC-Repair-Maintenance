@@ -159,6 +159,14 @@ export const postPhotos: Record<string, Photo> = {
  * if the licence requires one.
  */
 export const areaPhotos: Record<string, Photo> = {
+  "dubai-sports-city": {
+    src: "/images/areas/dubai-sports-city.jpg",
+    alt: "Aerial view at dusk of stadiums and apartment towers in Dubai Sports City",
+    width: 1024,
+    height: 1024,
+    name: "Dubai Sports City",
+    caption: "Stadiums and apartment towers in Dubai Sports City.",
+  },
   "al-furjan": {
     src: "/images/areas/al-furjan.jpg",
     alt: "Cream villas with arched windows and tiled roofs behind flowering bougainvillea beds in Al Furjan",
