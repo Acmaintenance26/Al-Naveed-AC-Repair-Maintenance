@@ -29,6 +29,16 @@ import { theSprings } from "./area-pages/the-springs";
 import { theGreens } from "./area-pages/the-greens";
 import { dubaiInvestmentsPark } from "./area-pages/dubai-investments-park";
 import { alWarqa } from "./area-pages/al-warqa";
+import { jumeirahPark } from "./area-pages/jumeirah-park";
+import { emiratesHills } from "./area-pages/emirates-hills";
+import { damacHills } from "./area-pages/damac-hills";
+import { townSquare } from "./area-pages/town-square";
+import { alGarhoud } from "./area-pages/al-garhoud";
+import { oudMetha } from "./area-pages/oud-metha";
+import { dubaiProductionCity } from "./area-pages/dubai-production-city";
+import { dubaiCreekHarbour } from "./area-pages/dubai-creek-harbour";
+import { alRashidiya } from "./area-pages/al-rashidiya";
+import { alSufouh } from "./area-pages/al-sufouh";
 
 /**
  * Drawn landmark scenes available for area pages (see AreaScenes.tsx).
@@ -121,6 +131,16 @@ export const areas: Area[] = [
   theGreens,
   dubaiInvestmentsPark,
   alWarqa,
+  jumeirahPark,
+  emiratesHills,
+  damacHills,
+  townSquare,
+  alGarhoud,
+  oudMetha,
+  dubaiProductionCity,
+  dubaiCreekHarbour,
+  alRashidiya,
+  alSufouh,
 ];
 
 /** Shown first on the homepage and in the menu. */

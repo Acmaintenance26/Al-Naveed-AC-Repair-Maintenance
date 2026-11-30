@@ -41,6 +41,16 @@ export const AREAS = [
   "the-greens",
   "dubai-investments-park",
   "al-warqa",
+  "jumeirah-park",
+  "emirates-hills",
+  "damac-hills",
+  "town-square",
+  "al-garhoud",
+  "oud-metha",
+  "dubai-production-city",
+  "dubai-creek-harbour",
+  "al-rashidiya",
+  "al-sufouh",
 ];
 
 /** Still status: "draft" in src/content/posts.ts — hidden, noindex, awaiting approval. */
