@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test";
-import { areas } from "../src/content/areas";
+import { areaGroups, areas } from "../src/content/areas";
 
 function textOf(a: (typeof areas)[number]) {
   return [
@@ -63,4 +63,17 @@ test.describe("area content", () => {
       for (const n of a.nearby) expect(slugs.has(n), `${a.slug} → ${n}`).toBe(true);
     }
   });
+});
+
+test("every area is in exactly one footer group", () => {
+  const listed = areaGroups.flatMap((g) => g.slugs);
+  expect(new Set(listed).size).toBe(listed.length);
+  expect([...listed].sort()).toEqual(areas.map((a) => a.slug).sort());
+});
+
+test("footer lists every area, grouped", async ({ page }) => {
+  await page.goto("/");
+  const nav = page.getByRole("navigation", { name: "Areas we serve" });
+  await expect(nav.getByRole("heading", { level: 3 })).toHaveCount(areaGroups.length);
+  await expect(nav.locator("a[href^='/areas/']")).toHaveCount(areas.length);
 });

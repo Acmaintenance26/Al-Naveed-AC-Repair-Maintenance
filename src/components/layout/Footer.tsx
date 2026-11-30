@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { Logo } from "@/components/layout/Header";
 import { WhatsAppIcon } from "@/components/ui/icons";
-import { areas, areaPath, areaShortName, menuAreas } from "@/content/areas";
+import { areaGroups, areas, areaPath, areaShortName, getArea } from "@/content/areas";
 import { visiblePosts } from "@/content/posts";
 import { servicePath, services } from "@/content/services";
 import { mailHref, site, telHref, whatsappHref } from "@/lib/site";
@@ -23,7 +23,7 @@ export async function Footer() {
 
   return (
     <footer className="on-dark border-t border-white/10 bg-navy">
-      <div className="shell grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.35fr_1fr_1fr_1.2fr] lg:gap-10 lg:py-20">
+      <div className="shell grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.35fr_1fr_1.2fr] lg:gap-10 lg:pb-14 lg:pt-20">
         <div>
           <Logo tone="dark" />
           <p className="t-small mt-6 max-w-[34ch] text-white/70">
@@ -50,24 +50,6 @@ export async function Footer() {
                 </Link>
               </li>
             ))}
-          </ul>
-        </nav>
-
-        <nav aria-label="Areas">
-          <h2 className={heading}>Areas</h2>
-          <ul className="mt-5 grid gap-3">
-            {menuAreas.map((a) => (
-              <li key={a.slug}>
-                <Link href={areaPath(a.slug)} className={item}>
-                  {areaShortName(a)}
-                </Link>
-              </li>
-            ))}
-            <li>
-              <Link href="/areas" className={`${item} font-bold`}>
-                All {areas.length} areas
-              </Link>
-            </li>
           </ul>
         </nav>
 
@@ -116,6 +98,41 @@ export async function Footer() {
           </ul>
         </div>
       </div>
+
+      <nav aria-label="Areas we serve" className="border-t border-white/10">
+        <div className="shell py-12">
+          <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
+            <h2 className={heading}>Areas we serve</h2>
+            <Link href="/areas" className={`${item} font-bold`}>
+              All {areas.length} areas
+            </Link>
+          </div>
+          <div className="mt-8 grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:grid-cols-6">
+            {areaGroups.map((g) => (
+              <div key={g.title}>
+                <h3 className="min-h-10 text-[0.8125rem] font-bold uppercase leading-5 tracking-wide text-sky">
+                  {g.title}
+                </h3>
+                <ul className="mt-2 grid gap-2.5">
+                  {g.slugs.map((slug) => {
+                    const a = getArea(slug);
+                    return a ? (
+                      <li key={slug}>
+                        <Link
+                          href={areaPath(slug)}
+                          className="text-[0.875rem] text-white/70 transition-colors hover:text-white"
+                        >
+                          {areaShortName(a)}
+                        </Link>
+                      </li>
+                    ) : null;
+                  })}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </nav>
 
       <div className="border-t border-white/10">
         <div className="shell flex flex-col gap-4 py-6 text-[0.875rem] text-white/60 md:flex-row md:items-center md:justify-between">

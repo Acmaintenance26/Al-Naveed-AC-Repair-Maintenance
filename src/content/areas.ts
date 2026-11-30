@@ -190,3 +190,90 @@ export const menuAreas: Area[] = [
   ...featuredAreas,
   ...areas.filter((a) => !featuredSlugs.includes(a.slug)),
 ].slice(0, 12);
+
+/**
+ * Areas grouped by part of Dubai, for the footer. Every area belongs to exactly one group
+ * (tests/area-content.spec.ts checks this), so adding an area means adding it here too.
+ */
+export const areaGroups: { title: string; slugs: string[] }[] = [
+  {
+    title: "Deira & north-east",
+    slugs: [
+      "naif",
+      "deira",
+      "port-saeed",
+      "al-mamzar",
+      "al-qusais",
+      "al-nahda",
+      "al-rashidiya",
+      "al-mizhar",
+      "al-warqa",
+      "mirdif",
+    ],
+  },
+  {
+    title: "Bur Dubai & the creek",
+    slugs: [
+      "bur-dubai",
+      "karama",
+      "satwa",
+      "oud-metha",
+      "al-garhoud",
+      "al-jaddaf",
+      "dubai-festival-city",
+      "dubai-creek-harbour",
+    ],
+  },
+  {
+    title: "Downtown & central",
+    slugs: [
+      "downtown-dubai",
+      "business-bay",
+      "jumeirah",
+      "al-quoz",
+      "meydan",
+      "dubai-hills-estate",
+      "al-barari",
+    ],
+  },
+  {
+    title: "Marina, lakes & coast",
+    slugs: [
+      "dubai-marina",
+      "jlt",
+      "palm-jumeirah",
+      "al-sufouh",
+      "jumeirah-islands",
+      "emirates-hills",
+      "the-greens",
+      "the-springs",
+      "jumeirah-park",
+    ],
+  },
+  {
+    title: "Al Barsha, JVC & Sports City",
+    slugs: [
+      "al-barsha",
+      "barsha-heights",
+      "jvc",
+      "arjan",
+      "dubai-sports-city",
+      "motor-city",
+      "dubai-production-city",
+    ],
+  },
+  {
+    title: "South & east Dubai",
+    slugs: [
+      "arabian-ranches",
+      "damac-hills",
+      "town-square",
+      "al-furjan",
+      "discovery-gardens",
+      "dubai-investments-park",
+      "jebel-ali",
+      "international-city",
+      "dubai-silicon-oasis",
+    ],
+  },
+];

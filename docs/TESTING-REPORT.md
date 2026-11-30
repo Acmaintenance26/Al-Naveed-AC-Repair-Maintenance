@@ -6,7 +6,7 @@ Tested 13 November 2026 against the production build running locally. Browser: C
 
 | Check | Result |
 | --- | --- |
-| Automated tests | **242 of 242 pass** |
+| Automated tests | **244 of 244 pass** |
 | ESLint | No errors or warnings |
 | TypeScript | No errors |
 | Production build | Succeeds. Every page prerendered |
