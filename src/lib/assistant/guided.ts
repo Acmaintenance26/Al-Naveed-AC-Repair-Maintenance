@@ -91,7 +91,7 @@ const intents: Intent[] = [
   },
   {
     match: /area|cover|serve|come to|near me|my area/i,
-    reply: `We are based in Naif, Deira, and serve Dubai, including Downtown Dubai, Business Bay, Jumeirah, Al Barsha, JVC, JLT, Dubai Marina, Palm Jumeirah, Al Quoz, Mirdif, Barsha Heights, Karama, Satwa, Bur Dubai, Al Nahda, Dubai Hills Estate, Arabian Ranches, International City, Al Qusais, Dubai Silicon Oasis, Discovery Gardens, Al Furjan, Dubai Sports City, Motor City, The Springs, The Greens, Dubai Investments Park, Al Warqa, Jumeirah Park, Emirates Hills, Damac Hills, Town Square, Al Garhoud, Oud Metha, Dubai Production City, Dubai Creek Harbour, Al Rashidiya and Al Sufouh. See [all areas](/areas). If yours is not listed, call ${phone} and ask.`,
+    reply: `We are based in Naif, Deira, and serve Dubai, including Downtown Dubai, Business Bay, Jumeirah, Al Barsha, JVC, JLT, Dubai Marina, Palm Jumeirah, Al Quoz, Mirdif, Barsha Heights, Karama, Satwa, Bur Dubai, Al Nahda, Dubai Hills Estate, Arabian Ranches, International City, Al Qusais, Dubai Silicon Oasis, Discovery Gardens, Al Furjan, Dubai Sports City, Motor City, The Springs, The Greens, Dubai Investments Park, Al Warqa, Jumeirah Park, Emirates Hills, Damac Hills, Town Square, Al Garhoud, Oud Metha, Dubai Production City, Dubai Creek Harbour, Al Rashidiya, Al Sufouh, Jumeirah Islands, Dubai Festival City, Meydan, Al Mizhar, Al Mamzar, Al Barari, Arjan, Jebel Ali, Port Saeed and Al Jaddaf. See [all areas](/areas). If yours is not listed, call ${phone} and ask.`,
   },
   {
     match: /phone|call|number|contact|whatsapp|email|reach|speak|talk|human|person|agent|someone/i,

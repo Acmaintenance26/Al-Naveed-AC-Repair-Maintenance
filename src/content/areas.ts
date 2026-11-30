@@ -39,6 +39,16 @@ import { dubaiProductionCity } from "./area-pages/dubai-production-city";
 import { dubaiCreekHarbour } from "./area-pages/dubai-creek-harbour";
 import { alRashidiya } from "./area-pages/al-rashidiya";
 import { alSufouh } from "./area-pages/al-sufouh";
+import { jumeirahIslands } from "./area-pages/jumeirah-islands";
+import { dubaiFestivalCity } from "./area-pages/dubai-festival-city";
+import { meydan } from "./area-pages/meydan";
+import { alMizhar } from "./area-pages/al-mizhar";
+import { alMamzar } from "./area-pages/al-mamzar";
+import { alBarari } from "./area-pages/al-barari";
+import { arjan } from "./area-pages/arjan";
+import { jebelAli } from "./area-pages/jebel-ali";
+import { portSaeed } from "./area-pages/port-saeed";
+import { alJaddaf } from "./area-pages/al-jaddaf";
 
 /**
  * Drawn landmark scenes available for area pages (see AreaScenes.tsx).
@@ -141,6 +151,16 @@ export const areas: Area[] = [
   dubaiCreekHarbour,
   alRashidiya,
   alSufouh,
+  jumeirahIslands,
+  dubaiFestivalCity,
+  meydan,
+  alMizhar,
+  alMamzar,
+  alBarari,
+  arjan,
+  jebelAli,
+  portSaeed,
+  alJaddaf,
 ];
 
 /** Shown first on the homepage and in the menu. */

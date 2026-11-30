@@ -32,7 +32,7 @@ export const homeFaqs: Faq[] = [
   },
   {
     q: "Which areas of Dubai do you cover?",
-    a: "We are based in Naif, Deira, and serve Dubai, including Downtown Dubai, Business Bay, Jumeirah, Al Barsha, JVC, JLT, Dubai Marina, Palm Jumeirah, Al Quoz, Mirdif, Barsha Heights, Karama, Satwa, Bur Dubai, Al Nahda, Dubai Hills Estate, Arabian Ranches, International City, Al Qusais, Dubai Silicon Oasis, Discovery Gardens, Al Furjan, Dubai Sports City, Motor City, The Springs, The Greens, Dubai Investments Park, Al Warqa, Jumeirah Park, Emirates Hills, Damac Hills, Town Square, Al Garhoud, Oud Metha, Dubai Production City, Dubai Creek Harbour, Al Rashidiya and Al Sufouh. If your area is not listed, ask us.",
+    a: "We are based in Naif, Deira, and serve Dubai, including Downtown Dubai, Business Bay, Jumeirah, Al Barsha, JVC, JLT, Dubai Marina, Palm Jumeirah, Al Quoz, Mirdif, Barsha Heights, Karama, Satwa, Bur Dubai, Al Nahda, Dubai Hills Estate, Arabian Ranches, International City, Al Qusais, Dubai Silicon Oasis, Discovery Gardens, Al Furjan, Dubai Sports City, Motor City, The Springs, The Greens, Dubai Investments Park, Al Warqa, Jumeirah Park, Emirates Hills, Damac Hills, Town Square, Al Garhoud, Oud Metha, Dubai Production City, Dubai Creek Harbour, Al Rashidiya, Al Sufouh, Jumeirah Islands, Dubai Festival City, Meydan, Al Mizhar, Al Mamzar, Al Barari, Arjan, Jebel Ali, Port Saeed and Al Jaddaf. If your area is not listed, ask us.",
   },
   {
     q: "How much will the work cost?",

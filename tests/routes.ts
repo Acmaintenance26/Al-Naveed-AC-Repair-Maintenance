@@ -51,6 +51,16 @@ export const AREAS = [
   "dubai-creek-harbour",
   "al-rashidiya",
   "al-sufouh",
+  "jumeirah-islands",
+  "dubai-festival-city",
+  "meydan",
+  "al-mizhar",
+  "al-mamzar",
+  "al-barari",
+  "arjan",
+  "jebel-ali",
+  "port-saeed",
+  "al-jaddaf",
 ];
 
 /** Still status: "draft" in src/content/posts.ts — hidden, noindex, awaiting approval. */
