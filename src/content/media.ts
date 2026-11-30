@@ -159,6 +159,14 @@ export const postPhotos: Record<string, Photo> = {
  * if the licence requires one.
  */
 export const areaPhotos: Record<string, Photo> = {
+  "dubai-silicon-oasis": {
+    src: "/images/areas/dubai-silicon-oasis.jpg",
+    alt: "The Silicon Oasis Headquarters building with its crown-shaped top among palm trees in Dubai Silicon Oasis",
+    width: 1200,
+    height: 627,
+    name: "Dubai Silicon Oasis",
+    caption: "The Silicon Oasis Headquarters building in Dubai Silicon Oasis.",
+  },
   "dubai-sports-city": {
     src: "/images/areas/dubai-sports-city.jpg",
     alt: "Aerial view at dusk of stadiums and apartment towers in Dubai Sports City",
