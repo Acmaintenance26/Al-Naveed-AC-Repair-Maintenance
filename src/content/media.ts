@@ -159,6 +159,62 @@ export const postPhotos: Record<string, Photo> = {
  * if the licence requires one.
  */
 export const areaPhotos: Record<string, Photo> = {
+  "damac-hills": {
+    src: "/images/areas/damac-hills.jpg",
+    alt: "Modern villas with rooftop terraces beside a golf course and palm trees in Damac Hills",
+    width: 1600,
+    height: 900,
+    name: "Damac Hills",
+    caption: "Artist's impression of villas beside the golf course in Damac Hills.",
+  },
+  "emirates-hills": {
+    src: "/images/areas/emirates-hills.jpg",
+    alt: "Aerial view of large villas with pools and gardens around a golf course at sunset in Emirates Hills",
+    width: 1248,
+    height: 832,
+    name: "Emirates Hills",
+    caption: "Large villas around a golf course in Emirates Hills.",
+  },
+  "dubai-creek-harbour": {
+    src: "/images/areas/dubai-creek-harbour.jpg",
+    alt: "Waterfront towers and a tall spire beside the creek and wetlands at dusk in Dubai Creek Harbour",
+    width: 860,
+    height: 400,
+    name: "Dubai Creek Harbour",
+    caption: "Artist's impression of Dubai Creek Harbour at dusk.",
+  },
+  "town-square": {
+    src: "/images/areas/town-square.jpg",
+    alt: "Modern white townhouses with balconies beside a landscaped park path in Town Square",
+    width: 1600,
+    height: 800,
+    name: "Town Square",
+    caption: "Artist's impression of townhouses beside a park in Town Square.",
+  },
+  "al-rashidiya": {
+    src: "/images/areas/al-rashidiya.jpg",
+    alt: "Two-storey beige villas with carports and a paved street lined with hedges in Al Rashidiya",
+    width: 1412,
+    height: 800,
+    name: "Al Rashidiya",
+    caption: "A residential street of villas in Al Rashidiya.",
+  },
+  "jumeirah-park": {
+    src: "/images/areas/jumeirah-park.jpg",
+    alt: "Yellow villas with red-tiled roofs and garages on a quiet street in Jumeirah Park",
+    width: 1536,
+    height: 1024,
+    name: "Jumeirah Park",
+    caption: "Villas on a quiet street in Jumeirah Park.",
+  },
+  "al-sufouh": {
+    src: "/images/areas/al-sufouh.jpg",
+    alt: "Beachfront towers behind palm gardens and a sandy beach along the Dubai coast near Al Sufouh",
+    width: 1600,
+    height: 1000,
+    name: "Al Sufouh",
+    caption: "Beachfront towers and palm gardens along the Dubai coast near Al Sufouh.",
+  },
   "dubai-silicon-oasis": {
     src: "/images/areas/dubai-silicon-oasis.jpg",
     alt: "The Silicon Oasis Headquarters building with its crown-shaped top among palm trees in Dubai Silicon Oasis",
