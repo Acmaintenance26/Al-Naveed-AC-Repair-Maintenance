@@ -25,7 +25,7 @@ export default function ServicesPage() {
       <section className="section bg-mist">
         <div className="shell grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((s) => (
-            <ServiceCard key={s.slug} service={s} heading="h2" />
+            <ServiceCard key={s.slug} service={s} heading="h2" showArt />
           ))}
         </div>
       </section>

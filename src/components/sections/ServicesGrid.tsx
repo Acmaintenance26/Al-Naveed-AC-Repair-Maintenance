@@ -1,18 +1,28 @@
 import Link from "next/link";
+import { ServiceArt } from "@/components/illustrations/ServiceArt";
 import { ServiceIcon } from "@/components/ServiceIcon";
 import { featuredServices, servicePath, type Service } from "@/content/services";
 
 export function ServiceCard({
   service,
   heading: Heading = "h3",
+  showArt = false,
 }: {
   service: Service;
   /** Use "h2" where the cards sit directly under the page title. */
   heading?: "h2" | "h3";
+  /** Show the drawn illustration for the service above the title, in place of the small icon. */
+  showArt?: boolean;
 }) {
   return (
     <article className="group relative flex flex-col rounded-lg border border-line bg-white p-7 transition-colors duration-200 hover:border-blue lg:p-8">
-      <ServiceIcon name={service.icon} size={30} className="text-blue" />
+      {showArt ? (
+        <div className="-mx-1 flex h-40 items-center justify-center rounded-md bg-mist">
+          <ServiceArt name={service.icon} className="h-full w-full max-w-[18rem] p-3" />
+        </div>
+      ) : (
+        <ServiceIcon name={service.icon} size={30} className="text-blue" />
+      )}
       <Heading className="t-h3 mt-6">
         <Link href={servicePath(service.slug)} className="after:absolute after:inset-0 after:rounded-lg">
           {service.name}
