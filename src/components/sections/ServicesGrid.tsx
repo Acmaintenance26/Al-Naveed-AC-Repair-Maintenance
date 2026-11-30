@@ -17,20 +17,24 @@ export function ServiceCard({
   return (
     <article className="group relative flex flex-col rounded-lg border border-line bg-white p-7 transition-colors duration-200 hover:border-blue lg:p-8">
       {showArt ? (
-        <div className="-mx-1 flex h-40 items-center justify-center rounded-md bg-mist">
-          <ServiceArt name={service.icon} className="h-full w-full max-w-[18rem] p-3" />
-        </div>
+        <ServiceArt name={service.icon} className="block h-auto w-full rounded-md" />
       ) : (
         <ServiceIcon name={service.icon} size={30} className="text-blue" />
       )}
       <Heading className="t-h3 mt-6">
-        <Link href={servicePath(service.slug)} className="after:absolute after:inset-0 after:rounded-lg">
+        <Link
+          href={servicePath(service.slug)}
+          className="after:absolute after:inset-0 after:rounded-lg"
+        >
           {service.name}
         </Link>
       </Heading>
       <p className="t-small mt-3 flex-1 text-slate">{service.summary}</p>
       <div className="mt-7 flex items-center justify-between gap-4 border-t border-line pt-5 text-[0.9375rem] font-bold">
-        <span className="text-blue underline decoration-blue/35 underline-offset-4 group-hover:decoration-blue" aria-hidden="true">
+        <span
+          className="text-blue underline decoration-blue/35 underline-offset-4 group-hover:decoration-blue"
+          aria-hidden="true"
+        >
           Learn more
         </span>
         <Link
