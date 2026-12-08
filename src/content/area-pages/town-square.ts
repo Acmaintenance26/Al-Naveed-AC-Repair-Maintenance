@@ -11,7 +11,7 @@ export const townSquare: Area = {
     "AC repair and maintenance in Town Square, Dubai: townhouses and apartments in Nshama's community. Servicing, leaks, ducts and installation. Open 24 hours.",
   lead: "Town Square is a family community of townhouses and apartments in Dubailand. Its AC work is mostly compact ducted systems, splits and balcony units.",
   quickAnswer:
-    "Town Square is a Nshama community in Dubailand with townhouses and apartment buildings arranged around parks, a central square and family amenities. Townhouses often have compact ducted systems or several splits, while apartments use split units. There is no metro station inside the community. Al Naveed services and repairs AC in Town Square 24 hours a day, from filters and drains to full replacements.",
+    "Town Square is a Nshama community in Dubailand with townhouses and apartment buildings arranged around parks, a central square and family amenities. Townhouses often have compact ducted systems or several splits, while apartments use split units. There is no metro station inside the community. AC Solutions Dubai services and repairs AC in Town Square 24 hours a day, from filters and drains to full replacements.",
   landmark: {
     name: "Town Square parks and townhouses",
     scene: "clusters",

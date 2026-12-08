@@ -10,7 +10,7 @@ export const emiratesHills: Area = {
     "AC repair and maintenance in Emirates Hills, Dubai: large villas and mansions with multi-zone ducted and split systems. Servicing, leaks and zoning. Open 24 hours.",
   lead: "Emirates Hills is a gated community of very large homes around a golf course. Its AC work is about size: many zones, many units and long duct runs.",
   quickAnswer:
-    "Emirates Hills is an Emaar gated community of large villas and mansions around the Montgomerie golf course, part of the Emirates Living area. Homes are big, with many bedrooms, long corridors, high ceilings and several air handlers, often with extra split units for annexes and entertaining spaces. Al Naveed services and repairs these multi-zone systems 24 hours a day, including drains, controls, ducts and unit replacements.",
+    "Emirates Hills is an Emaar gated community of large villas and mansions around the Montgomerie golf course, part of the Emirates Living area. Homes are big, with many bedrooms, long corridors, high ceilings and several air handlers, often with extra split units for annexes and entertaining spaces. AC Solutions Dubai services and repairs these multi-zone systems 24 hours a day, including drains, controls, ducts and unit replacements.",
   landmark: {
     name: "Emirates Hills golf-course views",
     scene: "hills",

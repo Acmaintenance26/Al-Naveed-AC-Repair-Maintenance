@@ -11,7 +11,7 @@ export const alGarhoud: Area = {
     "AC repair and maintenance in Al Garhoud, Dubai: older flats, villas, offices and hotel premises near the airport. Servicing, leaks and replacements. Open 24 hours.",
   lead: "Al Garhoud is an established district next to Dubai International Airport. Its AC work is a mix of older buildings, villas, offices and hospitality premises.",
   quickAnswer:
-    "Al Garhoud lies on the Deira side of Dubai Creek beside Dubai International Airport, close to Dubai Festival City and the Garhoud Bridge. It has older apartment buildings, villas, offices, hotels and commercial streets. Many systems are mature, and aircraft noise and dust shape daily life. Al Naveed, based in Naif, Deira, services and repairs AC in Al Garhoud 24 hours a day.",
+    "Al Garhoud lies on the Deira side of Dubai Creek beside Dubai International Airport, close to Dubai Festival City and the Garhoud Bridge. It has older apartment buildings, villas, offices, hotels and commercial streets. Many systems are mature, and aircraft noise and dust shape daily life. AC Solutions Dubai, based in Naif, Deira, services and repairs AC in Al Garhoud 24 hours a day.",
   landmark: {
     name: "Al Garhoud near the creek",
     scene: "street",
@@ -26,7 +26,7 @@ export const alGarhoud: Area = {
       paragraphs: [
         "Al Garhoud is one of Dubai's more established districts, on the Deira side of the creek beside Dubai International Airport. It has older and mid-age apartment buildings, villas on residential streets, offices, hotels and commercial areas. Dubai Festival City lies close by, and the Garhoud Bridge links it across the creek.",
         "Because the district is not new, much of its air conditioning is not new either. Many apartments have split units that have run through numerous summers. Older villas may have ducted systems with pipework and air handlers that are well past the early part of their life. Offices and hospitality premises add cassette, ducted and packaged units.",
-        "Al Naveed's workshop is in Naif, Deira, so Al Garhoud is on the same side of the creek and close to home for us. That does not change the advice: the age and condition of the equipment, not the address, decide what is sensible.",
+        "AC Solutions Dubai's workshop is in Naif, Deira, so Al Garhoud is on the same side of the creek and close to home for us. That does not change the advice: the age and condition of the equipment, not the address, decide what is sensible.",
       ],
     },
     {

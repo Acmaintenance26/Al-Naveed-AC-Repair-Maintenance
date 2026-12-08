@@ -25,7 +25,7 @@ h1{font-size:84px;line-height:1.03;letter-spacing:-.035em;font-weight:750;margin
 svg.air{position:absolute;left:0;right:0;bottom:0;width:1200px;height:330px}
 </style></head><body>
 <svg class="air" viewBox="0 0 1200 300" preserveAspectRatio="none" fill="none" stroke="#35A8E8" stroke-width="1.5">${lines}</svg>
-<div class="pad"><div class="brand">${mark(76)}<div><b>Al Naveed</b><span>AC Repair &amp; Maintenance</span></div></div>
+<div class="pad"><div class="brand">${mark(76)}<div><b>AC Solutions Dubai</b><span>AC Repair &amp; Maintenance</span></div></div>
 <h1>AC repair and maintenance in Dubai</h1>
 <div class="foot"><div>Open 24 hours, every day</div><div><span>+971 50 297 7603</span></div></div></div>
 </body></html>`;

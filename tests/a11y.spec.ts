@@ -62,7 +62,7 @@ test("axe: open mobile menu", async ({ page }) => {
 test("axe: assistant open with a conversation", async ({ page }) => {
   await page.goto("/");
   await page.getByRole("button", { name: "Ask the AC Assistant" }).click();
-  const panel = page.getByRole("dialog", { name: "Al Naveed AC Assistant" });
+  const panel = page.getByRole("dialog", { name: "AC Solutions Dubai Assistant" });
   await panel.getByRole("button", { name: "My AC is not cooling" }).click();
   await expect(panel.getByRole("log")).toContainText("clogged filter");
   await page.waitForTimeout(400);

@@ -24,7 +24,7 @@ Each phrase has one page. Pages do not compete with each other for the same sear
 
 | Item | Implementation |
 | --- | --- |
-| Titles | Unique on every page, under 70 characters. Pattern: "Topic | Al Naveed AC" |
+| Titles | Unique on every page, under 70 characters. Pattern: "Topic | AC Solutions Dubai" |
 | Meta descriptions | Unique, 70 to 165 characters, written as a sentence a searcher would click |
 | URLs | Lower case, hyphenated, readable: `/services/ac-repair-dubai`, `/areas/dubai-marina` |
 | Canonical | Absolute URL on every page, built from `NEXT_PUBLIC_SITE_URL` |

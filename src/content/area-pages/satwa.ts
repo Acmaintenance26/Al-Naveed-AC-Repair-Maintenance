@@ -10,7 +10,7 @@ export const satwa: Area = {
     "AC repair and maintenance in Satwa, Dubai: older villas, low-rise flats, shops and newer Jumeirah Garden City blocks. Split, ducted and window units. 24 hours.",
   lead: "Satwa is one of the older neighbourhoods in Dubai, sitting between Bur Dubai and Jumeirah. It has old villas, low-rise flats, busy shopfronts and new buildings rising beside them.",
   quickAnswer:
-    "Satwa lies between Bur Dubai and Jumeirah, close to Sheikh Zayed Road, with older low-rise flats and villas and newer mid-rise buildings in Jumeirah Garden City. Its air conditioning is a mix of window, split and ducted units of very different ages. Al Naveed repairs and services all of these, 24 hours a day, and can inspect a unit and put the findings in writing for landlords and tenants.",
+    "Satwa lies between Bur Dubai and Jumeirah, close to Sheikh Zayed Road, with older low-rise flats and villas and newer mid-rise buildings in Jumeirah Garden City. Its air conditioning is a mix of window, split and ducted units of very different ages. AC Solutions Dubai repairs and services all of these, 24 hours a day, and can inspect a unit and put the findings in writing for landlords and tenants.",
   landmark: {
     name: "Satwa's streets and murals",
     scene: "street",

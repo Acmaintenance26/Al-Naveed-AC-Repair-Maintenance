@@ -11,7 +11,7 @@ export const dubaiFestivalCity: Area = {
     "AC repair and maintenance in Dubai Festival City: creek-side apartments, villas, shops and hotel staff areas. Servicing, leaks and replacements. Open 24 hours.",
   lead: "Dubai Festival City is a creek-side community of apartments, villas, shops and hotels. Its AC work covers homes, retail units and busy commercial premises.",
   quickAnswer:
-    "Dubai Festival City is a large mixed-use community on Dubai Creek next to Al Garhoud, with residential buildings, villas, shopping and dining areas, hotels and offices. Homes use split units, ducted systems or, in some buildings, building-supplied cooling. Al Naveed services and repairs AC in Dubai Festival City 24 hours a day, for flats, villas, shops and small offices.",
+    "Dubai Festival City is a large mixed-use community on Dubai Creek next to Al Garhoud, with residential buildings, villas, shopping and dining areas, hotels and offices. Homes use split units, ducted systems or, in some buildings, building-supplied cooling. AC Solutions Dubai services and repairs AC in Dubai Festival City 24 hours a day, for flats, villas, shops and small offices.",
   landmark: {
     name: "Dubai Festival City waterfront",
     scene: "creek",

@@ -10,7 +10,7 @@ export const mirdif: Area = {
     "AC repair and maintenance for Mirdif villas, townhouses and flats. Ducted and split systems, maid's room units, coil and duct cleaning. Open 24 hours, every day.",
   lead: "Mirdif is a district of villas, gardens and school runs. Its air conditioning is mostly ducted and split systems that have been running through many summers.",
   quickAnswer:
-    "Mirdif is an established residential district in the north-east of Dubai, known for villas and townhouses in communities such as Uptown Mirdif, Shorooq, Mirdif Hills and Tameem Villas. Most homes have ducted or split AC with outdoor condensers, and ageing equipment, dusty coils and blocked drains are the usual faults. Al Naveed repairs and services these systems 24 hours a day.",
+    "Mirdif is an established residential district in the north-east of Dubai, known for villas and townhouses in communities such as Uptown Mirdif, Shorooq, Mirdif Hills and Tameem Villas. Most homes have ducted or split AC with outdoor condensers, and ageing equipment, dusty coils and blocked drains are the usual faults. AC Solutions Dubai repairs and services these systems 24 hours a day.",
   landmark: {
     name: "Mirdif villa communities",
     scene: "villas",

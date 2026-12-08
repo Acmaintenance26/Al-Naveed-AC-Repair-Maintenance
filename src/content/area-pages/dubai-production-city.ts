@@ -10,7 +10,7 @@ export const dubaiProductionCity: Area = {
     "AC repair and maintenance in Dubai Production City (IMPZ): mid-rise flats and offices. Servicing, drain leaks, gas checks and replacements. Open 24 hours.",
   lead: "Dubai Production City, formerly known as IMPZ, is a district of mid-rise apartment clusters and media-zone offices. Its AC work is mostly split units in busy flats.",
   quickAnswer:
-    "Dubai Production City, widely still called IMPZ, is a freehold area next to Dubai Sports City and Motor City. It has clusters of mid-rise apartment buildings, shops and media-zone offices. Apartments mostly use split units with condensers on balconies or roofs, and many are rented. Al Naveed services and repairs AC in Dubai Production City 24 hours a day.",
+    "Dubai Production City, widely still called IMPZ, is a freehold area next to Dubai Sports City and Motor City. It has clusters of mid-rise apartment buildings, shops and media-zone offices. Apartments mostly use split units with condensers on balconies or roofs, and many are rented. AC Solutions Dubai services and repairs AC in Dubai Production City 24 hours a day.",
   landmark: {
     name: "Dubai Production City apartment clusters",
     scene: "clusters",

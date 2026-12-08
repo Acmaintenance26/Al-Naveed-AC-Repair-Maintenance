@@ -11,7 +11,7 @@ export const alQusais: Area = {
     "AC repair and maintenance in Al Qusais, Dubai: flats, villas, workshops and warehouse units. Servicing, leaks, replacements and duct cleaning. Open 24 hours.",
   lead: "Al Qusais is two neighbourhoods in one: a settled residential district and a very large industrial area. Its air conditioning ranges from a studio split unit to a warehouse showroom.",
   quickAnswer:
-    "Al Qusais lies north-east of the Creek, near the Sharjah border, and is split into a residential area (Al Qusais 1, 2 and 3) and an industrial area of five zones. Flats, shops, offices, showrooms and warehouses all sit within a few minutes of each other, and five Green Line metro stations serve the district. Al Naveed services and repairs AC in all of these, 24 hours a day.",
+    "Al Qusais lies north-east of the Creek, near the Sharjah border, and is split into a residential area (Al Qusais 1, 2 and 3) and an industrial area of five zones. Flats, shops, offices, showrooms and warehouses all sit within a few minutes of each other, and five Green Line metro stations serve the district. AC Solutions Dubai services and repairs AC in all of these, 24 hours a day.",
   landmark: {
     name: "Al Qusais blocks and the industrial edge",
     scene: "warehouses",

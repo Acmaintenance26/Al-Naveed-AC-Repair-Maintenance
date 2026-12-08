@@ -112,7 +112,7 @@ A button says what it does: "Call now", "Send booking request", "Read our review
 
 ## Illustration and photography
 
-The site uses line drawings in the brand colours because no photographs of Al Naveed's own technicians, vehicles or workshop were supplied. Stock photos would show other companies' staff and uniforms.
+The site uses line drawings in the brand colours because no photographs of AC Solutions Dubai's own technicians, vehicles or workshop were supplied. Stock photos would show other companies' staff and uniforms.
 
 - Hero: `CoolingScene`, wall unit, animated airflow and thermostat card.
 - Residential and commercial panels: `HomeScene` and `CommercialScene`.

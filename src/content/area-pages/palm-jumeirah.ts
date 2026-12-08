@@ -10,7 +10,7 @@ export const palmJumeirah: Area = {
     "AC repair and maintenance on Palm Jumeirah: frond villas, trunk apartments and crescent residences. Fan coil units, split systems, humidity and salt. Open 24 hours.",
   lead: "On the Palm the sea is always close. Humidity and salt shape what goes wrong with air conditioning, in villas on the fronds and in apartments on the trunk and crescent.",
   quickAnswer:
-    "Palm Jumeirah has villas and townhouses on the fronds, apartments on the trunk and resort residences on the crescent. Many buildings are connected to district cooling, which uses chilled-water fan coil units, while villas may have their own ducted split systems. Salt and humidity corrode outdoor units and block drains, so Al Naveed focuses on coil cleaning, drains and regular servicing, 24 hours a day.",
+    "Palm Jumeirah has villas and townhouses on the fronds, apartments on the trunk and resort residences on the crescent. Many buildings are connected to district cooling, which uses chilled-water fan coil units, while villas may have their own ducted split systems. Salt and humidity corrode outdoor units and block drains, so AC Solutions Dubai focuses on coil cleaning, drains and regular servicing, 24 hours a day.",
   landmark: {
     name: "Atlantis, The Palm",
     scene: "atlantis",

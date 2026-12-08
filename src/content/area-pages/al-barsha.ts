@@ -10,7 +10,7 @@ export const alBarsha: Area = {
     "AC repair, servicing and gas refilling in Al Barsha 1, 2, 3 and Al Barsha South. Villa split and ducted systems, apartment units and offices. Open 24 hours.",
   lead: "Al Barsha mixes busy apartment streets around Mall of the Emirates with quiet villa neighbourhoods. We work on the split, ducted and fan coil systems in both.",
   quickAnswer:
-    "Al Barsha is divided into Al Barsha 1, 2, 3 and Al Barsha South. Villas there are usually cooled by split or ducted units with outdoor condensers, while apartment buildings near Mall of the Emirates use a mix of split units and chilled water. Al Naveed repairs, services, cleans and refills these systems, and is open 24 hours a day.",
+    "Al Barsha is divided into Al Barsha 1, 2, 3 and Al Barsha South. Villas there are usually cooled by split or ducted units with outdoor condensers, while apartment buildings near Mall of the Emirates use a mix of split units and chilled water. AC Solutions Dubai repairs, services, cleans and refills these systems, and is open 24 hours a day.",
   landmark: {
     name: "Mall of the Emirates and Ski Dubai",
     scene: "ski-mall",

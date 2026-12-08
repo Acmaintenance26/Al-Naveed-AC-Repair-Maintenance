@@ -10,7 +10,7 @@ export const deira: Area = {
     "AC repair, maintenance and servicing in Deira from a workshop in Naif. Split, window, ducted and rooftop systems in flats, shops and offices. Open 24 hours.",
   lead: "Deira is our home district. From the workshop in Naif we look after air conditioning in flats, shops, offices and commercial buildings across this side of the Creek.",
   quickAnswer:
-    "Al Naveed AC Repair & Maintenance covers all of Deira from its workshop in Naif and is open 24 hours a day. We repair and service window, split, ducted, rooftop package and chilled-water systems in flats, shops, offices and commercial buildings. Book with the form on this page, call, or message us on WhatsApp.",
+    "AC Solutions Dubai covers all of Deira from its workshop in Naif and is open 24 hours a day. We repair and service window, split, ducted, rooftop package and chilled-water systems in flats, shops, offices and commercial buildings. Book with the form on this page, call, or message us on WhatsApp.",
   landmark: {
     name: "Dubai Creek and the dhow wharfage",
     scene: "creek",

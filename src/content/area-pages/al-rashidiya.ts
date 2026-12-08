@@ -11,7 +11,7 @@ export const alRashidiya: Area = {
     "AC repair and maintenance in Al Rashidiya, Dubai: family villas and older homes near the airport. Servicing, leaks, replacements and ducts. Open 24 hours.",
   lead: "Al Rashidiya is a long-settled residential district of family villas. Its AC work is about older systems, many split units and homes that have grown over the years.",
   quickAnswer:
-    "Al Rashidiya is a residential district close to Dubai International Airport, Mirdif and Al Mizhar, with family villas, some older low-rise buildings and a Red Line metro station. Many homes have been extended over the years and carry several split units of different ages alongside older ducted or window units. Al Naveed services and repairs AC in Al Rashidiya 24 hours a day.",
+    "Al Rashidiya is a residential district close to Dubai International Airport, Mirdif and Al Mizhar, with family villas, some older low-rise buildings and a Red Line metro station. Many homes have been extended over the years and carry several split units of different ages alongside older ducted or window units. AC Solutions Dubai services and repairs AC in Al Rashidiya 24 hours a day.",
   landmark: {
     name: "Al Rashidiya villa streets",
     scene: "villas",

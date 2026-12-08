@@ -10,7 +10,7 @@ export const theGreens: Area = {
     "AC repair and maintenance in The Greens and The Views, Dubai: Emaar apartments with balcony and split units. Servicing, drain leaks, gas checks. Open 24 hours.",
   lead: "The Greens is an Emaar apartment community of low-rise buildings beside The Views, close to Dubai Internet City. Its AC work is balcony units, leaks and community rules.",
   quickAnswer:
-    "The Greens, part of Emaar's Emirates Living, has about 40 low-rise residential buildings across ten complexes, next to The Views with its mid- and high-rise towers overlooking a canal and the Emirates Golf Club. It has a souk, and The Views is served by a Red Line metro station. Al Naveed services and repairs apartment AC here 24 hours a day, and reminds residents to check community rules before changing outdoor units.",
+    "The Greens, part of Emaar's Emirates Living, has about 40 low-rise residential buildings across ten complexes, next to The Views with its mid- and high-rise towers overlooking a canal and the Emirates Golf Club. It has a souk, and The Views is served by a Red Line metro station. AC Solutions Dubai services and repairs apartment AC here 24 hours a day, and reminds residents to check community rules before changing outdoor units.",
   landmark: {
     name: "The Greens and The Views waterways",
     scene: "canal",

@@ -10,7 +10,7 @@ export const internationalCity: Area = {
     "AC repair and maintenance in International City, Dubai: studios and one-bedroom flats in Persia, Greece, England and other clusters near Dragon Mart. Open 24 hours.",
   lead: "International City is a large community of low-rise, country-themed apartment clusters. Its air conditioning is mostly in small flats with units that run long hours.",
   quickAnswer:
-    "International City is a Nakheel community of low-rise apartment clusters named after countries, such as Persia, Greece, Spain, Morocco, England, France, Italy, Russia, China and Emirates, plus a Central Business District and Dragon Mart. Most homes are studios and one-bedroom flats with their own AC units. Al Naveed services and repairs these 24 hours a day, with a focus on servicing, drain leaks and weak cooling.",
+    "International City is a Nakheel community of low-rise apartment clusters named after countries, such as Persia, Greece, Spain, Morocco, England, France, Italy, Russia, China and Emirates, plus a Central Business District and Dragon Mart. Most homes are studios and one-bedroom flats with their own AC units. AC Solutions Dubai services and repairs these 24 hours a day, with a focus on servicing, drain leaks and weak cooling.",
   landmark: {
     name: "International City clusters and Dragon Mart",
     scene: "clusters",

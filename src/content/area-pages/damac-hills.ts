@@ -10,7 +10,7 @@ export const damacHills: Area = {
     "AC repair and maintenance in Damac Hills, Dubai: villas, townhouses and golf-view apartments. Servicing, leaks, ducts and installation. Open 24 hours.",
   lead: "Damac Hills is a golf-course community in Dubailand with homes of very different sizes. Its AC work ranges from apartment splits to large ducted villas.",
   quickAnswer:
-    "Damac Hills is a Damac community in Dubailand built around a golf course, with apartments, townhouses and villas of many sizes. Apartments mostly use split units, while townhouses and villas use ducted systems with extra splits. The community has no metro station, so residents drive. Al Naveed services and repairs AC in Damac Hills 24 hours a day, across all home types.",
+    "Damac Hills is a Damac community in Dubailand built around a golf course, with apartments, townhouses and villas of many sizes. Apartments mostly use split units, while townhouses and villas use ducted systems with extra splits. The community has no metro station, so residents drive. AC Solutions Dubai services and repairs AC in Damac Hills 24 hours a day, across all home types.",
   landmark: {
     name: "Damac Hills golf-course community",
     scene: "ranches",

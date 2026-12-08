@@ -7,7 +7,7 @@ import { addressOneLine, mailHref, site } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "Terms and Conditions",
   description:
-    "The terms that apply when you use the Al Naveed AC Repair & Maintenance website, its forms and its AI assistant.",
+    "The terms that apply when you use the AC Solutions Dubai website, its forms and its AI assistant.",
   path: "/terms",
 });
 
@@ -78,7 +78,7 @@ const sections: LegalSection[] = [
     body: (
       <>
         <p>
-          The Al Naveed AC Assistant is an automated tool that gives general information about our
+          The AC Solutions Dubai Assistant is an automated tool that gives general information about our
           services and common air conditioning problems. It can make mistakes.
         </p>
         <ul>

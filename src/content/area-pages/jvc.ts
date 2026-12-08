@@ -11,7 +11,7 @@ export const jvc: Area = {
     "AC repair, servicing and duct cleaning in Jumeirah Village Circle. Construction dust, drain leaks, fan coil units and split systems in apartments and villas.",
   lead: "JVC is still growing, and construction dust finds its way into every air conditioner nearby. Filters, coils and ducts here need more frequent attention than in finished communities.",
   quickAnswer:
-    "Jumeirah Village Circle has no single type of AC. Many apartment buildings are connected to Empower district cooling and have fan coil units, while other buildings, townhouses and villas have their own split or ducted systems. Construction dust is common, so filters, coils and ducts need regular cleaning. Al Naveed repairs and services both kinds, 24 hours a day.",
+    "Jumeirah Village Circle has no single type of AC. Many apartment buildings are connected to Empower district cooling and have fan coil units, while other buildings, townhouses and villas have their own split or ducted systems. Construction dust is common, so filters, coils and ducts need regular cleaning. AC Solutions Dubai repairs and services both kinds, 24 hours a day.",
   landmark: {
     name: "The ring road and parks of JVC",
     scene: "circle",

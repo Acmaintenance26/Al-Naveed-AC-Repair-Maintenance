@@ -32,7 +32,7 @@ test.describe("area content", () => {
       expect(area.quickAnswer.length).toBeGreaterThan(80);
       expect(area.landmark.alt.length).toBeGreaterThan(10);
       expect(area.sections.length).toBeGreaterThanOrEqual(5);
-      // Facts that have not been confirmed by Al Naveed must not appear.
+      // Facts that have not been confirmed by AC Solutions Dubai must not appear.
       expect(text).not.toMatch(/\bAED\b|\bdirhams?\b/i);
       expect(text).not.toMatch(/\bguarantee/i);
       expect(text).not.toMatch(/cheapest|lowest price|best price/i);

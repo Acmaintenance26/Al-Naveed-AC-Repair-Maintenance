@@ -11,7 +11,7 @@ export const dubaiSportsCity: Area = {
     "AC repair and maintenance in Dubai Sports City: apartments, stadium-view flats and family homes. Servicing, leaks and installation. Open 24 hours.",
   lead: "Dubai Sports City mixes large golf-front villas with mid-rise apartment blocks. Its AC jobs run from ducted systems in big homes to split units in flats beside the stadium.",
   quickAnswer:
-    "Dubai Sports City, between Hessa Street and Al Khail Road, is built around the Dubai International Cricket Stadium, the Els Club golf course and several sports academies. Homes include Victory Heights villas and townhouses, Gallery Villas and apartment buildings such as Canal Residence. There is no metro station inside the community. Al Naveed services and repairs AC here 24 hours a day, covering ducted villas and flats.",
+    "Dubai Sports City, between Hessa Street and Al Khail Road, is built around the Dubai International Cricket Stadium, the Els Club golf course and several sports academies. Homes include Victory Heights villas and townhouses, Gallery Villas and apartment buildings such as Canal Residence. There is no metro station inside the community. AC Solutions Dubai services and repairs AC here 24 hours a day, covering ducted villas and flats.",
   landmark: {
     name: "Dubai Sports City and the golf fairways",
     scene: "hills",

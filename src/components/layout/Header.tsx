@@ -26,9 +26,9 @@ export function Logo({ onClick, tone = "light" }: { onClick?: () => void; tone?:
       <LogoMark size={40} />
       <span className="flex flex-col leading-none">
         <span
-          className={`text-[1.1875rem] font-extrabold tracking-[-0.03em] ${tone === "dark" ? "text-white" : "text-navy"}`}
+          className={`text-[1.0625rem] xs:text-[1.1875rem] font-extrabold tracking-[-0.03em] ${tone === "dark" ? "text-white" : "text-navy"}`}
         >
-          Al Naveed
+          AC Solutions Dubai
         </span>
         <span
           className={`mt-1 text-[0.75rem] font-semibold tracking-[0.01em] ${tone === "dark" ? "text-white/70" : "text-slate"}`}

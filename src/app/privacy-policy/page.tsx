@@ -6,7 +6,7 @@ import { addressOneLine, mailHref, site } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "Privacy Policy",
   description:
-    "How Al Naveed AC Repair & Maintenance collects, uses and protects the personal information you share through this website.",
+    "How AC Solutions Dubai collects, uses and protects the personal information you share through this website.",
   path: "/privacy-policy",
 });
 
@@ -46,7 +46,7 @@ const sections: LegalSection[] = [
             requests, a preferred time.
           </li>
           <li>
-            <strong>The AI assistant.</strong> The messages you type into the Al Naveed AC
+            <strong>The AI assistant.</strong> The messages you type into the AC Solutions Dubai
             Assistant.
           </li>
           <li>
@@ -134,7 +134,7 @@ const sections: LegalSection[] = [
     body: (
       <>
         <p>
-          The Al Naveed AC Assistant is an automated tool. Please do not type sensitive
+          The AC Solutions Dubai Assistant is an automated tool. Please do not type sensitive
           information into it, such as payment card numbers, passwords or identity document
           numbers. To arrange a visit, use the booking request form, phone or WhatsApp.
         </p>

@@ -41,7 +41,7 @@ export function WhyChooseUs() {
       <div className="shell grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
         <div className="lg:sticky lg:top-32 lg:self-start">
           <h2 id="why-heading" className="t-h2">
-            Why choose Al Naveed?
+            Why choose AC Solutions Dubai?
           </h2>
           <p className="t-lead mt-5 text-slate">
             We would sooner tell you what is true than what sounds impressive. These are the things

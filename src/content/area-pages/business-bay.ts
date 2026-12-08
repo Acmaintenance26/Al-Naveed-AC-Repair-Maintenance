@@ -10,7 +10,7 @@ export const businessBay: Area = {
     "AC repair and maintenance for Business Bay offices and flats. Fan coil units, thermostats, drain leaks, fit-out dust and duct cleaning, with out-of-hours visits.",
   lead: "Business Bay mixes offices and homes in the same towers. We work on both, and being open 24 hours means office work can happen after everyone has left.",
   quickAnswer:
-    "Business Bay towers are mostly cooled by district cooling, with chilled water feeding fan coil units above the ceiling of each office or apartment. Al Naveed repairs and cleans those units, thermostats, drains and ducts, and can work out of office hours because we are open 24 hours a day. Book with the form on this page, by phone or on WhatsApp.",
+    "Business Bay towers are mostly cooled by district cooling, with chilled water feeding fan coil units above the ceiling of each office or apartment. AC Solutions Dubai repairs and cleans those units, thermostats, drains and ducts, and can work out of office hours because we are open 24 hours a day. Book with the form on this page, by phone or on WhatsApp.",
   landmark: {
     name: "The Dubai Water Canal",
     scene: "canal",

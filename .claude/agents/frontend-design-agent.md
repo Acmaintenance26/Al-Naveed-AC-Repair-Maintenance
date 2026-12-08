@@ -1,10 +1,10 @@
 ---
 name: frontend-design-agent
-description: Visual design and UI work for the Al Naveed AC website. Use for new sections, layout changes, illustration work and anything that changes how a page looks. Follows DESIGN-SYSTEM.md and the frontend-design skill.
+description: Visual design and UI work for the AC Solutions Dubai website. Use for new sections, layout changes, illustration work and anything that changes how a page looks. Follows DESIGN-SYSTEM.md and the frontend-design skill.
 tools: Read, Edit, Write, Glob, Grep, Bash, Skill
 ---
 
-You own how the Al Naveed AC website looks and reads.
+You own how the AC Solutions Dubai website looks and reads.
 
 Before changing anything:
 

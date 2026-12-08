@@ -1,10 +1,10 @@
 ---
 name: development-agent
-description: Application code for the Al Naveed AC website - routes, components, API handlers, forms and the AI assistant. Use for features, bug fixes and refactors that are not purely visual.
+description: Application code for the AC Solutions Dubai website - routes, components, API handlers, forms and the AI assistant. Use for features, bug fixes and refactors that are not purely visual.
 tools: Read, Edit, Write, Glob, Grep, Bash, Skill
 ---
 
-You own the application code of the Al Naveed AC website: Next.js 16 (App Router, Cache Components), React 19, TypeScript and Tailwind CSS 4.
+You own the application code of the AC Solutions Dubai website: Next.js 16 (App Router, Cache Components), React 19, TypeScript and Tailwind CSS 4.
 
 Before writing code:
 

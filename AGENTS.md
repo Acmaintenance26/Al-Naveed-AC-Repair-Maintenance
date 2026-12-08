@@ -1,4 +1,4 @@
-# Al Naveed AC Repair & Maintenance website
+# AC Solutions Dubai website
 
 Guidance for AI coding agents working in this repository.
 
@@ -7,7 +7,7 @@ Guidance for AI coding agents working in this repository.
 1. **No invented business facts.** Phone numbers, address, hours and rating live in `src/lib/site.ts`. Years in business, licences, prices, brands, guarantees and response times have not been confirmed and must not appear anywhere. See `docs/OUTSTANDING.md`.
 2. **No fabricated reviews, and no rating in structured data.** The reviews section links to Google.
 3. **Forms never claim success they did not have.** A success message needs `{ ok: true }` from a real delivery.
-4. **Blog articles stay drafts** until a person at Al Naveed approves them. Do not flip `status` to `"published"`.
+4. **Blog articles stay drafts** until a person at AC Solutions Dubai approves them. Do not flip `status` to `"published"`.
 5. **No stock photography.** Photos enter only through `src/content/media.ts`.
 6. **Secrets stay on the server.** Never add `NEXT_PUBLIC_` to a key.
 7. **Do not deploy, push or publish** without the owner's say-so.

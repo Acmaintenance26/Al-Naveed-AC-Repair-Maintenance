@@ -10,7 +10,7 @@ export const karama: Area = {
     "AC repair and maintenance in Karama, Dubai: window and split units in low-rise flats, shops and restaurants. Drain leaks, gas loss and servicing. Open 24 hours.",
   lead: "Karama is low-rise, busy and close-knit. Its air conditioning is mostly window and split units in older blocks, with the faults that come from age, density and long hours of use.",
   quickAnswer:
-    "Karama is an established part of Bur Dubai with mostly low-rise apartment buildings, shops and restaurants, known for Karama Market and for two Red Line metro stations, ADCB and BurJuman. Most flats have window or split units, and common faults are blocked drains, gas loss in ageing units and dust-clogged coils. Al Naveed repairs and services these units 24 hours a day.",
+    "Karama is an established part of Bur Dubai with mostly low-rise apartment buildings, shops and restaurants, known for Karama Market and for two Red Line metro stations, ADCB and BurJuman. Most flats have window or split units, and common faults are blocked drains, gas loss in ageing units and dust-clogged coils. AC Solutions Dubai repairs and services these units 24 hours a day.",
   landmark: {
     name: "Karama Market and its low-rise streets",
     scene: "market",

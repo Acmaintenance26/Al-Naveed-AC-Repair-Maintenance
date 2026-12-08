@@ -11,7 +11,7 @@ import { site, telHref } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "Book an AC Service in Dubai | Booking Request",
   description:
-    "Request an AC repair, service or maintenance visit in Dubai. Send your details and Al Naveed AC Repair & Maintenance will call you to agree a time.",
+    "Request an AC repair, service or maintenance visit in Dubai. Send your details and AC Solutions Dubai will call you to agree a time.",
   path: "/book",
 });
 

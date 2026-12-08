@@ -1,4 +1,4 @@
-# Al Naveed AC Repair & Maintenance — Project Plan
+# AC Solutions Dubai — Project Plan
 
 Phase 1 deliverable. Last updated 12 November 2026.
 
@@ -14,7 +14,7 @@ Phase 1 deliverable. Last updated 12 November 2026.
 
 ### Verified business facts (from the supplied profile)
 
-- **Name:** Al Naveed AC Repair & Maintenance
+- **Name:** AC Solutions Dubai
 - **Category:** Air conditioning repair service
 - **Hours:** Open 24 hours, every day
 - **Google rating:** 4.5 from 202 reviews (snapshot supplied November 2026)
@@ -112,6 +112,6 @@ No database. No CMS. Content lives in typed files under `src/content/` so it can
 1. **No stock photography.** Photos of other companies' technicians would misrepresent the business. The site uses drawn illustrations and has image slots ready for real photos (`src/content/media.ts`).
 2. **Google rating shown, not marked up.** The rating appears on the page with a link to Google. It is not added to structured data, because Google does not allow a business to mark up third-party reviews as its own.
 3. **No reviews copied onto the site.** The reviews section links to the Google profile.
-4. **Blog articles are drafts.** Four articles are written and stay hidden in production until someone at Al Naveed approves each one.
+4. **Blog articles are drafts.** Four articles are written and stay hidden in production until someone at AC Solutions Dubai approves each one.
 5. **Forms never claim a confirmed booking.** They send a request; the confirmation message says so.
 6. **Primary number used for WhatsApp.** To be confirmed.

@@ -89,7 +89,7 @@ The site shows drawings until you add real photos. There are four slots: `hero`,
 ```ts
 hero: {
   src: "/images/technician-servicing-split-ac.jpg",
-  alt: "Al Naveed technician cleaning the filter of a wall-mounted air conditioner",
+  alt: "AC Solutions Dubai technician cleaning the filter of a wall-mounted air conditioner",
   width: 1600,
   height: 1200,
 },

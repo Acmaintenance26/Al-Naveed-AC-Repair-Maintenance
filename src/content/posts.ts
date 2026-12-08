@@ -2,7 +2,7 @@
  * Blog articles.
  *
  * Every article starts as a draft. Drafts are hidden in production and left out of the
- * sitemap until someone at Al Naveed has read the article, corrected anything that does
+ * sitemap until someone at AC Solutions Dubai has read the article, corrected anything that does
  * not match how the business works, and changed `status` to "published".
  *
  * To preview drafts locally, set SHOW_DRAFT_POSTS=true in .env.local.
@@ -37,7 +37,7 @@ export type Post = {
   relatedServices: string[];
 };
 
-const AUTHOR = "Al Naveed AC team";
+const AUTHOR = "AC Solutions Dubai team";
 
 const allPosts: Post[] = [
   {
@@ -1538,7 +1538,7 @@ const allPosts: Post[] = [
       { type: "h2", id: "being-open-24-hours", text: "Why being contactable at any hour still matters" },
       {
         type: "p",
-        text: "Al Naveed AC Repair & Maintenance is open 24 hours, every day, which matters less for the complaints that can wait and much more for the ones that genuinely cannot. A burning smell at 3am, a breaker that will not stay reset, or a server room losing cooling in July are exactly the situations an overnight call-out exists for.",
+        text: "AC Solutions Dubai is open 24 hours, every day, which matters less for the complaints that can wait and much more for the ones that genuinely cannot. A burning smell at 3am, a breaker that will not stay reset, or a server room losing cooling in July are exactly the situations an overnight call-out exists for.",
       },
       {
         type: "p",
@@ -1818,7 +1818,7 @@ const allPosts: Post[] = [
       },
       {
         type: "p",
-        text: "Al Naveed AC Repair & Maintenance offers annual maintenance contracts to both homes and businesses. What follows is a plain look at what that kind of arrangement actually changes, so you can decide whether it fits your property.",
+        text: "AC Solutions Dubai offers annual maintenance contracts to both homes and businesses. What follows is a plain look at what that kind of arrangement actually changes, so you can decide whether it fits your property.",
       },
       { type: "h2", id: "what-changes", text: "What a contract actually changes" },
       {

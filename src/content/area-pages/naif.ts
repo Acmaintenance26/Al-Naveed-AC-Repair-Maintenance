@@ -7,10 +7,10 @@ export const naif: Area = {
   title: "AC Repair & Maintenance in Naif",
   metaTitle: "AC Repair Naif, Deira | Local Workshop, Open 24 Hours",
   metaDescription:
-    "Al Naveed AC Repair & Maintenance is based on 28C Street in Naif, Deira. AC repair, servicing and gas refilling for flats, shops and offices nearby. Open 24 hours.",
+    "AC Solutions Dubai is based on 28C Street in Naif, Deira. AC repair, servicing and gas refilling for flats, shops and offices nearby. Open 24 hours.",
   lead: "Naif is where we are based. Our workshop is on 28C Street, so the flats, shops and offices around Naif Souq are our nearest customers.",
   quickAnswer:
-    "Al Naveed AC Repair & Maintenance works from a workshop at Shop 2, Ayesha Mohammed Belhool Building, 28C Street, Naif, and is open 24 hours a day. We repair, service and refill window, split and ducted air conditioners in Naif flats, shops and offices. Send the form on this page, call, or message us on WhatsApp with your building name.",
+    "AC Solutions Dubai works from a workshop at Shop 2, Ayesha Mohammed Belhool Building, 28C Street, Naif, and is open 24 hours a day. We repair, service and refill window, split and ducted air conditioners in Naif flats, shops and offices. Send the form on this page, call, or message us on WhatsApp with your building name.",
   landmark: {
     name: "Naif Souq",
     scene: "souq",

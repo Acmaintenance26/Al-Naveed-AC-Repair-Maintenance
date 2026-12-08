@@ -58,7 +58,7 @@ Supply any of these and they can be added. They would strengthen the site consid
 
 ## 5. Blog articles
 
-**15 articles were published on 18 November 2026 at the owner's instruction, without a technician reading them first.** This skipped the normal step in `docs/CONTENT-GUIDE.md` (have someone who does the work read each article and correct anything that does not match your practice). They contain no invented prices, years in business, licence numbers, brand names or guarantees, but the *procedures and general claims* in them (how to clean a filter, what a service includes, how systems differ, and so on) have not been checked against how Al Naveed actually works. Please read these live articles when you have a chance, and tell us what to fix if anything is wrong:
+**15 articles were published on 18 November 2026 at the owner's instruction, without a technician reading them first.** This skipped the normal step in `docs/CONTENT-GUIDE.md` (have someone who does the work read each article and correct anything that does not match your practice). They contain no invented prices, years in business, licence numbers, brand names or guarantees, but the *procedures and general claims* in them (how to clean a filter, what a service includes, how systems differ, and so on) have not been checked against how AC Solutions Dubai actually works. Please read these live articles when you have a chance, and tell us what to fix if anything is wrong:
 
 5. AC freezing up in Dubai: causes, warning signs and solutions
 6. How to reduce your AC electricity bill in Dubai

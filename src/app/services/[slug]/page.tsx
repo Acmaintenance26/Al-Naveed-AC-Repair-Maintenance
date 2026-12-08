@@ -50,7 +50,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
         title={service.title}
         lead={service.lead}
         actions
-        whatsappMessage={`Hello Al Naveed AC, I need help with ${name}.`}
+        whatsappMessage={`Hello AC Solutions Dubai, I need help with ${name}.`}
         bookHref={`/book?service=${service.slug}`}
       />
 
@@ -189,7 +189,7 @@ export default async function ServicePage({ params }: PageProps<"/services/[slug
       <CtaBand
         title={`Need ${name} in Dubai?`}
         serviceSlug={service.slug}
-        whatsappMessage={`Hello Al Naveed AC, I need help with ${name}.`}
+        whatsappMessage={`Hello AC Solutions Dubai, I need help with ${name}.`}
       />
       <JsonLd data={[serviceSchema(service), faqSchema(service.faqs)]} />
     </>

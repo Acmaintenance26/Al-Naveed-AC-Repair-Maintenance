@@ -10,7 +10,7 @@ export const alQuoz: Area = {
     "AC repair and maintenance in Al Quoz: warehouses, showrooms, workshops and offices. Packaged, ducted and split units, with after-hours visits. Open 24 hours.",
   lead: "Al Quoz is where Dubai stores, repairs, sells and increasingly exhibits things. The buildings are big, the roofs are busy and the air conditioning has a lot of space to cool.",
   quickAnswer:
-    "Al Quoz lies between Sheikh Zayed Road and Al Khail Road and is split into industrial and residential zones. Most commercial buildings here use packaged rooftop units, ducted splits or wall splits, and large open spaces make airflow and dust the main problems. Al Naveed repairs and services these systems 24 hours a day, so work can be done after a warehouse or showroom closes.",
+    "Al Quoz lies between Sheikh Zayed Road and Al Khail Road and is split into industrial and residential zones. Most commercial buildings here use packaged rooftop units, ducted splits or wall splits, and large open spaces make airflow and dust the main problems. AC Solutions Dubai repairs and services these systems 24 hours a day, so work can be done after a warehouse or showroom closes.",
   landmark: {
     name: "Al Quoz warehouses and Alserkal Avenue",
     scene: "warehouses",

@@ -10,7 +10,7 @@ export const alWarqa: Area = {
     "AC repair and maintenance in Al Warqa, Dubai: large family villas and majlis rooms. Split and ducted units, servicing and leaks. Open 24 hours.",
   lead: "Al Warqa is a suburb of large family villas on generous plots. Its AC work is about many rooms, several units and keeping a big house comfortable.",
   quickAnswer:
-    "Al Warqa is divided into five parts: Al Warqa 1 to 4 are mainly residential, with large villas of three to six bedrooms and some apartments, and Al Warqa 5 is taken up by Dubai Safari Park. It lies near Mirdif, International City and Dragon Mart. Al Naveed services and repairs AC in Al Warqa homes 24 hours a day, including multiple split units, ducted systems, majlis rooms and outdoor units.",
+    "Al Warqa is divided into five parts: Al Warqa 1 to 4 are mainly residential, with large villas of three to six bedrooms and some apartments, and Al Warqa 5 is taken up by Dubai Safari Park. It lies near Mirdif, International City and Dragon Mart. AC Solutions Dubai services and repairs AC in Al Warqa homes 24 hours a day, including multiple split units, ducted systems, majlis rooms and outdoor units.",
   landmark: {
     name: "Al Warqa villa streets",
     scene: "ranches",

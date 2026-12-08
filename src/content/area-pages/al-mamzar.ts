@@ -10,7 +10,7 @@ export const alMamzar: Area = {
     "AC repair and maintenance in Al Mamzar, Dubai: older villas and low-rise flats by the coast. Servicing, salt-air care, leaks and replacements. Open 24 hours.",
   lead: "Al Mamzar is a coastal district of older villas and low-rise flats. Its AC work is shaped by sea air, long-serving units and quiet family streets.",
   quickAnswer:
-    "Al Mamzar lies on the coast in north-east Dubai, beside Al Mamzar Beach Park and close to Al Nahda and the Sharjah border. It has older villas, low-rise apartment buildings and quiet residential streets. Salt and humidity affect outdoor units, and many systems are mature. Al Naveed services and repairs AC in Al Mamzar 24 hours a day.",
+    "Al Mamzar lies on the coast in north-east Dubai, beside Al Mamzar Beach Park and close to Al Nahda and the Sharjah border. It has older villas, low-rise apartment buildings and quiet residential streets. Salt and humidity affect outdoor units, and many systems are mature. AC Solutions Dubai services and repairs AC in Al Mamzar 24 hours a day.",
   landmark: {
     name: "Al Mamzar coastal streets",
     scene: "windtowers",

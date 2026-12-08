@@ -11,7 +11,7 @@ export const alSufouh: Area = {
     "AC repair and maintenance in Al Sufouh, Dubai: villas, apartments and staff housing near the coast. Servicing, salt-air care, leaks and replacements. Open 24 hours.",
   lead: "Al Sufouh is a coastal district between Dubai Internet City and Palm Jumeirah. Its AC work is shaped by sea air, villas and flats, and staff housing.",
   quickAnswer:
-    "Al Sufouh lies on the coast between Dubai Internet City and Palm Jumeirah, with villas, apartment buildings, staff accommodation and some campuses, and a tram line along Al Sufouh Road. Salt in the air and humidity near the coast affect outdoor units and metal parts. Al Naveed services and repairs AC in Al Sufouh 24 hours a day, including coil cleaning and drains.",
+    "Al Sufouh lies on the coast between Dubai Internet City and Palm Jumeirah, with villas, apartment buildings, staff accommodation and some campuses, and a tram line along Al Sufouh Road. Salt in the air and humidity near the coast affect outdoor units and metal parts. AC Solutions Dubai services and repairs AC in Al Sufouh 24 hours a day, including coil cleaning and drains.",
   landmark: {
     name: "Al Sufouh coastal streets",
     scene: "windtowers",

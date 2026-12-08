@@ -10,7 +10,7 @@ export const motorCity: Area = {
     "AC repair and maintenance in Motor City, Dubai: Uptown flats, Green Community townhouses and Business Park offices. Servicing and leaks. Open 24 hours.",
   lead: "Motor City is a Union Properties community built around the Dubai Autodrome. Its AC needs split between low-rise flats, lakeside townhouses and business-park offices.",
   quickAnswer:
-    "Motor City has three parts: Uptown Motor City, mostly low-rise apartment buildings in clusters; Green Community Motor City, a gated area of villas and townhouses around a lake; and Business Park Motor City, with offices. It has no metro station, and buses link it to the wider city. Al Naveed services and repairs AC in all three parts, 24 hours a day, from split units in flats to ducted systems in townhouses.",
+    "Motor City has three parts: Uptown Motor City, mostly low-rise apartment buildings in clusters; Green Community Motor City, a gated area of villas and townhouses around a lake; and Business Park Motor City, with offices. It has no metro station, and buses link it to the wider city. AC Solutions Dubai services and repairs AC in all three parts, 24 hours a day, from split units in flats to ducted systems in townhouses.",
   landmark: {
     name: "Uptown Motor City streets",
     scene: "street",

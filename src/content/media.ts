@@ -29,7 +29,7 @@ export const media: Record<MediaSlot, Photo | null> = {
   hero: null,
   technician: {
     src: "/images/technician-rooftop-condenser-units.jpg",
-    alt: "Al Naveed AC technician servicing outdoor condenser units on a Dubai rooftop",
+    alt: "AC Solutions Dubai technician servicing outdoor condenser units on a Dubai rooftop",
     width: 800,
     height: 777,
   },
@@ -47,7 +47,7 @@ export const media: Record<MediaSlot, Photo | null> = {
   },
   about: {
     src: "/images/al-naveed-workshop-storefront-naif.jpg",
-    alt: "The Al Naveed AC workshop and showroom front on 28C Street, Naif, Deira",
+    alt: "The AC Solutions Dubai workshop and showroom front on 28C Street, Naif, Deira",
     width: 812,
     height: 499,
   },

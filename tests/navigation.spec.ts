@@ -35,7 +35,7 @@ test.describe("desktop navigation", () => {
     await page.goto("/");
     const nav = page.getByRole("navigation", { name: "Main" });
     for (const [name, url, heading] of [
-      ["About us", "/about", "About Al Naveed AC Repair & Maintenance"],
+      ["About us", "/about", "About AC Solutions Dubai"],
       ["Guides", "/blog", "AC guides and advice"],
       ["Contact", "/contact", "Contact us"],
     ]) {
@@ -43,7 +43,7 @@ test.describe("desktop navigation", () => {
       await expect(page).toHaveURL(new RegExp(`${url}$`));
       await expect(page.getByRole("heading", { level: 1 })).toHaveText(heading);
     }
-    await page.getByRole("link", { name: /Al Naveed.*home page/ }).first().click();
+    await page.getByRole("link", { name: /AC Solutions Dubai.*home page/ }).first().click();
     await expect(page).toHaveURL(/\/$/);
   });
 

@@ -143,7 +143,7 @@ export function EnquiryForm({
     const valid = validate();
     if (!valid) return;
     window.open(
-      whatsappHref(`Hello Al Naveed AC.\n${enquirySummary(valid.data, labelFor(valid.data.service))}`),
+      whatsappHref(`Hello AC Solutions Dubai.\n${enquirySummary(valid.data, labelFor(valid.data.service))}`),
       "_blank",
       "noopener,noreferrer",
     );
@@ -179,7 +179,7 @@ export function EnquiryForm({
   }
 
   if (status.state === "fallback") {
-    const message = `Hello Al Naveed AC.\n${enquirySummary(status.data, labelFor(status.data.service))}`;
+    const message = `Hello AC Solutions Dubai.\n${enquirySummary(status.data, labelFor(status.data.service))}`;
     return (
       <div
         ref={resultRef}

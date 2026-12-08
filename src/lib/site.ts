@@ -5,8 +5,8 @@
  */
 
 export const site = {
-  name: "Al Naveed AC Repair & Maintenance",
-  shortName: "Al Naveed AC",
+  name: "AC Solutions Dubai",
+  shortName: "AC Solutions",
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.alnaveedac.com").replace(/\/$/, ""),
   description:
     "AC repair, maintenance, servicing and installation in Dubai from a workshop in Naif, Deira. Open 24 hours, every day.",
@@ -47,7 +47,7 @@ export const telHref = (e164: string = site.phone.primary.e164) => `tel:${e164}`
 export const mailHref = `mailto:${site.email}`;
 
 export function whatsappHref(message?: string) {
-  const text = message ?? "Hello Al Naveed AC, I need help with my air conditioner.";
+  const text = message ?? "Hello AC Solutions Dubai, I need help with my air conditioner.";
   return `https://wa.me/${site.whatsapp.number}?text=${encodeURIComponent(text)}`;
 }
 

@@ -11,7 +11,7 @@ export const oudMetha: Area = {
     "AC repair and maintenance in Oud Metha, Dubai: apartment buildings, clinics, offices and shops near the creek. Servicing, leaks and replacements. Open 24 hours.",
   lead: "Oud Metha is a central district of apartment buildings, clinics and offices near the creek. Its AC work is dense, varied and often needs careful timing.",
   quickAnswer:
-    "Oud Metha is a central district on the Bur Dubai side of Dubai Creek, with apartment buildings, healthcare facilities, offices, schools and small shops, and a Red Line metro station. Buildings are of mixed age, so units range from long-serving splits to newer systems. Al Naveed services and repairs AC in Oud Metha 24 hours a day, for flats, clinics, offices and shops.",
+    "Oud Metha is a central district on the Bur Dubai side of Dubai Creek, with apartment buildings, healthcare facilities, offices, schools and small shops, and a Red Line metro station. Buildings are of mixed age, so units range from long-serving splits to newer systems. AC Solutions Dubai services and repairs AC in Oud Metha 24 hours a day, for flats, clinics, offices and shops.",
   landmark: {
     name: "Oud Metha streets and buildings",
     scene: "market",

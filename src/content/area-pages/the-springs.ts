@@ -11,7 +11,7 @@ export const theSprings: Area = {
     "AC repair and maintenance in The Springs, Emirates Living: townhouses and villas with ducted and split systems. Servicing and leaks. Open 24 hours.",
   lead: "The Springs is a gated Emaar community of townhouses and villas, among the older villa areas in Dubai. Its air conditioning is often well into mid-life, which changes what good care looks like.",
   quickAnswer:
-    "The Springs, part of Emaar's Emirates Living, has around 4,800 villas and townhouses in about fifteen gated sub-communities, with lakes, parks, a souk and no metro station. Homes are usually two or three bedrooms with ducted or split systems, many installed when the community was built. Al Naveed services and repairs these 24 hours a day, including ageing units, drains and replacements.",
+    "The Springs, part of Emaar's Emirates Living, has around 4,800 villas and townhouses in about fifteen gated sub-communities, with lakes, parks, a souk and no metro station. Homes are usually two or three bedrooms with ducted or split systems, many installed when the community was built. AC Solutions Dubai services and repairs these 24 hours a day, including ageing units, drains and replacements.",
   landmark: {
     name: "The Springs lakes and townhouses",
     scene: "lakes",

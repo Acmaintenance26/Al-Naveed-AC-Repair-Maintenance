@@ -10,7 +10,7 @@ export const barshaHeights: Area = {
     "AC repair and maintenance in Barsha Heights (TECOM): chilled-water fan coil units, thermostats, valves, drains and duct cleaning for flats and offices. 24 hours.",
   lead: "Barsha Heights is a district of towers where the cooling arrives as chilled water. The work inside the flat is the fan coil unit, its valve, its drain and its thermostat.",
   quickAnswer:
-    "Barsha Heights, formerly known as TECOM, is a tower district of apartments, hotel apartments and offices. It is served by an Empower district cooling plant, so most flats and offices have chilled-water fan coil units above the ceiling and no outdoor compressor. Common faults are stuck valve actuators, blocked drains, noisy fans and thermostat problems. Al Naveed repairs these units 24 hours a day.",
+    "Barsha Heights, formerly known as TECOM, is a tower district of apartments, hotel apartments and offices. It is served by an Empower district cooling plant, so most flats and offices have chilled-water fan coil units above the ceiling and no outdoor compressor. Common faults are stuck valve actuators, blocked drains, noisy fans and thermostat problems. AC Solutions Dubai repairs these units 24 hours a day.",
   landmark: {
     name: "Barsha Heights towers and district cooling plant",
     scene: "heights",

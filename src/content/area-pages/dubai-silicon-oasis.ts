@@ -10,7 +10,7 @@ export const dubaiSiliconOasis: Area = {
     "AC repair and maintenance in Dubai Silicon Oasis: apartments, townhouses and tech-park offices. Servicing, leaks and installation. Open 24 hours.",
   lead: "Dubai Silicon Oasis is a government-backed tech free zone and a residential community. Its AC work spans student studios, family flats, villa compounds and small tech offices.",
   quickAnswer:
-    "Dubai Silicon Oasis (DSO), at the junction of Dubai–Al Ain Road and Sheikh Mohammed Bin Zayed Road, combines a technology free zone with mid-rise apartment buildings, gated villa compounds such as Cedre Villas and small offices. There is no direct metro station, so most residents rely on buses and cars. Al Naveed services and repairs AC here 24 hours a day, including units in flats, offices and townhouses.",
+    "Dubai Silicon Oasis (DSO), at the junction of Dubai–Al Ain Road and Sheikh Mohammed Bin Zayed Road, combines a technology free zone with mid-rise apartment buildings, gated villa compounds such as Cedre Villas and small offices. There is no direct metro station, so most residents rely on buses and cars. AC Solutions Dubai services and repairs AC here 24 hours a day, including units in flats, offices and townhouses.",
   landmark: {
     name: "Dubai Silicon Oasis apartment clusters",
     scene: "clusters",

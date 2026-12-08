@@ -10,7 +10,7 @@ export const alJaddaf: Area = {
     "AC repair and maintenance in Al Jaddaf and Culture Village, Dubai: creek-side tower flats and offices. Servicing, leaks and fan-coil units. Open 24 hours.",
   lead: "Al Jaddaf is a creek-side district of residential towers and healthcare and office buildings. Its AC work is mostly flats in mid-rise and high-rise buildings.",
   quickAnswer:
-    "Al Jaddaf lies on the Bur Dubai side of Dubai Creek, with residential towers, Culture Village, offices and the healthcare zone nearby, and a metro station on the Green Line. Flats use split units or, in some towers, fan-coil units supplied by the building. Al Naveed services and repairs AC in Al Jaddaf 24 hours a day, covering the equipment inside the flat or office.",
+    "Al Jaddaf lies on the Bur Dubai side of Dubai Creek, with residential towers, Culture Village, offices and the healthcare zone nearby, and a metro station on the Green Line. Flats use split units or, in some towers, fan-coil units supplied by the building. AC Solutions Dubai services and repairs AC in Al Jaddaf 24 hours a day, covering the equipment inside the flat or office.",
   landmark: {
     name: "Al Jaddaf creek-side towers",
     scene: "canal",

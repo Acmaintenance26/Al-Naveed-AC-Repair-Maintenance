@@ -11,7 +11,7 @@ export const portSaeed: Area = {
     "AC repair and maintenance in Port Saeed, Deira: trading offices, workshops, shops and older flats near the creek. Servicing, leaks and replacements. Open 24 hours.",
   lead: "Port Saeed is a busy Deira district of trading offices, shops and older flats. Its AC work is mostly commercial units and long-serving split units in dense buildings.",
   quickAnswer:
-    "Port Saeed lies on the Deira side of Dubai Creek, close to Deira City Centre and the airport, with trading offices, small workshops, shops and older apartment buildings. Many units are mature and run long hours in crowded buildings. Al Naveed's workshop is in Naif, Deira, and we service and repair AC in Port Saeed 24 hours a day.",
+    "Port Saeed lies on the Deira side of Dubai Creek, close to Deira City Centre and the airport, with trading offices, small workshops, shops and older apartment buildings. Many units are mature and run long hours in crowded buildings. AC Solutions Dubai's workshop is in Naif, Deira, and we service and repair AC in Port Saeed 24 hours a day.",
   landmark: {
     name: "Port Saeed streets",
     scene: "market",

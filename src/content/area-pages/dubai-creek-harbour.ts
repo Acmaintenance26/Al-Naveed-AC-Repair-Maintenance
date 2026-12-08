@@ -11,7 +11,7 @@ export const dubaiCreekHarbour: Area = {
     "AC repair and maintenance in Dubai Creek Harbour: modern tower flats and waterfront homes. Servicing, leaks, fan-coil units and thermostats. Open 24 hours.",
   lead: "Dubai Creek Harbour is a modern waterfront community of apartment towers. Its AC work is mostly fan-coil units, thermostats and drains in newer buildings.",
   quickAnswer:
-    "Dubai Creek Harbour is an Emaar waterfront community on the creek near Ras Al Khor, with apartment towers, a marina and a growing set of public spaces. Many flats are cooled by fan-coil units connected to building cooling systems, which are controlled by the building. Al Naveed services and repairs the indoor side of these systems and standalone units 24 hours a day, and advises on which faults need building management.",
+    "Dubai Creek Harbour is an Emaar waterfront community on the creek near Ras Al Khor, with apartment towers, a marina and a growing set of public spaces. Many flats are cooled by fan-coil units connected to building cooling systems, which are controlled by the building. AC Solutions Dubai services and repairs the indoor side of these systems and standalone units 24 hours a day, and advises on which faults need building management.",
   landmark: {
     name: "Dubai Creek Harbour waterfront",
     scene: "creek",

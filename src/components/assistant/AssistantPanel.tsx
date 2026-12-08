@@ -189,7 +189,7 @@ export function AssistantPanel({ open, messages, setMessages, onClose }: Props) 
         {open && (
           <m.div
             role="dialog"
-            aria-label="Al Naveed AC Assistant"
+            aria-label="AC Solutions Dubai Assistant"
             data-assistant-panel
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
@@ -201,7 +201,7 @@ export function AssistantPanel({ open, messages, setMessages, onClose }: Props) 
               <LogoMark size={36} />
               <div className="min-w-0 flex-1">
                 <h2 className="truncate text-[1rem] leading-tight font-bold text-white">
-                  Al Naveed AC Assistant
+                  AC Solutions Dubai Assistant
                 </h2>
                 <p className="text-[0.8125rem] leading-tight text-white/70">
                   AI assistant. General answers only.

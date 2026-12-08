@@ -11,7 +11,7 @@ export const jebelAli: Area = {
     "AC repair and maintenance in Jebel Ali, Dubai: Jebel Ali Village villas, staff accommodation and industrial units. Servicing and repairs. Open 24 hours.",
   lead: "Jebel Ali combines a port and free zones with staff housing and the villas of Jebel Ali Village. Its AC work is dust, heat and long hours.",
   quickAnswer:
-    "Jebel Ali, in south-west Dubai, is known for its port, free zones and industrial areas, and it also has residential communities such as Jebel Ali Village and housing for staff. Homes and rooms use split units and ducted systems, often under heavy use. Dust, heat and long working hours shape AC care. Al Naveed services and repairs AC in Jebel Ali 24 hours a day.",
+    "Jebel Ali, in south-west Dubai, is known for its port, free zones and industrial areas, and it also has residential communities such as Jebel Ali Village and housing for staff. Homes and rooms use split units and ducted systems, often under heavy use. Dust, heat and long working hours shape AC care. AC Solutions Dubai services and repairs AC in Jebel Ali 24 hours a day.",
   landmark: {
     name: "Jebel Ali industrial and residential areas",
     scene: "warehouses",

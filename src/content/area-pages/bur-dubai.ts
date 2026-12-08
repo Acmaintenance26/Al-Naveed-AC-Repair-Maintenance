@@ -10,7 +10,7 @@ export const burDubai: Area = {
     "AC repair and maintenance in Bur Dubai: older flats, souq shops, hotels and offices around Al Fahidi and Al Ghubaiba. Split, window and ducted units. Open 24 hours.",
   lead: "Bur Dubai is the oldest part of the city, on the south bank of the Creek. Its air conditioning serves heritage lanes, souq shops, hotels, offices and crowded old blocks.",
   quickAnswer:
-    "Bur Dubai lies on the south side of Dubai Creek and includes Al Fahidi, Al Ghubaiba, Al Mankhool and the waterfront at Al Seef. Buildings range from heritage houses and souq shops to older flats, hotels and offices, so AC is a mix of window, split, ducted and chilled-water systems. Al Naveed repairs and services these across Bur Dubai, 24 hours a day, with extra care in older buildings.",
+    "Bur Dubai lies on the south side of Dubai Creek and includes Al Fahidi, Al Ghubaiba, Al Mankhool and the waterfront at Al Seef. Buildings range from heritage houses and souq shops to older flats, hotels and offices, so AC is a mix of window, split, ducted and chilled-water systems. AC Solutions Dubai repairs and services these across Bur Dubai, 24 hours a day, with extra care in older buildings.",
   landmark: {
     name: "Al Fahidi wind tower houses",
     scene: "windtowers",

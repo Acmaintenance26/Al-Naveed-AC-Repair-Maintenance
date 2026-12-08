@@ -14,7 +14,7 @@ const AssistantPanel = dynamic(
 export const WELCOME: ChatMessage = {
   role: "assistant",
   content:
-    "Hello. I'm the Al Naveed AC Assistant, an AI assistant. I can explain our services, help you make sense of an AC problem, or point you to the right page. I can't quote prices or confirm appointments, but I can show you how to reach the team.\n\nWhat is your AC doing?",
+    "Hello. I'm the AC Solutions Dubai Assistant, an AI assistant. I can explain our services, help you make sense of an AC problem, or point you to the right page. I can't quote prices or confirm appointments, but I can show you how to reach the team.\n\nWhat is your AC doing?",
 };
 
 export function AssistantLauncher() {

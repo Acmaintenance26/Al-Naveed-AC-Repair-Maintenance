@@ -10,7 +10,7 @@ import { mailHref, site, telHref, whatsappHref } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "Contact Us | Call, WhatsApp or Visit in Naif, Deira",
   description:
-    "Contact Al Naveed AC Repair & Maintenance: call +971 50 297 7603, WhatsApp, email or visit Shop 2, Ayesha Mohammed Belhool Building, Naif, Deira. Open 24 hours.",
+    "Contact AC Solutions Dubai: call +971 50 297 7603, WhatsApp, email or visit Shop 2, Ayesha Mohammed Belhool Building, Naif, Deira. Open 24 hours.",
   path: "/contact",
 });
 

@@ -10,7 +10,7 @@ export const arabianRanches: Area = {
     "AC repair and maintenance in Arabian Ranches and Arabian Ranches 2: villas with ducted and split systems, servicing, leaks, airflow faults. Open 24 hours.",
   lead: "Arabian Ranches is a family villa community with golf and polo grounds. Its air conditioning is mostly ducted systems in large homes, with different problems from a flat.",
   quickAnswer:
-    "Arabian Ranches is an Emaar villa community with an 18-hole golf club, the Dubai Polo & Equestrian Club and the Ranches Souk, plus the newer Arabian Ranches 2. Homes are mostly villas with ducted or multiple split systems, and large gardens and sandy winds add dust. Al Naveed services and repairs these systems 24 hours a day, including airflow, thermostat and drain faults.",
+    "Arabian Ranches is an Emaar villa community with an 18-hole golf club, the Dubai Polo & Equestrian Club and the Ranches Souk, plus the newer Arabian Ranches 2. Homes are mostly villas with ducted or multiple split systems, and large gardens and sandy winds add dust. AC Solutions Dubai services and repairs these systems 24 hours a day, including airflow, thermostat and drain faults.",
   landmark: {
     name: "Arabian Ranches Golf Club and polo grounds",
     scene: "ranches",

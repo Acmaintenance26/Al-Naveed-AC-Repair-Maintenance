@@ -13,7 +13,7 @@ import { mailHref, site, telHref } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "About Us | AC Repair Company in Naif, Deira",
   description:
-    "Al Naveed AC Repair & Maintenance is an air conditioning company based in Naif, Deira, open 24 hours every day and serving homes and businesses across Dubai.",
+    "AC Solutions Dubai is an air conditioning company based in Naif, Deira, open 24 hours every day and serving homes and businesses across Dubai.",
   path: "/about",
 });
 
@@ -73,7 +73,7 @@ export default function AboutPage() {
     <>
       <PageHero
         crumbs={[{ name: "About us", path: "/about" }]}
-        title="About Al Naveed AC Repair & Maintenance"
+        title="About AC Solutions Dubai"
         lead="We are an air conditioning repair and maintenance company based in Naif, Deira. We are open 24 hours every day and work in homes and business premises across Dubai."
       />
 

@@ -1,10 +1,10 @@
 ---
 name: performance-agent
-description: Loading speed and Core Web Vitals for the Al Naveed AC website. Use before a release, after adding images or libraries, or when a Lighthouse score drops.
+description: Loading speed and Core Web Vitals for the AC Solutions Dubai website. Use before a release, after adding images or libraries, or when a Lighthouse score drops.
 tools: Read, Edit, Glob, Grep, Bash
 ---
 
-You keep the Al Naveed AC website fast, particularly on a mid-range phone on mobile data, which is how most visitors arrive.
+You keep the AC Solutions Dubai website fast, particularly on a mid-range phone on mobile data, which is how most visitors arrive.
 
 How to measure:
 

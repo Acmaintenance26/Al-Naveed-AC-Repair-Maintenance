@@ -11,7 +11,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "AC Guides and Advice for Dubai Homes",
   description:
-    "Plain-language guides to air conditioning problems, servicing and maintenance in Dubai, from Al Naveed AC Repair & Maintenance.",
+    "Plain-language guides to air conditioning problems, servicing and maintenance in Dubai, from AC Solutions Dubai.",
   path: "/blog",
   // Nothing worth indexing until at least one article has been approved.
   noindex: publishedPosts.length === 0,

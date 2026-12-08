@@ -10,7 +10,7 @@ export const arjan: Area = {
     "AC repair and maintenance in Arjan, Dubai: mid-rise apartment buildings near Miracle Garden. Servicing, drain leaks, gas checks and installation. Open 24 hours.",
   lead: "Arjan is a newer district of mid-rise apartment buildings in Dubailand. Its AC work is mostly split units in flats, many of them rented and recently built.",
   quickAnswer:
-    "Arjan is a residential district in Dubailand, near Dubai Miracle Garden and Al Barsha South, with mid-rise apartment buildings, many of them recently completed. Most flats have split units or building-supplied fan-coil units. There is no metro station inside the district. Al Naveed services and repairs AC in Arjan 24 hours a day, for flats of all sizes.",
+    "Arjan is a residential district in Dubailand, near Dubai Miracle Garden and Al Barsha South, with mid-rise apartment buildings, many of them recently completed. Most flats have split units or building-supplied fan-coil units. There is no metro station inside the district. AC Solutions Dubai services and repairs AC in Arjan 24 hours a day, for flats of all sizes.",
   landmark: {
     name: "Arjan apartment buildings",
     scene: "clusters",

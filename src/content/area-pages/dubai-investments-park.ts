@@ -10,7 +10,7 @@ export const dubaiInvestmentsPark: Area = {
     "AC repair and maintenance in Dubai Investments Park (DIP): villas, flats, staff quarters and offices. Servicing and repairs. Open 24 hours.",
   lead: "Dubai Investments Park is a large mixed-use zone of homes, offices and industry. Its AC work ranges from villas and flats to staff accommodation and warehouses.",
   quickAnswer:
-    "Dubai Investments Park (DIP), near Jebel Ali off Sheikh Mohammed Bin Zayed Road, has residential, commercial and industrial zones. Residential areas include Green Community, DIP 1 and DIP 2, with villas, townhouses, apartments and staff quarters. Al Naveed services and repairs AC across DIP 24 hours a day, covering ducted villas, split-unit flats and commercial premises.",
+    "Dubai Investments Park (DIP), near Jebel Ali off Sheikh Mohammed Bin Zayed Road, has residential, commercial and industrial zones. Residential areas include Green Community, DIP 1 and DIP 2, with villas, townhouses, apartments and staff quarters. AC Solutions Dubai services and repairs AC across DIP 24 hours a day, covering ducted villas, split-unit flats and commercial premises.",
   landmark: {
     name: "Green Community in DIP",
     scene: "ranches",

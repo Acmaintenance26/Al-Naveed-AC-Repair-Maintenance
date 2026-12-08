@@ -43,13 +43,13 @@ export const services: Service[] = [
     title: "AC Repair in Dubai",
     metaTitle: "AC Repair Dubai | Open 24 Hours",
     metaDescription:
-      "AC not cooling, leaking or tripping the breaker? Al Naveed repairs split, ducted, window and central air conditioners across Dubai, 24 hours a day.",
+      "AC not cooling, leaking or tripping the breaker? AC Solutions Dubai repairs split, ducted, window and central air conditioners across Dubai, 24 hours a day.",
     summary:
       "Fault-finding and repair for air conditioners that have stopped cooling, started leaking or won't switch on.",
     lead: "When the air conditioner stops cooling, leaks or refuses to start, a technician inspects it, finds the cause and tells you what repair is recommended.",
     intro: [
       "Most AC breakdowns in Dubai trace back to a handful of causes: a failed capacitor or contactor, a blocked drain line, a refrigerant leak, a seized fan motor, or a coil so clogged with dust that the system can no longer move heat. From the outside these faults look alike. The room is warm and the unit is making the wrong noise. Telling them apart takes gauges, a meter and a proper look at both the indoor and outdoor units.",
-      "Al Naveed AC Repair & Maintenance works on residential and commercial systems from a workshop in Naif, Deira, and is open 24 hours every day.",
+      "AC Solutions Dubai works on residential and commercial systems from a workshop in Naif, Deira, and is open 24 hours every day.",
     ],
     signsTitle: "Problems we are called out for",
     signs: [
@@ -616,7 +616,7 @@ export const services: Service[] = [
     title: "Emergency AC Repair in Dubai",
     metaTitle: "Emergency AC Repair Dubai | 24 Hours, Every Day",
     metaDescription:
-      "AC failed at night or in peak heat? Al Naveed AC Repair & Maintenance is open 24 hours, every day, across Dubai. Call or WhatsApp now.",
+      "AC failed at night or in peak heat? AC Solutions Dubai is open 24 hours, every day, across Dubai. Call or WhatsApp now.",
     summary:
       "Open 24 hours, every day, for breakdowns that cannot wait until morning.",
     lead: "Air conditioners do not wait for office hours to fail. We are open 24 hours, every day. Call or WhatsApp and tell us where you are and what has happened.",

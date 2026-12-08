@@ -10,7 +10,7 @@ export const downtownDubai: Area = {
     "AC repair and maintenance for Downtown Dubai apartments and offices: fan coil units, thermostats, valve actuators, drain lines and duct cleaning. Open 24 hours.",
   lead: "For apartments and offices in the towers around Burj Khalifa. Most are cooled by chilled water, so the work is on the fan coil unit, thermostat and ducts inside your property.",
   quickAnswer:
-    "Most Downtown Dubai towers are cooled by district cooling: chilled water from a central plant runs through a fan coil unit above your ceiling. The building supplies the water, but the fan coil unit, valve, thermostat, drain and ducts inside your apartment or office are usually yours to maintain. Al Naveed repairs and cleans all of those, 24 hours a day.",
+    "Most Downtown Dubai towers are cooled by district cooling: chilled water from a central plant runs through a fan coil unit above your ceiling. The building supplies the water, but the fan coil unit, valve, thermostat, drain and ducts inside your apartment or office are usually yours to maintain. AC Solutions Dubai repairs and cleans all of those, 24 hours a day.",
   landmark: {
     name: "Burj Khalifa and the Dubai Fountain",
     scene: "burj",

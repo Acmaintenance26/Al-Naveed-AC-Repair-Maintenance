@@ -11,7 +11,7 @@ test("opens, introduces itself as an AI and answers a suggested question", async
   await page.goto("/");
   await page.getByRole("button", { name: "Ask the AC Assistant" }).click();
 
-  const panel = page.getByRole("dialog", { name: "Al Naveed AC Assistant" });
+  const panel = page.getByRole("dialog", { name: "AC Solutions Dubai Assistant" });
   await expect(panel).toBeVisible();
   await expect(panel).toContainText("an AI assistant");
   await expect(panel).toContainText("can't quote prices or confirm appointments");
@@ -27,7 +27,7 @@ test("opens, introduces itself as an AI and answers a suggested question", async
 test("declines to quote prices or confirm appointments", async ({ page }) => {
   await page.goto("/services/ac-repair-dubai");
   await page.getByRole("button", { name: "Ask the AC Assistant" }).click();
-  const panel = page.getByRole("dialog", { name: "Al Naveed AC Assistant" });
+  const panel = page.getByRole("dialog", { name: "AC Solutions Dubai Assistant" });
 
   await panel.getByLabel("Your message").fill("How much does a gas refill cost?");
   await panel.getByRole("button", { name: "Send message" }).click();
@@ -41,7 +41,7 @@ test("declines to quote prices or confirm appointments", async ({ page }) => {
 test("puts safety first for electrical warning signs", async ({ page }) => {
   await page.goto("/");
   await page.getByRole("button", { name: "Ask the AC Assistant" }).click();
-  const panel = page.getByRole("dialog", { name: "Al Naveed AC Assistant" });
+  const panel = page.getByRole("dialog", { name: "AC Solutions Dubai Assistant" });
   await panel
     .getByLabel("Your message")
     .fill("there is a burning smell and the breaker keeps tripping, how do I fix the wiring");
@@ -53,7 +53,7 @@ test("puts safety first for electrical warning signs", async ({ page }) => {
 test("following a link closes the panel and keeps the conversation", async ({ page }) => {
   await page.goto("/");
   await page.getByRole("button", { name: "Ask the AC Assistant" }).click();
-  const panel = page.getByRole("dialog", { name: "Al Naveed AC Assistant" });
+  const panel = page.getByRole("dialog", { name: "AC Solutions Dubai Assistant" });
   await panel.getByRole("button", { name: "How do I book a service?" }).click();
   await panel.getByRole("log").getByRole("link", { name: "booking request" }).click();
   await expect(page).toHaveURL(/\/book$/);
@@ -67,7 +67,7 @@ test("closes with Escape and returns focus to the launcher", async ({ page }) =>
   await page.goto("/");
   const launcher = page.getByRole("button", { name: "Ask the AC Assistant" });
   await launcher.click();
-  const panel = page.getByRole("dialog", { name: "Al Naveed AC Assistant" });
+  const panel = page.getByRole("dialog", { name: "AC Solutions Dubai Assistant" });
   await expect(panel).toBeVisible();
   await page.keyboard.press("Escape");
   await expect(panel).toBeHidden();
@@ -78,7 +78,7 @@ test("falls back to contact details when the service cannot be reached", async (
   await page.route("**/api/assistant", (route) => route.abort());
   await page.goto("/");
   await page.getByRole("button", { name: "Ask the AC Assistant" }).click();
-  const panel = page.getByRole("dialog", { name: "Al Naveed AC Assistant" });
+  const panel = page.getByRole("dialog", { name: "AC Solutions Dubai Assistant" });
   await panel.getByRole("button", { name: "My AC is not cooling" }).click();
   await expect(panel.getByRole("log")).toContainText("can't reach the assistant service");
   await expect(panel.getByRole("log").getByRole("link", { name: "+971 50 297 7603" })).toBeVisible();
@@ -89,7 +89,7 @@ test("works on a phone above the contact bar", async ({ browser }) => {
   const page = await context.newPage();
   await page.goto("/");
   await page.getByRole("button", { name: "Ask the AC Assistant" }).click();
-  const panel = page.getByRole("dialog", { name: "Al Naveed AC Assistant" });
+  const panel = page.getByRole("dialog", { name: "AC Solutions Dubai Assistant" });
   await expect(panel).toBeVisible();
   await page.waitForTimeout(400);
   const box = await panel.boundingBox();

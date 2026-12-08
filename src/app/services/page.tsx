@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "All AC Services in Dubai | Repair & Maintenance",
   description:
-    "All air conditioning services from Al Naveed in Dubai: repair, maintenance contracts, servicing, installation, gas refilling, duct and coil cleaning, thermostats.",
+    "All air conditioning services from AC Solutions Dubai: repair, maintenance contracts, servicing, installation, gas refilling, duct and coil cleaning, thermostats.",
   path: "/services",
 });
 

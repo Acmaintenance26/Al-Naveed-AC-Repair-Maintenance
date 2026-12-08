@@ -10,7 +10,7 @@ export const jumeirahIslands: Area = {
     "AC repair and maintenance in Jumeirah Islands, Dubai: lake-side villas with ducted and split systems. Servicing, drain leaks, humidity and upgrades. Open 24 hours.",
   lead: "Jumeirah Islands is a gated community of villas grouped in lake-side clusters. Its AC work is about humidity, ducted systems and homes that are often closed for weeks.",
   quickAnswer:
-    "Jumeirah Islands is a gated Nakheel community of villas arranged in clusters, called islands, around landscaped lakes, close to Jumeirah Lakes Towers and Emirates Hills. Homes are generally ducted, often with extra split units. Water and gardens add humidity, and many houses are left empty during holidays. Al Naveed services and repairs villa AC in Jumeirah Islands 24 hours a day.",
+    "Jumeirah Islands is a gated Nakheel community of villas arranged in clusters, called islands, around landscaped lakes, close to Jumeirah Lakes Towers and Emirates Hills. Homes are generally ducted, often with extra split units. Water and gardens add humidity, and many houses are left empty during holidays. AC Solutions Dubai services and repairs villa AC in Jumeirah Islands 24 hours a day.",
   landmark: {
     name: "Jumeirah Islands lake-side clusters",
     scene: "lakes",

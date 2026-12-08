@@ -10,7 +10,7 @@ export const meydan: Area = {
     "AC repair and maintenance in Meydan, Dubai: villas, townhouses and apartments near the racecourse. Servicing, new-home faults, leaks and installation. Open 24 hours.",
   lead: "Meydan is a growing district of villas, townhouses and apartments beside the racecourse. Its AC work leans toward newer homes, dust and settling-in faults.",
   quickAnswer:
-    "Meydan is a district of Dubai built around Meydan Racecourse, with newer villas, townhouses and apartment buildings, and development continues around it. Most homes are recent, so units are modern, but new homes bring their own faults, such as construction dust in units, drains and thermostats that need setting up. Al Naveed services and repairs AC in Meydan 24 hours a day, for flats, townhouses and villas.",
+    "Meydan is a district of Dubai built around Meydan Racecourse, with newer villas, townhouses and apartment buildings, and development continues around it. Most homes are recent, so units are modern, but new homes bring their own faults, such as construction dust in units, drains and thermostats that need setting up. AC Solutions Dubai services and repairs AC in Meydan 24 hours a day, for flats, townhouses and villas.",
   landmark: {
     name: "Meydan district homes",
     scene: "hills",

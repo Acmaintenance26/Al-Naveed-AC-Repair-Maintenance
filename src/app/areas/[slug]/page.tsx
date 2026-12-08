@@ -45,7 +45,7 @@ export default async function AreaPage({ params }: PageProps<"/areas/[slug]">) {
     .map(getService)
     .filter((s) => s !== undefined);
   const nearby = area.nearby.map(getArea).filter((a) => a !== undefined);
-  const message = `Hello Al Naveed AC, I need help with my air conditioner in ${short}.`;
+  const message = `Hello AC Solutions Dubai, I need help with my air conditioner in ${short}.`;
 
   return (
     <>

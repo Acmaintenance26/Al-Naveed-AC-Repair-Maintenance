@@ -11,7 +11,7 @@ export const jlt: Area = {
     "AC repair and maintenance in JLT apartments and offices. Fan coil units, thermostats, valve actuators, drain leaks and duct cleaning in all clusters.",
   lead: "JLT's towers are among the older high-rises in new Dubai. Their fan coil units have been running for well over a decade, and many are due for parts and a thorough clean.",
   quickAnswer:
-    "Jumeirah Lakes Towers is served by Empower district cooling, so most apartments and offices have chilled-water fan coil units above the ceiling instead of an outdoor unit. Many of those units are now over a decade old, so fan motors, valve actuators, drains and thermostats are the usual faults. Al Naveed repairs and cleans them in every JLT cluster, 24 hours a day.",
+    "Jumeirah Lakes Towers is served by Empower district cooling, so most apartments and offices have chilled-water fan coil units above the ceiling instead of an outdoor unit. Many of those units are now over a decade old, so fan motors, valve actuators, drains and thermostats are the usual faults. AC Solutions Dubai repairs and cleans them in every JLT cluster, 24 hours a day.",
   landmark: {
     name: "The JLT lakes and Almas Tower",
     scene: "lakes",

@@ -11,7 +11,7 @@ export const dubaiHillsEstate: Area = {
     "AC repair and maintenance in Dubai Hills Estate: villas, townhouses and apartments near the golf course. Servicing, leaks and ducted units. Open 24 hours.",
   lead: "Dubai Hills Estate is a newer master-planned community of villas, townhouses and apartments. Its air conditioning is modern, which makes good maintenance, not emergency repair, the main need.",
   quickAnswer:
-    "Dubai Hills Estate, developed by Emaar and Meraas as part of Mohammed Bin Rashid City, has apartments, townhouses and large villas around an 18-hole golf course and Dubai Hills Mall. Most homes have modern split or ducted systems. Al Naveed services and repairs these 24 hours a day, covering routine cleaning, drain and thermostat faults, ducted airflow problems and gas checks. Check your warranty before work.",
+    "Dubai Hills Estate, developed by Emaar and Meraas as part of Mohammed Bin Rashid City, has apartments, townhouses and large villas around an 18-hole golf course and Dubai Hills Mall. Most homes have modern split or ducted systems. AC Solutions Dubai services and repairs these 24 hours a day, covering routine cleaning, drain and thermostat faults, ducted airflow problems and gas checks. Check your warranty before work.",
   landmark: {
     name: "Dubai Hills Mall and golf course",
     scene: "hills",

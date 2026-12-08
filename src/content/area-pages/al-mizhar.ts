@@ -10,7 +10,7 @@ export const alMizhar: Area = {
     "AC repair and maintenance in Al Mizhar, Dubai: family villas near Mushrif Park and Mirdif. Servicing, leaks, majlis cooling and replacements. Open 24 hours.",
   lead: "Al Mizhar is a quiet residential district of family villas. Its AC work is about large houses, extensions and several units of different ages.",
   quickAnswer:
-    "Al Mizhar is a residential district in eastern Dubai, between Mirdif, Al Rashidiya and Mushrif Park, with family villas on generous plots in Al Mizhar 1 and Al Mizhar 2. Villas typically combine an older ducted or split system with later additions for extensions and a majlis. Al Naveed services and repairs villa AC in Al Mizhar 24 hours a day.",
+    "Al Mizhar is a residential district in eastern Dubai, between Mirdif, Al Rashidiya and Mushrif Park, with family villas on generous plots in Al Mizhar 1 and Al Mizhar 2. Villas typically combine an older ducted or split system with later additions for extensions and a majlis. AC Solutions Dubai services and repairs villa AC in Al Mizhar 24 hours a day.",
   landmark: {
     name: "Al Mizhar villa streets",
     scene: "villas",

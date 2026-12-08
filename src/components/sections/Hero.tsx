@@ -16,7 +16,7 @@ export function Hero() {
           </h1>
           <p className="t-lead mt-6 max-w-[46ch]">
             Keep your home and business comfortable with professional air conditioning repair,
-            maintenance and servicing from Al Naveed AC Repair &amp; Maintenance.
+            maintenance and servicing from AC Solutions Dubai.
           </p>
 
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">

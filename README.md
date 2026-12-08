@@ -1,6 +1,6 @@
-# Al Naveed AC Repair & Maintenance — website
+# AC Solutions Dubai — website
 
-Website for Al Naveed AC Repair & Maintenance, an air conditioning repair and maintenance company in Naif, Deira, Dubai.
+Website for AC Solutions Dubai, an air conditioning repair and maintenance company in Naif, Deira, Dubai.
 
 Built with Next.js 16, React 19, TypeScript and Tailwind CSS 4.
 
@@ -32,7 +32,7 @@ Open http://localhost:3000. Full setup notes are in [SETUP.md](SETUP.md).
 | Legal | Privacy policy, Terms and conditions |
 | Utility | 404 page, `sitemap.xml`, `robots.txt`, web manifest |
 
-Working features: click-to-call and WhatsApp links, enquiry and booking request forms with validation and spam protection, a sticky contact bar on phones, and the Al Naveed AC Assistant.
+Working features: click-to-call and WhatsApp links, enquiry and booking request forms with validation and spam protection, a sticky contact bar on phones, and the AC Solutions Dubai Assistant.
 
 ## Where things live
 

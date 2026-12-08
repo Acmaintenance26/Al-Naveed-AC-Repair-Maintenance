@@ -10,7 +10,7 @@ export const dubaiMarina: Area = {
     "AC repair, servicing and maintenance in Dubai Marina apartments. Fan coil units, thermostats, humidity and drain problems, and corroded balcony units. Open 24 hours.",
   lead: "Dubai Marina is a dense strip of waterfront towers, a few hundred metres from the open sea. The air is humid and salty, and that shapes what goes wrong with an AC.",
   quickAnswer:
-    "Dubai Marina towers are cooled either by chilled water, with fan coil units above the ceiling, or by their own split or ducted systems with a condenser on the balcony or roof. Humidity and salt air make drains block and outdoor coils corrode faster here. Al Naveed repairs, services and cleans both kinds, 24 hours a day.",
+    "Dubai Marina towers are cooled either by chilled water, with fan coil units above the ceiling, or by their own split or ducted systems with a condenser on the balcony or roof. Humidity and salt air make drains block and outdoor coils corrode faster here. AC Solutions Dubai repairs, services and cleans both kinds, 24 hours a day.",
   landmark: {
     name: "The Marina skyline and Cayan Tower",
     scene: "marina",

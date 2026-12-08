@@ -10,7 +10,7 @@ export const jumeirahPark: Area = {
     "AC repair and maintenance in Jumeirah Park, Dubai: family villas with ducted and split systems. Servicing, drain leaks, duct care and replacements. Open 24 hours.",
   lead: "Jumeirah Park is a Nakheel community of family villas on cluster streets. Its AC work is about ducted systems, roof-space air handlers and keeping bedrooms comfortable.",
   quickAnswer:
-    "Jumeirah Park is a villa community developed by Nakheel, with three- to five-bedroom homes grouped in clusters around parks and walking paths, on the Dubai Marina side of the city. Villas are generally cooled by ducted systems, often with extra split units. There is no metro station inside the community, so residents drive. Al Naveed services and repairs villa AC in Jumeirah Park 24 hours a day, including air handlers, drains, ducts and replacements.",
+    "Jumeirah Park is a villa community developed by Nakheel, with three- to five-bedroom homes grouped in clusters around parks and walking paths, on the Dubai Marina side of the city. Villas are generally cooled by ducted systems, often with extra split units. There is no metro station inside the community, so residents drive. AC Solutions Dubai services and repairs villa AC in Jumeirah Park 24 hours a day, including air handlers, drains, ducts and replacements.",
   landmark: {
     name: "Jumeirah Park cluster streets",
     scene: "villas",

@@ -32,7 +32,7 @@ test("business markup carries only verified facts and no rating", async ({ page 
   const items = await schemaItems(page);
   const business = items.find((i) => i["@type"] === "HVACBusiness")!;
   expect(business).toMatchObject({
-    name: "Al Naveed AC Repair & Maintenance",
+    name: "AC Solutions Dubai",
     telephone: "+971502977603",
     email: site.email,
     address: {
@@ -138,7 +138,7 @@ test("no secret or server-only text reaches the browser bundle", async ({ page }
   });
   await page.goto("/", { waitUntil: "networkidle" });
   await page.getByRole("button", { name: "Ask the AC Assistant" }).click();
-  await expect(page.getByRole("dialog", { name: "Al Naveed AC Assistant" })).toBeVisible();
+  await expect(page.getByRole("dialog", { name: "AC Solutions Dubai Assistant" })).toBeVisible();
   await page.waitForLoadState("networkidle");
   const all = scripts.join("\n");
   expect(scripts.length).toBeGreaterThan(3);
@@ -146,7 +146,7 @@ test("no secret or server-only text reaches the browser bundle", async ({ page }
     "ANTHROPIC_API_KEY",
     "RESEND_API_KEY",
     "ENQUIRY_WEBHOOK_URL",
-    "You are the Al Naveed AC Assistant",
+    "You are the AC Solutions Dubai Assistant",
     "sk-ant-",
   ]) {
     expect(all, `found ${needle} in client JavaScript`).not.toContain(needle);

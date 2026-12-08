@@ -10,7 +10,7 @@ export const alBarari: Area = {
     "AC repair and maintenance in Al Barari, Dubai: large garden villas with multi-zone systems. Servicing, humidity, drains, controls and replacements. Open 24 hours.",
   lead: "Al Barari is a low-density community of large villas set among gardens. Its AC work is about humidity, many zones and homes surrounded by plants.",
   quickAnswer:
-    "Al Barari is a low-density community in Dubailand, known for large villas within landscaped and botanical gardens, with water features and green space throughout. Homes are big, with multi-zone ducted systems and extra splits. Greenery and irrigation raise humidity and affect outdoor units. Al Naveed services and repairs AC in Al Barari 24 hours a day.",
+    "Al Barari is a low-density community in Dubailand, known for large villas within landscaped and botanical gardens, with water features and green space throughout. Homes are big, with multi-zone ducted systems and extra splits. Greenery and irrigation raise humidity and affect outdoor units. AC Solutions Dubai services and repairs AC in Al Barari 24 hours a day.",
   landmark: {
     name: "Al Barari garden villas",
     scene: "pond",

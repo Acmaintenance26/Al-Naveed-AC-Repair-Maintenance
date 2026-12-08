@@ -10,7 +10,7 @@ export const jumeirah: Area = {
     "AC repair and servicing for villas and townhouses in Jumeirah. Ducted and split systems, coastal coil cleaning and duct cleaning. Open 24 hours.",
   lead: "For villas and townhouses along the Jumeirah coast, where a single home can have half a dozen systems and the sea air is hard on outdoor units.",
   quickAnswer:
-    "Jumeirah villas are usually cooled by several ducted split or package units, one for each zone or floor, with outdoor units on the roof or along a wall. Salt in the coastal air corrodes outdoor coils sooner than inland. Al Naveed repairs, services and cleans these systems, 24 hours a day, and can service a whole villa in one visit.",
+    "Jumeirah villas are usually cooled by several ducted split or package units, one for each zone or floor, with outdoor units on the roof or along a wall. Salt in the coastal air corrodes outdoor coils sooner than inland. AC Solutions Dubai repairs, services and cleans these systems, 24 hours a day, and can service a whole villa in one visit.",
   landmark: {
     name: "Burj Al Arab and Jumeirah Beach",
     scene: "burj-al-arab",

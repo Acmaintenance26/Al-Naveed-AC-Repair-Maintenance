@@ -10,7 +10,7 @@ export const alFurjan: Area = {
     "AC repair and maintenance in Al Furjan, Dubai: townhouses, villas and flats. Servicing, ducted and split units, leaks and installation. Open 24 hours.",
   lead: "Al Furjan is a Nakheel community that is mostly villas and townhouses, with some apartments. The AC here is largely ducted, and the work is about keeping family homes comfortable.",
   quickAnswer:
-    "Al Furjan sits between Discovery Gardens and Jebel Ali Village, next to Sheikh Mohammed Bin Zayed Road. It has villas, townhouses and apartments, in areas such as Quortaj, Dubai Style, Murooj Al Furjan and Tilal Al Furjan, and its own metro station. Homes usually have ducted or multiple split systems. Al Naveed services and repairs these 24 hours a day, including roof-space units, drains and thermostats.",
+    "Al Furjan sits between Discovery Gardens and Jebel Ali Village, next to Sheikh Mohammed Bin Zayed Road. It has villas, townhouses and apartments, in areas such as Quortaj, Dubai Style, Murooj Al Furjan and Tilal Al Furjan, and its own metro station. Homes usually have ducted or multiple split systems. AC Solutions Dubai services and repairs these 24 hours a day, including roof-space units, drains and thermostats.",
   landmark: {
     name: "Al Furjan villa streets",
     scene: "villas",

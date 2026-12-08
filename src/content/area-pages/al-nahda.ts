@@ -10,7 +10,7 @@ export const alNahda: Area = {
     "AC repair and maintenance in Al Nahda, Dubai: apartment blocks near the Sharjah border. Split and window units, servicing, drain leaks and gas checks. Open 24 hours.",
   lead: "Al Nahda is a dense residential district on the Dubai–Sharjah border, made up mostly of apartment blocks. Its air conditioning problems are mostly about busy flats, shared buildings and long summers.",
   quickAnswer:
-    "Al Nahda in Dubai, divided into Al Nahda 1 and Al Nahda 2, sits on the border with Sharjah and is mostly apartment blocks from studios to three-bedroom flats. Common AC jobs are servicing, drain leaks, gas top-ups and noisy or weak units in flats that are lived in all day. Al Naveed repairs and services these 24 hours a day and can send a written note for landlords or tenants.",
+    "Al Nahda in Dubai, divided into Al Nahda 1 and Al Nahda 2, sits on the border with Sharjah and is mostly apartment blocks from studios to three-bedroom flats. Common AC jobs are servicing, drain leaks, gas top-ups and noisy or weak units in flats that are lived in all day. AC Solutions Dubai repairs and services these 24 hours a day and can send a written note for landlords or tenants.",
   landmark: {
     name: "Al Nahda Pond Park",
     scene: "pond",

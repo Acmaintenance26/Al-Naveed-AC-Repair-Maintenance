@@ -11,7 +11,7 @@ import { addressOneLine } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "Areas We Serve in Dubai | AC Repair & Maintenance",
   description:
-    "Al Naveed AC Repair & Maintenance serves Dubai from Naif, Deira: Downtown, Business Bay, Jumeirah, Al Barsha, JVC, JLT, Dubai Marina, Palm Jumeirah and more.",
+    "AC Solutions Dubai serves Dubai from Naif, Deira: Downtown, Business Bay, Jumeirah, Al Barsha, JVC, JLT, Dubai Marina, Palm Jumeirah and more.",
   path: "/areas",
 });
 

@@ -10,7 +10,7 @@ export const discoveryGardens: Area = {
     "AC repair and maintenance in Discovery Gardens, Dubai: flats with split and fan-coil systems. Servicing, drain leaks and gas checks. Open 24 hours.",
   lead: "Discovery Gardens is a large Nakheel community of low-rise apartments in six garden-themed clusters. Its AC work depends on knowing which part of the system is yours.",
   quickAnswer:
-    "Discovery Gardens has about 300 low-rise buildings and more than 26,000 apartments in six clusters: Zen, Mediterranean, Contemporary, Mogul, Mesoamerican and Cactus. Reports describe it as using district cooling, which means many flats have an indoor fan coil unit and a thermostat but no outdoor unit. Al Naveed services and repairs what sits inside your flat, 24 hours a day, and tells you plainly when a fault belongs to the building.",
+    "Discovery Gardens has about 300 low-rise buildings and more than 26,000 apartments in six clusters: Zen, Mediterranean, Contemporary, Mogul, Mesoamerican and Cactus. Reports describe it as using district cooling, which means many flats have an indoor fan coil unit and a thermostat but no outdoor unit. AC Solutions Dubai services and repairs what sits inside your flat, 24 hours a day, and tells you plainly when a fault belongs to the building.",
   landmark: {
     name: "Discovery Gardens courtyards",
     scene: "pond",
