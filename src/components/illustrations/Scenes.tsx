@@ -3,7 +3,7 @@
 export function HomeScene({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 480 240" className={className} aria-hidden="true" focusable="false" fill="none">
-      <g stroke="#101C2C" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
+      <g stroke="#0B1426" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
         {/* floor */}
         <path d="M16 214h448" />
         {/* window */}
@@ -21,12 +21,12 @@ export function HomeScene({ className = "" }: { className?: string }) {
         <rect x="318" y="30" width="134" height="40" rx="9" fill="#fff" />
         <path d="M332 58h106" />
       </g>
-      <g stroke="#35A8E8" strokeWidth="2" strokeLinecap="round">
+      <g stroke="#38A6D9" strokeWidth="2" strokeLinecap="round">
         <path d="M350 80c0 26-18 34-24 56" />
         <path d="M385 80c0 30-4 40-4 60" />
         <path d="M420 80c0 26 14 34 18 56" />
       </g>
-      <circle cx="78" cy="56" r="10" stroke="#1769AA" strokeWidth="1.75" />
+      <circle cx="78" cy="56" r="10" stroke="#163B63" strokeWidth="1.75" />
     </svg>
   );
 }
@@ -52,7 +52,7 @@ export function CommercialScene({ className = "" }: { className?: string }) {
         <path d="M218 214v-92h44v92" />
         <path d="M254 170v6" />
       </g>
-      <g stroke="#35A8E8" strokeWidth="2" strokeLinecap="round">
+      <g stroke="#38A6D9" strokeWidth="2" strokeLinecap="round">
         <path d="M204 64c-10 14-34 16-52 28" />
         <path d="M228 66c-2 14-6 22-6 36" />
         <path d="M252 66c2 14 6 22 6 36" />
@@ -74,11 +74,11 @@ export function AirLines({ className = "" }: { className?: string }) {
       focusable="false"
       fill="none"
     >
-      <g stroke="#35A8E8" strokeWidth="1.5" strokeLinecap="round">
+      <g stroke="#C5A46D" strokeWidth="1" strokeLinecap="round">
         {rows.map((r) => (
           <path
             key={r}
-            opacity={0.26 - r * 0.035}
+            opacity={0.3 - r * 0.04}
             d={`M-20 ${40 + r * 44}c150-46 300-46 450 0s300 46 450 0 300-46 360 0`}
           />
         ))}

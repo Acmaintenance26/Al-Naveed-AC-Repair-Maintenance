@@ -2,23 +2,23 @@ import Link from "next/link";
 import type { ComponentProps, ReactNode } from "react";
 
 const base =
-  "inline-flex items-center justify-center gap-2.5 rounded-md py-2 text-center font-bold leading-tight tracking-[-0.01em] transition-colors duration-150 disabled:opacity-60 disabled:pointer-events-none";
+  "inline-flex items-center justify-center gap-2.5 rounded-md py-2 text-center font-semibold leading-tight tracking-[0.01em] transition-colors duration-300 ease-[var(--ease-out-soft)] disabled:opacity-60 disabled:pointer-events-none";
 
 const sizes = {
-  md: "min-h-12 px-5 text-base",
-  lg: "min-h-14 px-7 text-[1.0625rem]",
+  md: "min-h-12 px-5 xl:px-6 text-base",
+  lg: "min-h-14 px-7 sm:px-8 text-[1.0625rem]",
 };
 
 const variants = {
   /** Main action on light backgrounds. */
-  primary: "bg-blue text-white hover:bg-blue-700",
-  /** Main action on navy backgrounds. */
-  sky: "bg-sky text-navy hover:bg-sky-200",
-  /** Secondary action on light backgrounds. */
-  outline: "border border-[#b8c4d3] bg-white text-navy hover:border-navy",
+  primary: "bg-navy text-white hover:bg-blue",
+  /** Main action on navy backgrounds. Navy on champagne, 7.8:1. */
+  gold: "bg-gold text-navy hover:bg-gold-300",
+  /** Secondary action on light backgrounds. Hairline that warms to bronze on hover. */
+  outline: "border border-line bg-white text-navy hover:border-bronze",
   /** Secondary action on navy backgrounds. */
-  outlineDark: "border border-white/30 text-white hover:bg-white/10",
-  navy: "bg-navy text-white hover:bg-navy-700",
+  outlineDark: "border border-white/25 text-white hover:border-gold hover:bg-white/5",
+  navy: "bg-navy text-white hover:bg-blue",
   white: "bg-white text-navy hover:bg-mist",
 };
 

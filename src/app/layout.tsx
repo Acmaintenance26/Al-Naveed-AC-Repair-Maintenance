@@ -19,6 +19,15 @@ const manrope = localFont({
   display: "swap",
 });
 
+/** Serif display face for h1 and h2. Self-hosted, same as Manrope (SIL Open Font License). */
+const playfair = localFont({
+  src: "../fonts/playfair-display-latin-variable.woff2",
+  weight: "400 700",
+  style: "normal",
+  variable: "--font-playfair",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
@@ -43,11 +52,11 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={manrope.variable}>
+    <html lang="en" className={`${manrope.variable} ${playfair.variable}`}>
       <body className="flex min-h-dvh flex-col">
         <a
           href="#main"
-          className="sr-only z-50 rounded-md bg-white px-4 py-3 font-bold text-navy focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+          className="sr-only z-50 rounded-md border border-gold/50 bg-white px-4 py-3 font-bold text-navy focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
         >
           Skip to content
         </a>

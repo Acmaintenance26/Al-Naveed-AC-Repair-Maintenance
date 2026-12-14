@@ -17,7 +17,7 @@ export function CoolingScene() {
   const photo = media.hero;
 
   return (
-    <div className="relative mx-auto aspect-[5/5.4] w-full max-w-[31rem] overflow-hidden rounded-lg border border-white/10 bg-navy-800">
+    <div className="relative mx-auto aspect-[5/5.4] w-full max-w-[31rem] overflow-hidden rounded-lg border border-gold/25 bg-navy-800">
       {photo ? (
         <Image
           src={photo.src}
@@ -36,16 +36,16 @@ export function CoolingScene() {
         >
           <defs>
             <linearGradient id="air" gradientUnits="userSpaceOnUse" x1="0" y1="158" x2="0" y2="500">
-              <stop offset="0" stopColor="#35A8E8" stopOpacity="0.95" />
-              <stop offset="0.7" stopColor="#35A8E8" stopOpacity="0.35" />
-              <stop offset="1" stopColor="#35A8E8" stopOpacity="0" />
+              <stop offset="0" stopColor="#38A6D9" stopOpacity="0.95" />
+              <stop offset="0.7" stopColor="#38A6D9" stopOpacity="0.35" />
+              <stop offset="1" stopColor="#38A6D9" stopOpacity="0" />
             </linearGradient>
           </defs>
 
           {/* Indoor unit */}
-          <rect x="62" y="54" width="376" height="104" rx="20" fill="#F5F8FC" />
-          <path d="M62 128h376v10a20 20 0 0 1-20 20H82a20 20 0 0 1-20-20z" fill="#DCE4EE" />
-          <rect x="92" y="139" width="316" height="9" rx="4.5" fill="#101C2C" />
+          <rect x="62" y="54" width="376" height="104" rx="20" fill="#F5F7FA" />
+          <path d="M62 128h376v10a20 20 0 0 1-20 20H82a20 20 0 0 1-20-20z" fill="#DCE5EF" />
+          <rect x="92" y="139" width="316" height="9" rx="4.5" fill="#0B1426" />
           <g stroke="#C5D1DE" strokeWidth="2" strokeLinecap="round">
             <path d="M96 84h308M96 98h308" />
           </g>
@@ -63,17 +63,17 @@ export function CoolingScene() {
 
       {/* Thermostat (drawing only) */}
       {!photo && (
-      <div className="absolute bottom-5 right-5 w-[12.25rem] rounded-lg bg-white p-5 text-navy shadow-[0_18px_40px_-16px_rgb(0_0_0/0.55)] xs:w-[13.25rem]">
-        <p className="t-label text-slate">Room temperature</p>
-        <p className="mt-2 flex items-start font-bold leading-none tracking-[-0.04em]">
+      <div className="absolute bottom-5 right-5 w-[12.25rem] rounded-lg border border-gold/50 bg-white p-5 text-navy xs:w-[13.25rem]">
+        <p className="eyebrow text-bronze">Room temperature</p>
+        <p className="mt-3 flex items-start font-serif font-medium leading-none tracking-[-0.02em]">
           <span className="temp-readout tabular text-[4.25rem]" aria-hidden="true" />
-          <span className="mt-1.5 text-[1.5rem] text-slate" aria-hidden="true">
+          <span className="mt-2 text-[1.5rem] text-slate" aria-hidden="true">
             °C
           </span>
           <span className="sr-only">24 degrees Celsius</span>
         </p>
-        <p className="mt-4 flex items-center gap-2 border-t border-line pt-3 text-[0.875rem] font-semibold text-blue">
-          <Snowflake size={16} aria-hidden="true" />
+        <p className="mt-4 flex items-center gap-2 border-t border-gold/40 pt-3.5 text-[0.875rem] font-semibold text-blue">
+          <Snowflake size={16} strokeWidth={1.75} aria-hidden="true" />
           Cooling
         </p>
       </div>

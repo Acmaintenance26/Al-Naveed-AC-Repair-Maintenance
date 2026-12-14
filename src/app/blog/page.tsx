@@ -31,7 +31,7 @@ export default function BlogPage() {
       <section className="section bg-white">
         <div className="shell">
           {hasDrafts && (
-            <div className="mb-10 max-w-[52rem]">
+            <div className="mb-12 max-w-[52rem]">
               <DraftNotice />
             </div>
           )}
@@ -39,11 +39,12 @@ export default function BlogPage() {
           {visiblePosts.length === 0 ? (
             <div className="max-w-[44rem]">
               <h2 className="t-h2">Guides are on the way</h2>
-              <p className="t-lead mt-5 text-slate">
+              <span className="rule-gold mt-7" aria-hidden="true" />
+              <p className="t-lead mt-6 text-slate">
                 Our first articles are being reviewed. In the meantime, each service page explains
                 what the work involves and answers common questions.
               </p>
-              <ul className="mt-8 grid gap-x-10 gap-y-3 sm:grid-cols-2">
+              <ul className="mt-9 grid gap-x-10 gap-y-3.5 sm:grid-cols-2">
                 {featuredServices.map((s) => (
                   <li key={s.slug}>
                     <Link href={servicePath(s.slug)} className="link">
@@ -54,24 +55,24 @@ export default function BlogPage() {
               </ul>
             </div>
           ) : (
-            <ul className="grid gap-x-8 gap-y-14 md:grid-cols-2">
+            <ul className="grid gap-x-10 gap-y-16 md:grid-cols-2">
               {visiblePosts.map((post) => (
                 <li key={post.slug}>
                   <article className="group relative">
                     <PostCover category={post.category} slug={post.slug} />
-                    <p className="t-label mt-6 text-blue">{post.category}</p>
-                    <h2 className="mt-2 text-[1.5rem] leading-tight tracking-[-0.02em]">
+                    <p className="eyebrow mt-7">{post.category}</p>
+                    <h2 className="mt-3 font-serif text-[1.5rem] font-medium leading-tight tracking-[-0.01em]">
                       <Link
                         href={postPath(post.slug)}
-                        className="after:absolute after:inset-0 group-hover:text-blue"
+                        className="after:absolute after:inset-0 transition-colors duration-500 ease-[var(--ease-out-soft)] group-hover:text-bronze"
                       >
                         {post.title}
                       </Link>
                     </h2>
-                    <p className="mt-3 text-slate">{post.description}</p>
-                    <p className="t-small mt-4 text-slate">
+                    <p className="mt-4 text-slate">{post.description}</p>
+                    <p className="t-small mt-5 text-slate">
                       <time dateTime={post.publishedAt}>{formatPostDate(post.publishedAt)}</time>
-                      <span className="mx-2.5 text-line" aria-hidden="true">
+                      <span className="mx-3 text-bronze" aria-hidden="true">
                         |
                       </span>
                       {readingMinutes(post)} min read

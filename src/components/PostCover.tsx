@@ -49,8 +49,8 @@ export function PostCover({
       aria-hidden="true"
     >
       <AirLines className="absolute inset-0 size-full" />
-      <span className="relative flex size-20 items-center justify-center rounded-full border border-sky/50 bg-navy-800 text-sky">
-        <Icon size={34} strokeWidth={1.5} />
+      <span className="relative flex size-20 items-center justify-center rounded-full border border-gold/50 bg-navy-800 text-gold">
+        <Icon size={32} strokeWidth={1.25} />
       </span>
     </div>
   );

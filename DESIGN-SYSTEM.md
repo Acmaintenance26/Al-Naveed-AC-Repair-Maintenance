@@ -1,134 +1,213 @@
 # Design system
 
-Phase 3 deliverable. The rules the site is built on. Tokens live in `src/app/globals.css`.
+The rules the site is built on. Tokens live in `src/app/globals.css`.
 
 ## Direction
 
-The visitor has a broken air conditioner in a hot room. The site's job is to look like a business that will pick up the phone and tell the truth. That means calm, exact and uncluttered: verified facts, plain language and a contact action always within reach.
+Quiet luxury. The visitor has a broken air conditioner in a hot room, so the site's job is
+still to look like a business that will pick up the phone and tell the truth. It now says
+that in a more expensive voice: a serif display face, champagne gold used sparingly as a
+hairline and an accent, layered navy and platinum surfaces, wide margins, and almost nothing
+that moves.
 
-One element is expressive: the hero's cooling scene, where a wall unit pushes air into the room and the thermostat reading falls from 31° to 24° as the page loads. It shows the outcome the visitor wants. Every other section stays quiet so that it lands.
+Less is more. Fewer colours, fewer elements, more space. Nothing shouts, so the one thing
+that does — the call button — is impossible to miss.
 
-What the site deliberately avoids: stock photos of other companies' technicians, gradients, glow effects, drop shadows on every card, entrance animations on every section, and claims that cannot be checked.
+One element is expressive: the hero's cooling scene, where a wall unit pushes air into the
+room and the thermostat reading falls from 31° to 24° as the page loads. It shows the outcome
+the visitor wants. Every other section stays quiet so that it lands.
+
+What the site deliberately avoids: stock photography, gradients, glow effects, drop shadows on
+cards, entrance animations on every section, loud gradients or neon, and claims that cannot
+be checked.
 
 ## Colour
 
 | Token | Hex | Use |
 | --- | --- | --- |
-| `navy` | `#101C2C` | Hero, process and closing bands, footer, headings |
-| `navy-800` | `#172639` | Raised surfaces on navy |
-| `navy-700` | `#22344B` | Hover on navy buttons |
-| `blue` | `#1769AA` | Primary buttons, links and icons on light backgrounds |
-| `blue-700` | `#11517F` | Primary button hover |
-| `sky` | `#35A8E8` | Accent on navy only: primary button, icons, airflow lines, focus ring |
-| `mist` | `#F5F8FC` | Alternate section background, side panels |
+| `navy` | `#0B1426` | Obsidian Navy. Hero, process and closing bands, footer, headings, primary buttons |
+| `navy-800` | `#121E33` | Raised surfaces on navy |
+| `navy-700` | `#1D2C45` | Deeper navy surface |
+| `blue` | `#163B63` | Royal Steel Blue. Icons on light backgrounds, hover state of navy buttons |
+| `blue-700` | `#102C4A` | Darker steel blue |
+| `sky` | `#38A6D9` | Arctic Blue. Focus ring and the airflow lines in the drawings. Nothing else |
+| `sky-200` | `#A5D7EE` | Pale arctic blue in the drawings |
+| `gold` | `#C5A46D` | Champagne Gold. Hairlines, eyebrow labels, icons and the main button **on navy only** |
+| `gold-300` | `#DCC49B` | Hover on the champagne button |
+| `bronze` | `#8A6D2F` | The same accent for text and icons **on light backgrounds**, where champagne is too pale |
+| `mist` | `#F5F7FA` | Platinum White. Alternate section background, side panels |
 | `ink` | `#273449` | Body text |
 | `slate` | `#55647A` | Secondary text |
-| `line` | `#DCE4EE` | Hairline borders and dividers |
+| `line` | `#DCE5EF` | Silver Mist. Hairline borders and dividers |
+| `success` | `#079B70` | Emerald. Confirmation icon |
 | white | `#FFFFFF` | Page background, cards |
 
-The first six rows and white are the palette from the brief. `slate`, `line` and the two hover shades were derived from it.
+Proportions, roughly 60-30-10: white and `mist` carry the page, navy carries the bands that
+frame it, and champagne or bronze appears only as a hairline, a small label, an icon or the
+one main action.
 
-Two functional colours sit outside the palette: WhatsApp green `#25D366` on the WhatsApp glyph only, because people recognise it, and star yellow `#F5B301` on the rating stars.
+Two functional colours sit outside the palette: WhatsApp green `#25D366` on the WhatsApp glyph
+only, because people recognise it, and `danger` `#B42318` on form errors.
+
+**The gold rule.** Champagne `gold` never carries text on a light background — it reaches only
+2.1:1 on white. Use `bronze` there. On navy, use `gold`. The `.eyebrow` and `.rule-gold`
+classes switch automatically inside a `.on-dark` section; because that override is written with
+`:where()`, a light card sitting inside a navy band can still set `text-bronze` and win.
 
 Contrast, all checked by the automated accessibility tests:
 
-- Body text `ink` on white: 12.5:1
+- Body text `ink` on white: 12.5:1, and on `mist`: 11.7:1
 - `slate` on white: 6.0:1, and on `mist`: 5.6:1
-- White on `blue`: 5.8:1
-- `navy` on `sky`: 6.5:1. White text is never placed on `sky`, where it would reach only 2.7:1
-- `sky` on `navy`: 6.5:1
+- `bronze` on white: 4.9:1, and on `mist`: 4.5:1. Never on `line`, where it is 3.8:1
+- `gold` on `navy`: 7.8:1, and `navy` on `gold` (the main button): 7.8:1
+- White on `navy`: 18.4:1, and on `blue`: 11.4:1
+- `sky` on `navy`: 6.7:1
+
+There is no dark theme. The site is one continuous composition of navy and platinum bands, and
+both halves are already tuned; a separate colour scheme would fight the section rhythm.
 
 ## Typography
 
-One family: **Manrope**, variable weight 200 to 800, self-hosted from `src/fonts/` (SIL Open Font License). One file, preloaded, no request to a font service.
+Two self-hosted families, both under the SIL Open Font License, both a single variable file in
+`src/fonts/` with no request to a font service.
 
-| Class | Size | Line height | Tracking | Weight | Use |
-| --- | --- | --- | --- | --- | --- |
-| `t-display` | 38px to 72px | 1.03 | -0.035em | 750 | Homepage h1 |
-| `t-h1` | 34px to 56px | 1.06 | -0.03em | 750 | Inner page h1, closing band |
-| `t-h2` | 28px to 42px | 1.12 | -0.025em | 700 | Section headings |
-| `t-h3` | 20px | 1.3 | -0.012em | 700 | Card and list headings |
-| `t-lead` | 18px to 21px | 1.55 | 0 | 450 | Introductions |
-| body | 17px | 1.65 | 0 | 450 | Running text |
-| `t-small` | 15px | 1.55 | 0 | 450 | Supporting text |
-| `t-label` | 14px | 1.4 | 0.005em | 650 | Form labels |
+- **Playfair Display** (`--font-serif`), weight 400-700, used at weight 500 for h1 and h2 only.
+- **Manrope** (`--font-sans`), weight 200-800, for everything else: h3, h4, body, labels and UI.
 
-Sizes between the two figures scale fluidly with the viewport using `clamp()`, so there are no jumps between phone, tablet and desktop.
+| Class | Family | Size | Line height | Tracking | Weight | Use |
+| --- | --- | --- | --- | --- | --- | --- |
+| `t-display` | serif | 38px to 72px | 1.05 | -0.015em | 500 | Homepage h1 |
+| `t-h1` | serif | 34px to 54px | 1.1 | -0.012em | 500 | Inner page h1, closing band |
+| `t-h2` | serif | 28px to 40px | 1.18 | -0.01em | 500 | Section headings |
+| `t-h3` | sans | 19px | 1.35 | -0.008em | 700 | Card and list headings |
+| `t-lead` | sans | 17.5px to 20px | 1.65 | 0 | 400 | Introductions |
+| body | sans | 17px | 1.7 | 0 | 400 | Running text |
+| `t-small` | sans | 15px | 1.6 | 0 | 400 | Supporting text |
+| `t-label` | sans | 14px | 1.4 | 0.005em | 650 | Form labels |
+| `eyebrow` | sans | 12px | 1.4 | 0.18em | 600 | Small capitalised section label |
+
+Sizes between the two figures scale fluidly with the viewport using `clamp()`, so there are no
+jumps between phone, tablet and desktop. `t-display` is deliberately tuned so the hero's call
+button still sits above the fold on a 1024x768 laptop.
 
 Rules:
 
-- Headings are sentence case. Labels are never set in capitals.
+- Headings are sentence case and set in the serif at a light weight. Never bold, never capitals.
+- The only capitalised text is the `eyebrow` label, and it is never more than a few words. Form
+  labels and navigation stay sentence case.
 - Text columns stop at about 66 characters.
 - Phone numbers, times and figures use tabular numerals (`.tabular`) so they do not shift.
 - Body text is never below 15px. Form fields are 16px so iOS does not zoom on focus.
 
 ## Layout
 
-- **Container** `.shell`: 1216px maximum, 20px side padding on phones, 32px from 768px.
-- **Section spacing** `.section`: 72px top and bottom on phones, 112px from 1024px.
+- **Container** `.shell`: 1216px maximum, 20px side padding on phones, 40px from 768px.
+- **Section spacing** `.section`: 84px top and bottom on phones, 128px from 1024px. Generous
+  space is the main carrier of the premium feel; when in doubt, add more.
 - **Alignment**: left aligned throughout. Nothing is centred except icons inside buttons.
-- **Two-column pattern**: a narrow column with the heading and a wide column with the content (0.8 to 1.2). The narrow column sticks while the wide one scrolls on desktop.
-- **Section rhythm**: navy, white, mist, white, navy, and so on. Adjacent sections never share a background.
-- **Breakpoints**: 430 (`xs`), 640 (`sm`), 768 (`md`), 1024 (`lg`), 1280 (`xl`). Tested at 360, 390, 430, 768, 1024, 1440 and 1920.
+- **Two-column pattern**: a narrow column with the heading and a wide column with the content
+  (0.8 to 1.2). The narrow column sticks while the wide one scrolls on desktop.
+- **Section rhythm**: navy, white, mist, white, navy, and so on. Adjacent sections never share a
+  background. Every navy band opens with a 1px champagne hairline across its top edge.
+- **Breakpoints**: 430 (`xs`), 640 (`sm`), 768 (`md`), 1024 (`lg`), 1280 (`xl`). Tested at 360,
+  390, 430, 768, 1024, 1440 and 1920. The logo and the header navigation each have their own
+  step at `lg` so nothing wraps on a 1024px laptop.
 
 ## Shape and depth
 
-- Radius: 4px small, 8px buttons and fields, 12px cards and panels. Nothing larger.
-- Borders: 1px `line`. Cards are flat and separated by borders, not shadows.
-- Shadow is used in three places only, where something floats above the page: the services menu, the assistant panel and the thermostat card.
+- Radius: 2px small, 4px buttons and fields, 8px cards and panels. Nothing larger. Small and
+  soft, never pill-shaped except the assistant launcher.
+- Borders: 1px `line`, or 1px `gold` at 20-50% opacity where the accent is wanted. Cards are
+  flat and separated by hairlines, not shadows. A card's border warms from silver to champagne
+  on hover.
+- A left hairline in gold, not a thick coloured bar, marks a quote or quick answer.
+- **Shadow** is used in two places only, both genuinely floating above the page: the header's
+  dropdown menus and the assistant. Both use the single `--shadow-float` token.
 
 ## Components
 
-**Buttons** (`src/components/ui/Button.tsx`). Minimum height 48px, or 56px for the large size. Labels may wrap, so a button can never push a layout wider than the screen.
+**Buttons** (`src/components/ui/Button.tsx`). Minimum height 48px, or 56px for the large size.
+Semibold, not bold, with a touch of positive letter-spacing. Labels may wrap, so a button can
+never push a layout wider than the screen; the hero and band CTAs stop wrapping from 640px up,
+where there is always room.
 
 | Variant | Appearance | Use |
 | --- | --- | --- |
-| `primary` | Blue, white text | Main action on light backgrounds |
-| `sky` | Sky, navy text | Main action on navy |
-| `outline` | White, grey border | Secondary action on light |
-| `outlineDark` | Transparent, white border | Secondary action on navy |
+| `primary` | Navy, white text, hovers to steel blue | Main action on light backgrounds |
+| `gold` | Champagne, navy text | Main action on navy |
+| `outline` | White, silver hairline that warms to bronze | Secondary action on light |
+| `outlineDark` | Transparent, white hairline that warms to champagne | Secondary action on navy |
 | `white` | White, navy text | WhatsApp on navy |
 | `navy` | Navy, white text | Booking action in the mobile menu |
 
 A button says what it does: "Call now", "Send booking request", "Read our reviews on Google".
 
-**Text links** (`.link`): blue, semibold, a thin underline that darkens on hover. No arrows.
+**Text links** (`.link`): navy, semibold, a thin bronze underline that darkens on hover. On navy
+they are white with a champagne underline. No arrows.
 
-**Header**: slim navy bar on desktop with hours, location, email and second number. White sticky bar below with logo, navigation, WhatsApp and the primary phone number. Below 1024px the navigation collapses to a menu button and a call button.
+**Eyebrow** (`.eyebrow`): 12px capitals at 0.18em, bronze on light and champagne on navy. It only
+ever styles a label the page already has — a category, a status, an "on this page" heading — and
+never invents new copy.
 
-**Mobile contact bar**: fixed to the bottom below 1024px. Call, WhatsApp, Book. 60px tall and respects the phone's safe area.
+**Hairline rule** (`.rule-gold`): a 56px by 1px champagne line. It sits under a page or section
+heading to open the section. Decorative and hidden from assistive technology.
 
-**Service card**: icon, name, summary, then "Learn more" and "Enquire". The whole card is clickable. Border turns blue on hover.
+**Header**: slim navy bar on desktop with hours, location, email and the phone number, closed by
+a champagne hairline. White sticky bar below with the logo, navigation, WhatsApp and the primary
+phone number. Below 1024px the navigation collapses to a menu button and a call button.
 
-**Page header** (`PageHero`): navy band with breadcrumb, h1, lead and optional contact buttons. Used on every page except the homepage.
+**Logo**: a navy tile with a champagne hairline and three champagne lines of moving air, a serif
+wordmark, and the business line set as a champagne eyebrow beneath it. Still a placeholder until
+the business supplies its own logo.
 
-**Form fields** (`.field`): 48px tall, label above, error message below in red with an icon, focus ring in sky. Errors are linked to their field for screen readers and the first invalid field receives focus.
+**Mobile contact bar**: fixed to the bottom below 1024px, opened by a champagne hairline, no
+shadow. Call, WhatsApp, Book. 60px tall and respects the phone's safe area.
 
-**FAQ**: native `<details>` elements. One open at a time, works without JavaScript.
+**Service card**: icon, name, summary, then "Learn more" and "Enquire". The whole card is
+clickable. The border and the inner divider both warm to champagne on hover, over 500ms.
 
-**Closing band** (`CtaBand`): navy with faint airflow lines, h1-sized question and three buttons. Ends every page.
+**Page header** (`PageHero`): navy band with breadcrumb, serif h1, champagne rule, lead and
+optional contact buttons. Used on every page except the homepage.
 
-**Assistant**: navy launcher bottom right. Panel is 400px wide on desktop and a full-width sheet above the contact bar on phones.
+**Form fields** (`.field`): 48px tall, 4px radius, label above, silver hairline that warms to
+bronze on hover, error message below in red with an icon, focus ring in arctic blue. Errors are
+linked to their field for screen readers and the first invalid field receives focus.
+
+**FAQ**: native `<details>` elements. One open at a time, works without JavaScript. The plus
+turns 45° over 500ms.
+
+**Closing band** (`CtaBand`): navy opened by a champagne hairline, faint champagne airflow lines,
+h1-sized question, rule and three buttons. Ends every page.
+
+**Assistant**: navy launcher bottom right with a champagne ring and a champagne glyph. Panel is
+400px wide on desktop and a full-width sheet above the contact bar on phones.
 
 ## Illustration and photography
 
-The site uses line drawings in the brand colours because no photographs of AC Solutions Dubai's own technicians, vehicles or workshop were supplied. Stock photos would show other companies' staff and uniforms.
+Photographs of the business — the workshop, a technician, equipment and the service areas —
+enter only through `src/content/media.ts`. No stock photography, ever. Where no photograph has
+been supplied, a line drawing in the brand colours stands in.
 
-- Hero: `CoolingScene`, wall unit, animated airflow and thermostat card.
-- Residential and commercial panels: `HomeScene` and `CommercialScene`.
-- Navy bands and article covers: `AirLines`.
-- Logo mark: three lines of moving air on a blue tile. This is a placeholder until the business supplies its own logo.
+- Hero: `CoolingScene`, wall unit, animated airflow and a platinum thermostat card with a
+  champagne hairline and serif numerals.
+- Residential and commercial panels: a supplied photograph, or `HomeScene` and `CommercialScene`.
+- Navy bands and article covers: `AirLines`, drawn in champagne at low opacity.
+- Service cards and area pages: `ServiceArt` and `AreaScenes`, full-colour drawings.
 
-Real photos drop in through `src/content/media.ts`. Each slot shows the drawing until a photo is set. See `docs/CONTENT-GUIDE.md`.
+See `docs/CONTENT-GUIDE.md`.
 
 ## Motion
 
+Slow, smooth and subtle. Everything that moves takes 300 to 500ms on `--ease-out-soft`, a soft
+ease-out. Nothing bounces, nothing slides in from off-screen, nothing animates on scroll.
+
 | Where | What | Why |
 | --- | --- | --- |
-| Hero thermostat | Counts from 31 to 24 over about three seconds, once | The one orchestrated moment. Pure CSS |
-| Hero airflow | Dashed lines drift downward | Shows the unit is running |
-| "Open now" dot | Slow pulse | Draws the eye to the live status |
-| Menus, FAQ, assistant | Open and close transitions | Responds to the visitor's action |
+| Hero thermostat | Counts from 31 to 24 over about 3.6 seconds, once | The one orchestrated moment. Pure CSS |
+| Hero airflow | Dashed lines drift downward over 4 to 5.6 seconds | Shows the unit is running |
+| "Open now" dot | Slow pulse, 3.2 seconds | Draws the eye to the live status |
+| Hover and focus | Colour and border changes, 300ms, or 500ms on cards | Responds without flicker |
+| Menus, FAQ, assistant | Open and close transitions, 300 to 350ms | Responds to the visitor's action |
 
 Nothing else animates. All of it switches off under `prefers-reduced-motion`, which is tested.
 
@@ -137,16 +216,19 @@ Nothing else animates. All of it switches off under `prefers-reduced-motion`, wh
 Target: WCAG 2.2 AA.
 
 - Skip link, landmarks, one h1 per page, headings in order.
-- Visible 2px focus ring on every interactive element.
+- Visible 2px arctic-blue focus ring on every interactive element.
 - Buttons, menu items and form controls are at least 44px tall, and contact actions at least 48px.
 - Form errors announced and linked to fields. Results of a submission receive focus.
-- Icons are hidden from assistive technology or labelled.
-- The automated axe audit reports no violations on any template or interactive state.
+- Icons are hidden from assistive technology or labelled. Decorative rules are `aria-hidden`.
+- The automated axe audit reports no violations on any template or interactive state, at 1440
+  and at 390.
 
 ## Voice
 
-Plain, specific and honest. Say what something is and what happens next.
+Plain, specific and honest. Say what something is and what happens next. The design got quieter
+and more expensive; the writing did not change at all.
 
-- "Refrigerant is not used up. If the level is low, there is a leak." Not "We offer premium gas top-up solutions."
+- "Refrigerant is not used up. If the level is low, there is a leak." Not "We offer premium gas
+  top-up solutions."
 - "This sends a request. We call you to agree a time." Not "Booking confirmed!"
 - No superlatives, no "No.1", no "100%", no claims the business has not confirmed.

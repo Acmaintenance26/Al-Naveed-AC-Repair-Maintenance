@@ -110,7 +110,7 @@ function Souq() {
           y="218"
           width="26"
           height="14"
-          fill={i % 2 ? "#FFFFFF" : "#1769AA"}
+          fill={i % 2 ? "#FFFFFF" : "#163B63"}
         />
       ))}
       {arches.map((x, i) => (
@@ -430,10 +430,10 @@ function SkiMall() {
           strokeWidth="2"
         />
       ))}
-      <g stroke="#101C2C" strokeWidth="3" strokeLinecap="round" fill="none">
+      <g stroke="#0B1426" strokeWidth="3" strokeLinecap="round" fill="none">
         <path d="M400 214 L408 196 L416 206" />
         <path d="M392 222 L424 214" />
-        <circle cx="408" cy="190" r="3" fill="#101C2C" />
+        <circle cx="408" cy="190" r="3" fill="#0B1426" />
       </g>
       <rect x="330" y="360" width="140" height="46" fill="#9FB6CC" />
       <path d="M320 360 H480 L470 346 H330 Z" fill="#6E8BA8" />
@@ -447,7 +447,7 @@ function SkiMall() {
 
 function Circle() {
   const blocks = Array.from({ length: 16 }, (_, i) => (i / 16) * Math.PI * 2);
-  const roofs = ["#E8765B", "#1769AA", "#F2B84B", "#7A8CA5"];
+  const roofs = ["#E8765B", "#163B63", "#F2B84B", "#7A8CA5"];
   return (
     <>
       <rect width="800" height="500" fill="#D6EBD8" />
@@ -720,7 +720,7 @@ function Warehouses() {
         </g>
       ))}
       <rect x="120" y="430" width="120" height="44" rx="4" fill="#F4F6F8" />
-      <rect x="240" y="440" width="52" height="34" rx="4" fill="#1769AA" />
+      <rect x="240" y="440" width="52" height="34" rx="4" fill="#163B63" />
       <circle cx="150" cy="478" r="10" fill="#3A4556" />
       <circle cx="270" cy="478" r="10" fill="#3A4556" />
       <path d="M400 452 H700" stroke="#B8AB95" strokeWidth="4" strokeDasharray="22 16" />
@@ -802,7 +802,7 @@ function Heights() {
           <circle cx={x + 20} cy="310" r="4" fill="#DDE3EA" />
         </g>
       ))}
-      <path d="M220 368 H252" stroke="#35A8E8" strokeWidth="8" />
+      <path d="M220 368 H252" stroke="#38A6D9" strokeWidth="8" />
       <path d="M220 392 H252" stroke="#E36A5D" strokeWidth="8" />
       <path
         d="M76 288 q-8 -18 6 -30 M128 288 q-8 -18 6 -30 M180 288 q-8 -18 6 -30"
@@ -862,7 +862,7 @@ function Market() {
         <path
           key={i}
           d={`M${262 + i * 34} ${324 - Math.sin((i / 8) * Math.PI) * 52 + 34} l12 0 l-6 16 Z`}
-          fill={["#C0392B", "#F4C45A", "#1769AA"][i % 3]}
+          fill={["#C0392B", "#F4C45A", "#163B63"][i % 3]}
         />
       ))}
       <rect x="300" y="380" width="200" height="40" fill="#C9A77A" />
@@ -903,10 +903,10 @@ function Street() {
       <rect x="270" y="170" width="260" height="246" fill="#F2F0EA" />
       <rect x="270" y="166" width="260" height="8" fill="#C9C2B4" />
       <g>
-        <rect x="286" y="190" width="228" height="200" fill="#1769AA" />
+        <rect x="286" y="190" width="228" height="200" fill="#163B63" />
         <circle cx="350" cy="260" r="40" fill="#F4C45A" />
         <path d="M400 390 V300 L450 240 L500 300 V390 Z" fill="#E36A5D" />
-        <path d="M286 390 L340 310 L395 390 Z" fill="#35A8E8" />
+        <path d="M286 390 L340 310 L395 390 Z" fill="#38A6D9" />
         <circle cx="460" cy="214" r="14" fill="#FFFFFF" opacity="0.9" />
       </g>
       <rect x="550" y="240" width="230" height="176" fill="#D9A27C" />
@@ -957,7 +957,7 @@ function WindTowers() {
       <g transform="translate(310 410)">
         <path d="M0 0 H150 Q160 0 168 -14 Q150 26 8 22 Q2 10 0 0 Z" fill="#6B3F22" />
         <rect x="26" y="-30" width="110" height="26" fill="#F4EBD8" />
-        <rect x="26" y="-34" width="110" height="6" fill="#1769AA" />
+        <rect x="26" y="-34" width="110" height="6" fill="#163B63" />
       </g>
       <Palm x={216} y={354} s={0.8} />
     </>

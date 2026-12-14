@@ -6,11 +6,11 @@ import type { ServiceIconKey } from "@/content/services";
  * name next to each drawing carries the meaning.
  */
 
-const ink = "#101C2C";
-const blue = "#1769AA";
-const sky = "#35A8E8";
+const ink = "#0B1426";
+const blue = "#163B63";
+const sky = "#38A6D9";
 const skyLight = "#A9D9F5";
-const grey = "#DCE4EE";
+const grey = "#DCE5EF";
 const amber = "#F5A524";
 const orange = "#E8742F";
 const green = "#2FAE76";

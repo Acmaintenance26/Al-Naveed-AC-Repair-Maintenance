@@ -23,7 +23,7 @@ export default function ServicesPage() {
         bookHref="/book"
       />
       <section className="section bg-mist">
-        <div className="shell grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="shell grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((s) => (
             <ServiceCard key={s.slug} service={s} heading="h2" showArt />
           ))}

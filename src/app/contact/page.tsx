@@ -15,8 +15,8 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function ContactPage() {
-  const row = "flex gap-4 border-t border-line py-6";
-  const icon = "mt-1 shrink-0 text-blue";
+  const row = "flex gap-4.5 border-t border-line py-7";
+  const icon = "mt-1 shrink-0 text-bronze";
 
   return (
     <>
@@ -27,12 +27,13 @@ export default function ContactPage() {
       />
 
       <section className="section bg-white">
-        <div className="shell grid gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
+        <div className="shell grid gap-16 lg:grid-cols-[0.85fr_1.15fr] lg:gap-24">
           <div>
             <h2 className="t-h2">Reach us directly</h2>
-            <ul className="mt-8 border-b border-line">
+            <span className="rule-gold mt-7" aria-hidden="true" />
+            <ul className="mt-9 border-b border-line">
               <li className={row}>
-                <Phone size={22} aria-hidden="true" className={icon} />
+                <Phone size={22} strokeWidth={1.75} aria-hidden="true" className={icon} />
                 <div>
                   <h3 className="text-[1.0625rem]">Call</h3>
                   <p className="mt-1.5">
@@ -61,7 +62,7 @@ export default function ContactPage() {
                 </div>
               </li>
               <li className={row}>
-                <Mail size={22} aria-hidden="true" className={icon} />
+                <Mail size={22} strokeWidth={1.75} aria-hidden="true" className={icon} />
                 <div>
                   <h3 className="text-[1.0625rem]">Email</h3>
                   <p className="mt-1.5">
@@ -73,7 +74,7 @@ export default function ContactPage() {
                 </div>
               </li>
               <li className={row}>
-                <MapPin size={22} aria-hidden="true" className={icon} />
+                <MapPin size={22} strokeWidth={1.75} aria-hidden="true" className={icon} />
                 <div>
                   <h3 className="text-[1.0625rem]">Visit the workshop</h3>
                   <address className="mt-1.5 not-italic">
@@ -98,7 +99,7 @@ export default function ContactPage() {
                 </div>
               </li>
               <li className={row}>
-                <Clock size={22} aria-hidden="true" className={icon} />
+                <Clock size={22} strokeWidth={1.75} aria-hidden="true" className={icon} />
                 <div>
                   <h3 className="text-[1.0625rem]">Opening hours</h3>
                   <p className="mt-1.5">Monday to Sunday, 24 hours</p>
@@ -109,10 +110,11 @@ export default function ContactPage() {
 
           <div>
             <h2 className="t-h2">Send an enquiry</h2>
-            <p className="mt-4 max-w-[52ch] text-slate">
+            <span className="rule-gold mt-7" aria-hidden="true" />
+            <p className="mt-6 max-w-[52ch] text-slate">
               Tell us what you need and how to reach you. We reply by phone.
             </p>
-            <div className="mt-8">
+            <div className="mt-9">
               <EnquiryForm kind="enquiry" services={serviceOptions} areas={areaOptions} />
             </div>
           </div>

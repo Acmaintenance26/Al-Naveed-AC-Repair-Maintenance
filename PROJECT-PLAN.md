@@ -86,7 +86,7 @@ The opportunity is to look calmer and more exact than the category: verified fac
 | Tailwind CSS 4 | Design tokens in CSS, small output |
 | Motion | Assistant panel transitions only, loaded on demand |
 | Lucide | Icon set |
-| Self-hosted Manrope (variable) | One request, no third-party font host |
+| Self-hosted Manrope and Playfair Display (variable) | Two font requests, no third-party font host |
 | Anthropic SDK | AI assistant, server-side only, optional |
 | Playwright + axe | End-to-end, responsive and accessibility tests |
 

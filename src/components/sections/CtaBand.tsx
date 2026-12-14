@@ -20,18 +20,28 @@ export function CtaBand({
   whatsappMessage,
 }: Props) {
   return (
-    <section className="on-dark relative overflow-hidden bg-navy" aria-labelledby="cta-heading">
+    <section
+      className="on-dark relative overflow-hidden border-t border-gold/30 bg-navy"
+      aria-labelledby="cta-heading"
+    >
       <AirLines className="pointer-events-none absolute inset-x-0 bottom-0 h-[70%] w-full" />
-      <div className="shell relative py-20 lg:py-28">
+      <div className="shell relative py-24 lg:py-32">
         <h2 id="cta-heading" className="t-h1 max-w-[18ch]">
           {title}
         </h2>
-        <p className="t-lead mt-6 max-w-[48ch]">{text}</p>
-        <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-          <ButtonLink href={telHref()} variant="sky" size="lg" data-cta="band-call">
+        <span className="rule-gold mt-8" aria-hidden="true" />
+        <p className="t-lead mt-7 max-w-[48ch]">{text}</p>
+        <div className="mt-11 flex flex-col gap-3.5 sm:flex-row sm:flex-wrap">
+          <ButtonLink
+            href={telHref()}
+            variant="gold"
+            size="lg"
+            className="sm:whitespace-nowrap"
+            data-cta="band-call"
+          >
             <Phone size={20} aria-hidden="true" />
             <span>
-              Call now <span className="tabular font-semibold">{site.phone.primary.display}</span>
+              Call now <span className="tabular">{site.phone.primary.display}</span>
             </span>
           </ButtonLink>
           <ButtonLink

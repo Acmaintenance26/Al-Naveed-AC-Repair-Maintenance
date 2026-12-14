@@ -78,9 +78,10 @@ export default function AboutPage() {
       />
 
       <section className="section bg-white">
-        <div className="shell grid gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20">
+        <div className="shell grid gap-16 lg:grid-cols-[1.1fr_0.9fr] lg:gap-24">
           <div>
             <h2 className="t-h2">What we do</h2>
+            <span className="rule-gold mt-7" aria-hidden="true" />
             <div className="mt-7 grid max-w-[64ch] gap-5">
               <p>
                 Air conditioning is not a luxury in Dubai. For most of the year it is what makes a
@@ -106,20 +107,20 @@ export default function AboutPage() {
                 width={media.about.width}
                 height={media.about.height}
                 sizes="(min-width: 1024px) 40rem, 92vw"
-                className="mt-10 rounded-lg"
+                className="mt-12 rounded-lg border border-line"
               />
             )}
 
-            <h2 className="t-h2 mt-16">How we approach a job</h2>
-            <ol className="mt-8">
+            <h2 className="t-h2 mt-18">How we approach a job</h2>
+            <ol className="mt-9">
               {approach.map((a, i) => (
-                <li key={a.title} className="flex gap-6 border-t border-line py-7">
-                  <span className="tabular flex size-10 shrink-0 items-center justify-center rounded-full border border-blue/50 font-bold text-blue">
+                <li key={a.title} className="flex gap-6 border-t border-line py-8">
+                  <span className="tabular flex size-11 shrink-0 items-center justify-center rounded-full border border-gold/60 font-serif font-medium text-bronze">
                     {i + 1}
                   </span>
                   <div>
                     <h3 className="t-h3">{a.title}</h3>
-                    <p className="mt-2 max-w-[58ch] text-slate">{a.text}</p>
+                    <p className="mt-2.5 max-w-[58ch] text-slate">{a.text}</p>
                   </div>
                 </li>
               ))}
@@ -132,12 +133,12 @@ export default function AboutPage() {
                 width={media.technician.width}
                 height={media.technician.height}
                 sizes="(min-width: 1024px) 40rem, 92vw"
-                className="mt-10 aspect-[4/3] w-full rounded-lg object-cover object-top"
+                className="mt-12 aspect-[4/3] w-full rounded-lg border border-line object-cover object-top"
               />
             )}
 
-            <h2 className="t-h2 mt-16">Our services</h2>
-            <ul className="mt-7 grid gap-x-10 gap-y-3 sm:grid-cols-2">
+            <h2 className="t-h2 mt-18">Our services</h2>
+            <ul className="mt-8 grid gap-x-10 gap-y-3.5 sm:grid-cols-2">
               {services.map((s) => (
                 <li key={s.slug}>
                   <Link href={servicePath(s.slug)} className="link">
@@ -148,18 +149,21 @@ export default function AboutPage() {
             </ul>
           </div>
 
-          <aside className="lg:sticky lg:top-28 lg:self-start">
-            <div className="rounded-lg bg-mist p-7 lg:p-9">
-              <h2 className="text-[1.375rem] leading-tight tracking-[-0.02em]">At a glance</h2>
-              <dl className="mt-6">
+          <aside className="lg:sticky lg:top-32 lg:self-start">
+            <div className="rounded-lg border border-line bg-mist p-8 lg:p-10">
+              <h2 className="font-serif text-[1.375rem] font-medium leading-tight tracking-[-0.01em]">
+                At a glance
+              </h2>
+              <span className="rule-gold mt-6" aria-hidden="true" />
+              <dl className="mt-7">
                 {facts.map(([term, value]) => (
-                  <div key={term} className="border-t border-line py-4 text-[0.9688rem]">
-                    <dt className="t-label text-slate">{term}</dt>
-                    <dd className="mt-1 text-navy">{value}</dd>
+                  <div key={term} className="border-t border-line py-4.5 text-[0.9688rem]">
+                    <dt className="eyebrow">{term}</dt>
+                    <dd className="mt-2 text-navy">{value}</dd>
                   </div>
                 ))}
               </dl>
-              <div className="mt-6 grid gap-3">
+              <div className="mt-8 grid gap-3">
                 <ButtonLink href={site.google.profileUrl} variant="outline">
                   View us on Google
                 </ButtonLink>

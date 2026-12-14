@@ -82,15 +82,16 @@ function Block({ block }: { block: PostBlock }) {
       );
     case "callout":
       return (
-        <aside className="flex gap-4 rounded-lg border-l-4 border-blue bg-mist p-6">
+        <aside className="flex gap-4 rounded-lg border border-line border-l-2 border-l-gold bg-mist p-7">
           <Info
             size={22}
+            strokeWidth={1.75}
             aria-hidden="true"
-            className="mt-0.5 shrink-0 text-blue"
+            className="mt-0.5 shrink-0 text-bronze"
           />
           <div>
-            <p className="font-bold text-navy">{block.title}</p>
-            <p className="mt-1.5">{block.text}</p>
+            <p className="font-semibold text-navy">{block.title}</p>
+            <p className="mt-2">{block.text}</p>
           </div>
         </aside>
       );
@@ -118,7 +119,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
         title={post.title}
         lead={post.description}
       >
-        <dl className="mt-8 flex flex-wrap gap-x-8 gap-y-3 border-t border-white/12 pt-6 text-[0.9375rem]">
+        <dl className="mt-10 flex flex-wrap gap-x-10 gap-y-3 border-t border-gold/30 pt-7 text-[0.9375rem]">
           <div className="flex gap-2">
             <dt className="text-white/60">By</dt>
             <dd className="font-semibold text-white">{post.author}</dd>
@@ -145,22 +146,22 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
       </PageHero>
 
       <article className="section bg-white">
-        <div className="shell grid gap-12 lg:grid-cols-[16rem_1fr] lg:gap-20">
-          <aside className="lg:sticky lg:top-28 lg:self-start">
+        <div className="shell grid gap-14 lg:grid-cols-[16rem_1fr] lg:gap-24">
+          <aside className="lg:sticky lg:top-32 lg:self-start">
             {headings.length >= 3 && (
               <nav
                 aria-labelledby="toc-heading"
-                className="rounded-lg bg-mist p-6"
+                className="rounded-lg border border-line bg-mist p-7"
               >
-                <h2 id="toc-heading" className="t-label text-navy">
+                <h2 id="toc-heading" className="eyebrow">
                   In this article
                 </h2>
-                <ol className="mt-4 grid gap-2.5 text-[0.9375rem]">
+                <ol className="mt-5 grid gap-3 text-[0.9375rem]">
                   {headings.map((h) => (
                     <li key={h.id}>
                       <a
                         href={`#${h.id}`}
-                        className="text-ink transition-colors hover:text-blue"
+                        className="text-ink transition-colors duration-300 ease-[var(--ease-out-soft)] hover:text-bronze"
                       >
                         {h.text}
                       </a>
@@ -180,7 +181,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
             <PostCover
               category={post.category}
               slug={post.slug}
-              className="mb-10"
+              className="mb-12"
             />
             <div className="prose text-[1.0938rem] leading-[1.7]">
               {post.blocks.map((b, i) => (
@@ -189,16 +190,16 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
             </div>
 
             <section
-              className="mt-14 border-t border-line pt-10"
+              className="mt-16 border-t border-gold/40 pt-12"
               aria-labelledby="related-services"
             >
               <h2
                 id="related-services"
-                className="text-[1.375rem] tracking-[-0.02em]"
+                className="font-serif text-[1.375rem] font-medium tracking-[-0.01em]"
               >
                 Services mentioned in this guide
               </h2>
-              <ul className="mt-5">
+              <ul className="mt-6">
                 {related.map((s) => (
                   <li
                     key={s.slug}
@@ -206,18 +207,19 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
                   >
                     <Link
                       href={servicePath(s.slug)}
-                      className="group flex items-start gap-4 py-5"
+                      className="group flex items-start gap-4 py-6"
                     >
                       <ServiceIcon
                         name={s.icon}
                         size={24}
+                        strokeWidth={1.5}
                         className="mt-0.5 shrink-0 text-blue"
                       />
                       <span>
-                        <span className="font-bold text-navy group-hover:text-blue">
+                        <span className="font-semibold text-navy transition-colors duration-300 ease-[var(--ease-out-soft)] group-hover:text-bronze">
                           {s.name}
                         </span>
-                        <span className="t-small mt-1 block text-slate">
+                        <span className="t-small mt-1.5 block text-slate">
                           {s.summary}
                         </span>
                       </span>
@@ -236,20 +238,21 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
             <h2 id="more-guides" className="t-h2">
               More guides
             </h2>
-            <ul className="mt-10 grid gap-8 md:grid-cols-2">
+            <span className="rule-gold mt-7" aria-hidden="true" />
+            <ul className="mt-12 grid gap-6 md:grid-cols-2">
               {others.map((p) => (
                 <li key={p.slug}>
-                  <article className="group relative h-full rounded-lg border border-line bg-white p-7">
-                    <p className="t-label text-blue">{p.category}</p>
-                    <h3 className="mt-2 text-[1.375rem] leading-tight tracking-[-0.02em]">
+                  <article className="group relative h-full rounded-lg border border-line bg-white p-8 transition-colors duration-500 ease-[var(--ease-out-soft)] hover:border-gold">
+                    <p className="eyebrow">{p.category}</p>
+                    <h3 className="mt-3 font-serif text-[1.375rem] font-medium leading-tight tracking-[-0.01em]">
                       <Link
                         href={postPath(p.slug)}
-                        className="after:absolute after:inset-0 after:rounded-lg group-hover:text-blue"
+                        className="after:absolute after:inset-0 after:rounded-lg transition-colors duration-500 ease-[var(--ease-out-soft)] group-hover:text-bronze"
                       >
                         {p.title}
                       </Link>
                     </h3>
-                    <p className="t-small mt-3 text-slate">{p.description}</p>
+                    <p className="t-small mt-4 text-slate">{p.description}</p>
                   </article>
                 </li>
               ))}

@@ -21,12 +21,12 @@ export function TrustBand() {
     <section aria-label="Business facts" className="border-b border-line bg-white">
       <ul className="shell grid grid-cols-2 lg:grid-cols-4">
         {facts.map((f, i) => (
-          <li key={f.label} className={`border-line py-7 lg:px-10 lg:py-9 ${position[i]}`}>
-            <p className="tabular flex flex-wrap items-center gap-x-3 gap-y-2 text-[1.75rem] font-bold leading-none tracking-[-0.03em] text-navy xs:text-[2rem] lg:text-[2.375rem]">
+          <li key={f.label} className={`border-line py-9 lg:px-10 lg:py-12 ${position[i]}`}>
+            <p className="tabular flex flex-wrap items-center gap-x-3 gap-y-2 font-serif text-[1.75rem] font-medium leading-none tracking-[-0.015em] text-navy xs:text-[2rem] lg:text-[2.375rem]">
               {f.figure}
               {f.stars && <Stars rating={site.google.rating} size={16} />}
             </p>
-            <p className="mt-2.5 text-[0.9375rem] leading-snug text-slate">{f.label}</p>
+            <p className="mt-4 text-[0.9375rem] leading-snug text-slate">{f.label}</p>
           </li>
         ))}
       </ul>

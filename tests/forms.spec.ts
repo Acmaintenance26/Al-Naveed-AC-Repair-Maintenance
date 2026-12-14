@@ -45,7 +45,9 @@ test("rejects a phone number that is too short", async ({ page }) => {
 });
 
 test("booking request is delivered and confirmed honestly", async ({ page, request }) => {
-  await page.goto("/book");
+  // The booking form reads the query string on the client, so it re-renders once it
+  // hydrates. Filling fields before that happens loses them.
+  await page.goto("/book", { waitUntil: "networkidle" });
   const form = page.locator("form");
   await fill(page, form);
   await form.getByLabel(/Preferred time/).selectOption("Morning");

@@ -22,11 +22,12 @@ function List({ items, dark }: { items: string[]; dark?: boolean }) {
   return (
     <ul className="mt-7 grid gap-3.5">
       {items.map((t) => (
-        <li key={t} className="flex gap-3 text-[1rem] leading-snug">
+        <li key={t} className="flex gap-3.5 text-[1rem] leading-snug">
           <Check
             size={20}
+            strokeWidth={1.75}
             aria-hidden="true"
-            className={`mt-0.5 shrink-0 ${dark ? "text-sky" : "text-blue"}`}
+            className={`mt-0.5 shrink-0 ${dark ? "text-gold" : "text-bronze"}`}
           />
           {t}
         </li>
@@ -42,8 +43,9 @@ export function Sectors() {
         <h2 id="sectors-heading" className="t-h2 max-w-[22ch]">
           Residential and commercial air conditioning
         </h2>
+        <span className="rule-gold mt-7" aria-hidden="true" />
 
-        <div className="mt-12 grid gap-5 lg:grid-cols-2">
+        <div className="mt-14 grid gap-6 lg:grid-cols-2">
           <article className="flex flex-col overflow-hidden rounded-lg border border-line bg-mist">
             <div className="relative border-b border-line bg-white">
               {media.residential ? (
@@ -59,16 +61,16 @@ export function Sectors() {
                 <HomeScene className="aspect-[2/1] w-full p-6 lg:p-8" />
               )}
             </div>
-            <div className="flex flex-1 flex-col p-7 lg:p-10">
-              <h3 className="text-[1.5rem] leading-tight tracking-[-0.02em] lg:text-[1.75rem]">
+            <div className="flex flex-1 flex-col p-8 lg:p-11">
+              <h3 className="font-serif text-[1.5rem] font-medium leading-tight tracking-[-0.01em] lg:text-[1.75rem]">
                 Home AC repair and maintenance
               </h3>
-              <p className="mt-4 text-slate">
+              <p className="mt-5 text-slate">
                 For the place you sleep. Cooling that works through the summer, air that smells
                 clean and a number to call when it does not.
               </p>
               <List items={home} />
-              <div className="mt-auto pt-9">
+              <div className="mt-auto pt-10">
                 <ButtonLink href="/book" data-cta="sector-home">
                   Book a home visit
                 </ButtonLink>
@@ -76,8 +78,8 @@ export function Sectors() {
             </div>
           </article>
 
-          <article className="on-dark flex flex-col overflow-hidden rounded-lg bg-navy">
-            <div className="relative border-b border-white/10 bg-navy-800">
+          <article className="on-dark flex flex-col overflow-hidden rounded-lg border border-gold/25 bg-navy">
+            <div className="relative border-b border-gold/20 bg-navy-800">
               {media.commercial ? (
                 <Image
                   src={media.commercial.src}
@@ -91,17 +93,17 @@ export function Sectors() {
                 <CommercialScene className="aspect-[2/1] w-full p-6 lg:p-8" />
               )}
             </div>
-            <div className="flex flex-1 flex-col p-7 lg:p-10">
-              <h3 className="text-[1.5rem] leading-tight tracking-[-0.02em] lg:text-[1.75rem]">
+            <div className="flex flex-1 flex-col p-8 lg:p-11">
+              <h3 className="font-serif text-[1.5rem] font-medium leading-tight tracking-[-0.01em] lg:text-[1.75rem]">
                 Commercial AC repair and maintenance
               </h3>
-              <p className="mt-4">
+              <p className="mt-5">
                 For the place you work. Planned maintenance that keeps staff and customers
                 comfortable, and repairs timed so trading is not interrupted.
               </p>
               <List items={business} dark />
-              <div className="mt-auto pt-9">
-                <ButtonLink href="/contact" variant="sky" data-cta="sector-business">
+              <div className="mt-auto pt-10">
+                <ButtonLink href="/contact" variant="gold" data-cta="sector-business">
                   Discuss your premises
                 </ButtonLink>
               </div>

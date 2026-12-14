@@ -40,9 +40,9 @@ export function AssistantLauncher() {
         aria-expanded={open}
         aria-haspopup="dialog"
         data-assistant-launcher
-        className={`fixed right-4 bottom-[calc(4.75rem+env(safe-area-inset-bottom))] z-30 flex h-14 items-center gap-2.5 rounded-full bg-navy px-4 font-bold text-white shadow-[0_12px_30px_-10px_rgb(16_28_44/0.6)] ring-1 ring-white/15 transition-colors hover:bg-navy-700 lg:right-6 lg:bottom-6 lg:px-5 ${open ? "max-lg:hidden" : ""}`}
+        className={`fixed right-4 bottom-[calc(4.75rem+env(safe-area-inset-bottom))] z-30 flex h-14 items-center gap-2.5 rounded-full bg-navy px-5 font-semibold tracking-[0.01em] text-white shadow-[var(--shadow-float)] ring-1 ring-gold/40 transition-colors duration-300 ease-[var(--ease-out-soft)] hover:bg-blue lg:right-6 lg:bottom-6 ${open ? "max-lg:hidden" : ""}`}
       >
-        <MessageCircle size={22} aria-hidden="true" className="text-sky" />
+        <MessageCircle size={22} strokeWidth={1.5} aria-hidden="true" className="text-gold" />
         <span className="max-lg:sr-only">Ask the AC Assistant</span>
       </button>
 

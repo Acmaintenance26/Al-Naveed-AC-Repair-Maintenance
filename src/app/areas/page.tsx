@@ -27,19 +27,19 @@ export default function AreasPage() {
       />
       <section className="section bg-white">
         <div className="shell">
-          <p className="flex max-w-[60ch] gap-3 rounded-lg bg-mist p-6 text-[0.9688rem]">
-            <MapPin size={20} aria-hidden="true" className="mt-0.5 shrink-0 text-blue" />
+          <p className="flex max-w-[60ch] gap-3.5 rounded-lg border border-line border-l-2 border-l-gold bg-mist p-7 text-[0.9688rem]">
+            <MapPin size={20} strokeWidth={1.75} aria-hidden="true" className="mt-0.5 shrink-0 text-bronze" />
             <span>
-              <span className="font-bold text-navy">Our workshop: </span>
+              <span className="font-semibold text-navy">Our workshop: </span>
               {addressOneLine}. If your area is not listed below, call us and ask.
             </span>
           </p>
-          <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {areas.map((a) => (
               <li key={a.slug}>
                 <Link
                   href={areaPath(a.slug)}
-                  className="group flex h-full flex-col overflow-hidden rounded-lg border border-line transition-colors hover:border-blue"
+                  className="group flex h-full flex-col overflow-hidden rounded-lg border border-line transition-colors duration-500 ease-[var(--ease-out-soft)] hover:border-gold"
                 >
                   <div className="aspect-[16/10] overflow-hidden bg-navy">
                     <AreaImage
@@ -47,12 +47,12 @@ export default function AreasPage() {
                       sizes="(min-width: 1024px) 384px, (min-width: 640px) 50vw, 100vw"
                     />
                   </div>
-                  <div className="flex flex-1 flex-col p-6">
-                    <span className="t-h3 font-bold text-navy group-hover:text-blue">
+                  <div className="flex flex-1 flex-col p-7">
+                    <span className="t-h3 text-navy transition-colors duration-500 ease-[var(--ease-out-soft)] group-hover:text-bronze">
                       {areaShortName(a)}
                     </span>
-                    <span className="t-small mt-2.5 block text-slate">{a.blurb}</span>
-                    <span className="mt-5 block text-[0.9375rem] font-bold text-blue underline decoration-blue/35 underline-offset-4 group-hover:decoration-blue">
+                    <span className="t-small mt-3 block text-slate">{a.blurb}</span>
+                    <span className="mt-6 block text-[0.9375rem] font-semibold text-navy underline decoration-bronze/50 decoration-1 underline-offset-[0.24em] transition-colors duration-500 ease-[var(--ease-out-soft)] group-hover:decoration-bronze">
                       AC services in {areaShortName(a)}
                     </span>
                   </div>

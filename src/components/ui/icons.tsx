@@ -8,15 +8,16 @@ export function WhatsAppIcon(props: SVGProps<SVGSVGElement>) {
   );
 }
 
-/** Brand mark: three lines of moving air on a blue tile. */
+/** Brand mark: three lines of moving air, champagne on a navy tile with a gold hairline. */
 export function LogoMark({ size = 40, ...props }: SVGProps<SVGSVGElement> & { size?: number }) {
   return (
     <svg viewBox="0 0 40 40" width={size} height={size} aria-hidden="true" {...props}>
-      <rect width="40" height="40" rx="9" fill="#1769AA" />
-      <g fill="none" stroke="#fff" strokeWidth="2.6" strokeLinecap="round">
+      <rect width="40" height="40" rx="4" fill="#0B1426" />
+      <rect x="0.5" y="0.5" width="39" height="39" rx="3.5" fill="none" stroke="#C5A46D" strokeOpacity="0.55" />
+      <g fill="none" stroke="#C5A46D" strokeWidth="1.9" strokeLinecap="round">
         <path d="M9 13.5c3.7-2.6 7.3-2.6 11 0s7.3 2.6 11 0" />
-        <path d="M9 20.5c3.7-2.6 7.3-2.6 11 0s7.3 2.6 11 0" opacity=".78" />
-        <path d="M9 27.5c3.7-2.6 7.3-2.6 11 0s7.3 2.6 11 0" opacity=".52" />
+        <path d="M9 20.5c3.7-2.6 7.3-2.6 11 0s7.3 2.6 11 0" opacity=".8" />
+        <path d="M9 27.5c3.7-2.6 7.3-2.6 11 0s7.3 2.6 11 0" opacity=".55" />
       </g>
     </svg>
   );
@@ -35,7 +36,7 @@ export function Stars({ rating, size = 18, className = "" }: { rating: number; s
   );
   return (
     <span className={`relative inline-block align-middle ${className}`} style={{ width: size * 5, height: size }}>
-      <span className="absolute inset-0">{row("#C9D3DF")}</span>
+      <span className="absolute inset-0">{row("#DCE5EF")}</span>
       <span className="absolute inset-0 overflow-hidden" style={{ width: `${pct}%` }}>
         {row("#C5A46D")}
       </span>

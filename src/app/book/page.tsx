@@ -40,10 +40,11 @@ export default function BookPage() {
       />
 
       <section className="section bg-white">
-        <div className="shell grid gap-14 lg:grid-cols-[1.2fr_0.8fr] lg:gap-20">
+        <div className="shell grid gap-16 lg:grid-cols-[1.2fr_0.8fr] lg:gap-24">
           <div>
             <h2 className="t-h2">Booking request</h2>
-            <div className="mt-8">
+            <span className="rule-gold mt-7" aria-hidden="true" />
+            <div className="mt-9">
               <Suspense
                 fallback={<EnquiryForm kind="booking" services={serviceOptions} areas={areaOptions} />}
               >
@@ -52,26 +53,29 @@ export default function BookPage() {
             </div>
           </div>
 
-          <aside className="lg:sticky lg:top-28 lg:self-start">
-            <div className="rounded-lg bg-mist p-7 lg:p-9">
-              <h2 className="text-[1.375rem] leading-tight tracking-[-0.02em]">What happens next</h2>
-              <ol className="mt-6">
+          <aside className="lg:sticky lg:top-32 lg:self-start">
+            <div className="rounded-lg border border-line bg-mist p-8 lg:p-10">
+              <h2 className="font-serif text-[1.375rem] font-medium leading-tight tracking-[-0.01em]">
+                What happens next
+              </h2>
+              <span className="rule-gold mt-6" aria-hidden="true" />
+              <ol className="mt-7">
                 {next.map((n, i) => (
-                  <li key={n.title} className="flex gap-4 border-t border-line py-5">
-                    <span className="tabular flex size-9 shrink-0 items-center justify-center rounded-full border border-blue/50 text-[0.9375rem] font-bold text-blue">
+                  <li key={n.title} className="flex gap-4 border-t border-line py-6">
+                    <span className="tabular flex size-10 shrink-0 items-center justify-center rounded-full border border-gold/60 font-serif text-[0.9375rem] font-medium text-bronze">
                       {i + 1}
                     </span>
                     <div>
                       <h3 className="text-[1.0625rem] leading-snug">{n.title}</h3>
-                      <p className="t-small mt-1 text-slate">{n.text}</p>
+                      <p className="t-small mt-1.5 text-slate">{n.text}</p>
                     </div>
                   </li>
                 ))}
               </ol>
-              <div className="mt-4 border-t border-line pt-6">
+              <div className="mt-5 border-t border-gold/40 pt-7">
                 <h3 className="text-[1.0625rem]">Need someone now?</h3>
-                <p className="t-small mt-1 text-slate">{site.hours.summary}.</p>
-                <ButtonLink href={telHref()} className="mt-4 w-full" data-cta="book-call">
+                <p className="t-small mt-1.5 text-slate">{site.hours.summary}.</p>
+                <ButtonLink href={telHref()} className="mt-5 w-full" data-cta="book-call">
                   <span className="tabular">Call {site.phone.primary.display}</span>
                 </ButtonLink>
               </div>

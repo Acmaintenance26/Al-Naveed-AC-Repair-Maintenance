@@ -6,15 +6,15 @@ import { telHref, whatsappHref } from "@/lib/site";
 /** Contact actions fixed to the bottom of the screen on phones and tablets. */
 export function MobileBar() {
   const item =
-    "flex min-h-[3.75rem] flex-1 items-center justify-center gap-2 text-[0.9375rem] font-bold";
+    "flex min-h-[3.75rem] flex-1 items-center justify-center gap-2 text-[0.9375rem] font-semibold tracking-[0.01em]";
   return (
     <div
-      className="fixed inset-x-0 bottom-0 z-30 flex border-t border-line bg-white pb-[env(safe-area-inset-bottom)] shadow-[0_-8px_24px_-12px_rgb(16_28_44/0.25)] lg:hidden"
+      className="fixed inset-x-0 bottom-0 z-30 flex border-t border-gold/30 bg-white pb-[env(safe-area-inset-bottom)] lg:hidden"
       role="region"
       aria-label="Quick contact"
     >
-      <a href={telHref()} className={`${item} bg-blue text-white`} data-cta="mobile-call">
-        <Phone size={18} aria-hidden="true" />
+      <a href={telHref()} className={`${item} bg-navy text-white`} data-cta="mobile-call">
+        <Phone size={18} strokeWidth={1.75} aria-hidden="true" className="text-gold" />
         Call now
       </a>
       <a
@@ -28,7 +28,7 @@ export function MobileBar() {
         WhatsApp
       </a>
       <Link href="/book" className={`${item} text-navy`} data-cta="mobile-book">
-        <CalendarCheck size={18} aria-hidden="true" className="text-blue" />
+        <CalendarCheck size={18} strokeWidth={1.75} aria-hidden="true" className="text-bronze" />
         Book
       </Link>
     </div>

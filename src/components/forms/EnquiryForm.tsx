@@ -155,20 +155,22 @@ export function EnquiryForm({
         ref={resultRef}
         tabIndex={-1}
         role="status"
-        className="rounded-lg border border-line bg-white p-7 outline-none lg:p-9"
+        className="rounded-lg border border-line bg-white p-8 outline-none lg:p-10"
       >
-        <CircleCheck size={36} aria-hidden="true" className="text-success" />
-        <h3 className="mt-5 text-[1.5rem] leading-tight tracking-[-0.02em]">Request sent</h3>
-        <p className="mt-3 text-ink">
+        <CircleCheck size={34} strokeWidth={1.5} aria-hidden="true" className="text-success" />
+        <h3 className="mt-6 font-serif text-[1.5rem] font-medium leading-tight tracking-[-0.01em]">
+          Request sent
+        </h3>
+        <p className="mt-4 text-ink">
           Thank you, {status.data.name}. We have your {kind === "booking" ? "booking request" : "enquiry"}{" "}
           and will call you on <span className="tabular font-semibold">{status.data.phone}</span> to{" "}
           {kind === "booking" ? "agree a time" : "follow up"}.
         </p>
-        <p className="mt-3 text-ink">
+        <p className="mt-3.5 text-ink">
           <strong className="text-navy">This is not a confirmed booking.</strong> A visit is confirmed
           once we have spoken to you.
         </p>
-        <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+        <div className="mt-8 flex flex-col gap-3 sm:flex-row">
           <ButtonLink href={telHref()}>
             <Phone size={18} aria-hidden="true" />
             Urgent? Call now
@@ -185,19 +187,19 @@ export function EnquiryForm({
         ref={resultRef}
         tabIndex={-1}
         role="alert"
-        className="rounded-lg border border-line bg-white p-7 outline-none lg:p-9"
+        className="rounded-lg border border-line bg-white p-8 outline-none lg:p-10"
       >
-        <CircleAlert size={36} aria-hidden="true" className="text-danger" />
-        <h3 className="mt-5 text-[1.5rem] leading-tight tracking-[-0.02em]">
+        <CircleAlert size={34} strokeWidth={1.5} aria-hidden="true" className="text-danger" />
+        <h3 className="mt-6 font-serif text-[1.5rem] font-medium leading-tight tracking-[-0.01em]">
           Your request was not sent
         </h3>
-        <p className="mt-3 text-ink">
+        <p className="mt-4 text-ink">
           {status.reason === "not_configured"
             ? "Our online form is not connected at the moment."
             : "Something went wrong while sending the form."}{" "}
           Your details are ready to go by WhatsApp, or you can call us directly.
         </p>
-        <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+        <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
           <ButtonLink href={whatsappHref(message)} variant="navy">
             <WhatsAppIcon className="text-whatsapp" />
             Send by WhatsApp
@@ -209,7 +211,7 @@ export function EnquiryForm({
         </div>
         <button
           type="button"
-          className="link mt-6 text-[0.9375rem]"
+          className="link mt-7 text-[0.9375rem]"
           onClick={() => setStatus({ state: "idle" })}
         >
           Go back to the form
@@ -219,7 +221,7 @@ export function EnquiryForm({
   }
 
   const sending = status.state === "sending";
-  const label = "t-label mb-2 block text-navy";
+  const label = "t-label mb-2.5 block text-navy";
   const errorText = "mt-2 flex gap-1.5 text-[0.875rem] font-semibold text-danger";
   const field = (name: EnquiryField) => ({
     id: `${id}-${name}`,
@@ -240,9 +242,9 @@ export function EnquiryForm({
       ref={formRef}
       onSubmit={onSubmit}
       noValidate
-      className={`rounded-lg border border-line bg-white ${compact ? "p-6 lg:p-7" : "p-7 lg:p-9"}`}
+      className={`rounded-lg border border-line bg-white ${compact ? "p-6 lg:p-7" : "p-8 lg:p-10"}`}
     >
-      <div className={`grid gap-5 ${compact ? "" : "sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2"}`}>
+      <div className={`grid gap-6 ${compact ? "" : "sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2"}`}>
         <div>
           <label htmlFor={`${id}-name`} className={label}>
             Your name
@@ -360,7 +362,7 @@ export function EnquiryForm({
         </p>
       )}
 
-      <div className={`mt-7 flex flex-col gap-3 ${compact ? "" : "sm:flex-row"}`}>
+      <div className={`mt-8 flex flex-col gap-3 ${compact ? "" : "sm:flex-row"}`}>
         <button type="submit" disabled={sending} className={buttonClass("primary", "lg")}>
           {sending && <LoaderCircle size={20} aria-hidden="true" className="animate-spin" />}
           {sending ? "Sending" : kind === "booking" ? "Send booking request" : "Send enquiry"}
@@ -376,7 +378,7 @@ export function EnquiryForm({
         </button>
       </div>
 
-      <p className="mt-5 text-[0.875rem] leading-relaxed text-slate">
+      <p className="mt-6 text-[0.875rem] leading-relaxed text-slate">
         {kind === "booking"
           ? "This sends a request. We call you to agree a time, and the booking is confirmed then."
           : "We use these details only to reply to you."}{" "}
