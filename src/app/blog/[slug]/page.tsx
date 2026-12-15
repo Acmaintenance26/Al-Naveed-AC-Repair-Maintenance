@@ -242,7 +242,7 @@ export default async function PostPage({ params }: PageProps<"/blog/[slug]">) {
             <ul className="mt-12 grid gap-6 md:grid-cols-2">
               {others.map((p) => (
                 <li key={p.slug}>
-                  <article className="group relative h-full rounded-lg border border-line bg-white p-8 transition-colors duration-500 ease-[var(--ease-out-soft)] hover:border-gold">
+                  <article className="group relative h-full rounded-lg border border-line bg-white p-8 card-lift hover:border-gold">
                     <p className="eyebrow">{p.category}</p>
                     <h3 className="mt-3 font-serif text-[1.375rem] font-medium leading-tight tracking-[-0.01em]">
                       <Link

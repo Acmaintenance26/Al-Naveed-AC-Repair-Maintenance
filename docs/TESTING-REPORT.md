@@ -4,11 +4,15 @@ Tested 13 November 2026 against the production build running locally. Browser: C
 
 Re-tested in full on 14 December 2026 after the premium redesign (layout and styling only, on the `premium-redesign` branch). All 244 tests pass again. What the redesign changed and what had to be fixed along the way is in "Premium redesign" below.
 
+Re-tested in full on 15 December 2026 after adding motion (CSS only, on the `motion` branch). All
+257 tests pass: the 244 above and 13 new ones in `tests/motion.spec.ts`. What changed, how it is
+tested and what was fixed along the way is in "Motion" below.
+
 ## Summary
 
 | Check | Result |
 | --- | --- |
-| Automated tests | **244 of 244 pass** |
+| Automated tests | **257 of 257 pass** |
 | ESLint | No errors or warnings |
 | TypeScript | No errors |
 | Production build | Succeeds. Every page prerendered |
@@ -32,7 +36,7 @@ These could not be tested from the build environment. They are the gaps to close
 
 ## Automated suite
 
-Run with `npm test`. Ten files in `tests/` (50 area pages are covered), including `area-content.spec.ts` (word count 1,500–2,000, title and description length, no unconfirmed claims, no repeated paragraphs, valid nearby links for every area).
+Run with `npm test`. Eleven files in `tests/` (50 area pages are covered), including `area-content.spec.ts` (word count 1,500–2,000, title and description length, no unconfirmed claims, no repeated paragraphs, valid nearby links for every area).
 
 | File | Tests | What it proves |
 | --- | --- | --- |
@@ -45,6 +49,9 @@ Run with `npm test`. Ten files in `tests/` (50 area pages are covered), includin
 | `seo.spec.ts` | 11 | Sitemap lists exactly the indexable pages. Robots file. Business markup holds only verified facts and no rating. Service, area and article markup. FAQ markup matches the visible questions. Rating is shown with source and date. Name, address and phone are consistent. Security headers. Old addresses redirect. Pages render fully without JavaScript. No secret or server-only text in browser JavaScript |
 | `responsive.spec.ts` | 21 | Seven viewports, three tests each |
 | `a11y.spec.ts` | 32 | axe on 13 pages at desktop and phone size, plus open menus, the assistant, form error and failure states, keyboard focus and reduced motion |
+| `motion.spec.ts` | 13 | See "Motion" below |
+
+Every test runs with `reducedMotion: "reduce"` (set in `playwright.config.ts`), so contrast and axe checks read the settled page rather than a frame mid-animation. `motion.spec.ts` switches motion back on where it needs to see it run.
 
 ## Responsive
 
@@ -140,6 +147,64 @@ The article's SEO score of 66 is intended. It is a draft and carries `noindex`, 
 Homepage weight: 275 KB transferred in 17 requests. JavaScript 167 KB, fonts 62 KB (two self-hosted variable faces, Manrope and Playfair Display), HTML 37 KB, CSS 10 KB. Next's router prefetches a further 24 KB for the pages linked from the homepage. No request goes to any other domain.
 
 These are local figures. They show the site has no built-in performance problem. They are not a promise about the live site, where hosting, distance from the server and any photos added will affect the result.
+
+## Motion
+
+Checked on 15 December 2026, on the `motion` branch. CSS only: no script and no library was added,
+and every new rule sits inside `@media (prefers-reduced-motion: no-preference)`. No copy, link,
+form behaviour, metadata, schema or photograph changed.
+
+| Check | Result |
+| --- | --- |
+| Automated tests | **257 of 257 pass** (13 new) |
+| ESLint, TypeScript, production build | Clean. 96 pages prerendered |
+| axe on every template and interactive state | No violations (read with reduced motion, as before) |
+| Sideways scroll, 13 pages at 360 / 390 / 768 / 1024 / 1440, motion on and off | None, including mid-entrance and while scrolling |
+| Layout shift | None: only `opacity` and `transform` animate. A hovered card's box, its neighbour and the page height measured unchanged |
+| With JavaScript switched off | Every animation still runs and ends fully visible |
+
+`motion.spec.ts`, with motion allowed:
+
+| Test | What it proves |
+| --- | --- |
+| Homepage hero | Every line has an entrance, each starts later than the one above, the h1's keyframes contain no opacity and it is at full opacity from the first frame, the illustration arrives after the text, and all of it settles at full opacity with no offset |
+| Page headers | On 11 inner pages the h1 slides without fading and the header settles fully visible |
+| Scroll reveal | On four long pages every band below the fold waits hidden on a view timeline, then reaches full opacity with no offset by the time it reaches the top of the screen |
+| Opening band | On six pages at 1024x768, the band under the page header (and the 404 page's only band) is shown at once, with no animation |
+| Card lift | A hovered card rises and gains a shadow; its box, the next card and the page height do not move |
+| FAQ | An answer eases open at its own height, ends visible, and closes again |
+| View transition | A document navigation gets a view transition |
+| Existing motion | The thermostat count, the airflow and the status dot still run |
+| No JavaScript | The entrance and scroll reveal run and settle with JavaScript off |
+| 360px | No sideways scroll on 12 pages mid-entrance or at any point while scrolling |
+
+With reduced motion:
+
+| Test | What it proves |
+| --- | --- |
+| Settled on load | No animation of any kind on 12 pages, and every header line and band is at full opacity with no transform |
+| Interaction | Scrolling starts nothing, a hovered card does not move, and an FAQ answer opens with nothing lasting over 1ms |
+| View transition | A document navigation swaps without one |
+
+### What a visitor sees
+
+- The cross-page fade applies to document navigations: arriving from outside, reloading, or any
+  navigation with JavaScript off. A click on an internal link is handled by the Next.js router
+  inside the page, so the browser never starts a view transition for it. Measured: zero view
+  transitions on a router navigation. The page header's entrance replays on each of those, so a
+  page change still arrives softly. Extending the crossfade to router navigations needs a React
+  `<ViewTransition>` in each page; it has not been added.
+- Scroll reveal needs a browser with scroll-driven animations, and the smooth `<details>` animation
+  needs `interpolate-size` and `::details-content`. Only Chromium was tested. Where a feature is
+  missing, `@supports` leaves the page exactly as it was, fully visible.
+
+### Defects found and fixed while adding motion
+
+| Defect | Found by | Fix |
+| --- | --- | --- |
+| Contact and booking forms opened at 44% opacity on a 1024x768 laptop | Measuring every page's first band at load | That band is already half on screen when the page opens, so it is exempt from the scroll reveal. Locked in by a test |
+| First draft of the reduced-motion test flagged two transitions on opening an FAQ | `motion.spec.ts` | They are the summary's colour change and the icon's turn, already cut to 0.01ms by the site's reduced-motion rule. The test now checks that nothing lasts longer than 1ms |
+| Reported 1,548px overflow at 360px | Width sweep | Not a site defect: a stale local server was serving pages whose stylesheet had been replaced by a rebuild. A clean server showed no overflow, and the sweep now checks the stylesheet loads before measuring |
 
 ## Premium redesign
 

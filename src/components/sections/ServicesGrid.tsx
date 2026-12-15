@@ -15,7 +15,7 @@ export function ServiceCard({
   showArt?: boolean;
 }) {
   return (
-    <article className="group relative flex flex-col rounded-lg border border-line bg-white p-8 transition-colors duration-500 ease-[var(--ease-out-soft)] hover:border-gold lg:p-9">
+    <article className="group relative flex flex-col rounded-lg border border-line bg-white p-8 card-lift hover:border-gold lg:p-9">
       {showArt ? (
         <ServiceArt name={service.icon} className="block h-auto w-full rounded-md" />
       ) : (

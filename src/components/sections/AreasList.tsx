@@ -34,7 +34,7 @@ export function AreasList() {
             <li key={a.slug}>
               <Link
                 href={areaPath(a.slug)}
-                className="group block h-full overflow-hidden rounded-lg border border-line bg-white transition-colors duration-500 ease-[var(--ease-out-soft)] hover:border-gold"
+                className="group block h-full overflow-hidden rounded-lg border border-line bg-white card-lift hover:border-gold"
               >
                 <div className="aspect-[16/10] overflow-hidden bg-navy">
                   <AreaImage area={a} sizes="(min-width: 1024px) 288px, (min-width: 640px) 50vw, 100vw" />

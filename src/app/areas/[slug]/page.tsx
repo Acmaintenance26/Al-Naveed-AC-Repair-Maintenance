@@ -212,7 +212,7 @@ export default async function AreaPage({ params }: PageProps<"/areas/[slug]">) {
               <li key={s.slug}>
                 <Link
                   href={servicePath(s.slug)}
-                  className="group flex h-full flex-col rounded-lg border border-line bg-white p-7 transition-colors duration-500 ease-[var(--ease-out-soft)] hover:border-gold"
+                  className="group flex h-full flex-col rounded-lg border border-line bg-white p-7 card-lift hover:border-gold"
                 >
                   <ServiceIcon name={s.icon} size={28} strokeWidth={1.5} className="text-blue" />
                   <span className="t-h3 mt-6 block text-navy transition-colors duration-500 ease-[var(--ease-out-soft)] group-hover:text-bronze">
@@ -240,7 +240,7 @@ export default async function AreaPage({ params }: PageProps<"/areas/[slug]">) {
               <li key={n.slug}>
                 <Link
                   href={areaPath(n.slug)}
-                  className="group block overflow-hidden rounded-lg border border-line transition-colors duration-500 ease-[var(--ease-out-soft)] hover:border-gold"
+                  className="group block overflow-hidden rounded-lg border border-line card-lift hover:border-gold"
                 >
                   <div className="aspect-[16/10] overflow-hidden bg-navy">
                     <AreaImage

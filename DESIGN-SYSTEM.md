@@ -7,8 +7,8 @@ The rules the site is built on. Tokens live in `src/app/globals.css`.
 Quiet luxury. The visitor has a broken air conditioner in a hot room, so the site's job is
 still to look like a business that will pick up the phone and tell the truth. It now says
 that in a more expensive voice: a serif display face, champagne gold used sparingly as a
-hairline and an accent, layered navy and platinum surfaces, wide margins, and almost nothing
-that moves.
+hairline and an accent, layered navy and platinum surfaces, wide margins, and motion that is
+slow, short and easy to miss.
 
 Less is more. Fewer colours, fewer elements, more space. Nothing shouts, so the one thing
 that does — the call button — is impossible to miss.
@@ -17,9 +17,9 @@ One element is expressive: the hero's cooling scene, where a wall unit pushes ai
 room and the thermostat reading falls from 31° to 24° as the page loads. It shows the outcome
 the visitor wants. Every other section stays quiet so that it lands.
 
-What the site deliberately avoids: stock photography, gradients, glow effects, drop shadows on
-cards, entrance animations on every section, loud gradients or neon, and claims that cannot
-be checked.
+What the site deliberately avoids: stock photography, gradients, glow effects, resting shadows
+on cards, motion that bounces, spins or arrives from off-screen, loud gradients or neon, and
+claims that cannot be checked.
 
 ## Colour
 
@@ -121,8 +121,11 @@ Rules:
   flat and separated by hairlines, not shadows. A card's border warms from silver to champagne
   on hover.
 - A left hairline in gold, not a thick coloured bar, marks a quote or quick answer.
-- **Shadow** is used in two places only, both genuinely floating above the page: the header's
-  dropdown menus and the assistant. Both use the single `--shadow-float` token.
+- **Shadow** never rests on a card. Two tokens, used in two situations only:
+  - `--shadow-float` for the two panels genuinely floating above the page: the header's dropdown
+    menus and the assistant.
+  - `--shadow-lift`, lighter and closer, for a card lifted under the pointer or reached by
+    keyboard. It goes as soon as the pointer leaves.
 
 ## Components
 
@@ -164,10 +167,17 @@ the business supplies its own logo.
 shadow. Call, WhatsApp, Book. 60px tall and respects the phone's safe area.
 
 **Service card**: icon, name, summary, then "Learn more" and "Enquire". The whole card is
-clickable. The border and the inner divider both warm to champagne on hover, over 500ms.
+clickable. The border and the inner divider both warm to champagne on hover, over 500ms, and the
+card lifts (see Motion).
+
+**Linked cards** (`.card-lift`): every bordered card that is a link — service, area, nearby
+service and related-guide cards — rises 3px with `--shadow-lift` on hover and on keyboard focus.
+Add the class to any new card of that kind; do not add it to static panels.
 
 **Page header** (`PageHero`): navy band with breadcrumb, serif h1, champagne rule, lead and
-optional contact buttons. Used on every page except the homepage.
+optional contact buttons. Used on every page except the homepage. Its lines come in one after
+another as the page opens (see Motion), and it carries the `page-hero` class so the band beneath
+it is never held back.
 
 **Form fields** (`.field`): 48px tall, 4px radius, label above, silver hairline that warms to
 bronze on hover, error message below in red with an icon, focus ring in arctic blue. Errors are
@@ -198,18 +208,68 @@ See `docs/CONTENT-GUIDE.md`.
 
 ## Motion
 
-Slow, smooth and subtle. Everything that moves takes 300 to 500ms on `--ease-out-soft`, a soft
-ease-out. Nothing bounces, nothing slides in from off-screen, nothing animates on scroll.
+Slow, smooth and subtle. Each interface motion takes 300 to 500ms on `--ease-out-soft`, a soft ease-out.
+Only `opacity` and `transform` move, so nothing reflows and the layout never shifts. Nothing
+bounces, spins or arrives from off-screen; the furthest anything travels is 12px.
 
-| Where | What | Why |
-| --- | --- | --- |
-| Hero thermostat | Counts from 31 to 24 over about 3.6 seconds, once | The one orchestrated moment. Pure CSS |
-| Hero airflow | Dashed lines drift downward over 4 to 5.6 seconds | Shows the unit is running |
-| "Open now" dot | Slow pulse, 3.2 seconds | Draws the eye to the live status |
-| Hover and focus | Colour and border changes, 300ms, or 500ms on cards | Responds without flicker |
-| Menus, FAQ, assistant | Open and close transitions, 300 to 350ms | Responds to the visitor's action |
+All of it is CSS. There is no animation library and no script: the entrance, the scroll reveal and
+the cross-page fade all run with JavaScript switched off.
 
-Nothing else animates. All of it switches off under `prefers-reduced-motion`, which is tested.
+### The rules
+
+1. **Everything sits inside `@media (prefers-reduced-motion: no-preference)`.** A visitor who asks
+   for less motion gets the settled page, and so do the tests (see below).
+2. **A hidden state only comes from a running animation.** No element is ever set to `opacity: 0`
+   in its base style. If animation is unsupported, switched off or half-loaded, every element
+   renders finished and visible.
+3. **Newer features sit behind `@supports`.** A browser without `animation-timeline: view()`,
+   `interpolate-size` or `::details-content` simply shows the page as it was before.
+4. **The h1 slides but never fades.** It is the largest paint on most pages; starting it at zero
+   opacity would hold that paint back.
+5. **What is on screen when the page opens is never held back.** The band that opens a page is
+   exempt from the scroll reveal, so a contact or booking form never opens part-faded.
+
+### What moves
+
+| Where | What | Class | Timing |
+| --- | --- | --- | --- |
+| Hero and page headers | Each line rises 12px and fades in, one after another. The h1 only slides | `.enter` on the container | 480ms each, 60ms apart, starting at 40ms |
+| Hero illustration | Rises in after the text | `.enter-aside` | 500ms, after 260ms |
+| Every band below the fold | Its content rises 12px and fades in as it enters the viewport, driven by scroll position | Automatic on `.section > .shell`; `.reveal` opts in anything else | Settled once the band is about a third of the way in |
+| Linked cards | Lift 3px, light shadow, border warms to champagne | `.card-lift` | 500ms |
+| FAQ answers and the mobile menu's sections | Open and close at their own height instead of snapping | Automatic on `<details>` | 420ms |
+| Between pages | Soft crossfade on a document navigation | `@view-transition` | 320ms |
+| Hero thermostat | Counts from 31 to 24, once | `.temp-readout` | 3.6s, after 0.6s |
+| Hero airflow | Dashed lines drift downward | `.airflow` | 4 to 5.6s, looping |
+| "Open now" dot | Slow pulse | `.pulse-dot` | 3.2s, looping |
+| Hover and focus elsewhere | Colour and border changes | Tailwind transitions | 300ms |
+| Menus and assistant | Open and close | Component transitions | 300 to 350ms |
+
+Two things that do not apply:
+
+- **Exempt from the scroll reveal**: the first band after a page header (`.page-hero + .section`)
+  and a band that opens `main` itself, such as the 404 page. They are part of the first view.
+- **The cross-page fade and the router.** `@view-transition` applies to document navigations: arriving
+  from outside, reloading, or any navigation with JavaScript off. A click on a `<Link>` is handled
+  by the Next.js router inside the page, so it does not trigger it; the page header's entrance
+  plays instead, which gives every page change a soft arrival. A React `<ViewTransition>` in each
+  page would extend the fade to router navigations if that is ever wanted.
+
+### Adding motion
+
+- Use the keyframes that exist (`rise-in`, `slide-in`) and the classes above before writing new ones.
+- Put anything new inside the reduced-motion query, and behind `@supports` if it needs a feature
+  that is not universal.
+- Never set an element hidden in its base style to "prepare" it for an animation.
+- Add a case to `tests/motion.spec.ts`.
+
+### Testing
+
+`playwright.config.ts` sets `reducedMotion: "reduce"` for every test, so contrast and axe audits
+read the settled page rather than a frame mid-animation. `tests/motion.spec.ts` switches motion
+back on and checks that it runs, that it ends fully visible, that the h1 never fades, that
+nothing scrolls sideways at 360px while it moves, that it works without JavaScript, and that
+nothing at all moves under reduced motion.
 
 ## Accessibility
 

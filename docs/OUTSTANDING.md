@@ -100,6 +100,7 @@ The area pages describe the buildings and cooling systems typical of each distri
 | Google Search Console and Bing Webmaster Tools | Submit the sitemap, watch indexing |
 | Update the Google Business Profile website link | Points to the new site, with matching name, address and phone |
 | Privacy-friendly analytics | Know which pages bring calls. None is installed, so no cookie banner is needed today |
+| Crossfade on internal link clicks | Today the soft cross-page fade runs on full page loads only; a click on an internal link replays the page header's entrance instead. Adding React's `<ViewTransition>` to each page would crossfade those clicks too. A small change, but it is script-driven, so it was left for your decision. See `DESIGN-SYSTEM.md`, Motion |
 | Call tracking | Measure phone leads |
 | Arabic version | A large share of Dubai searches are in Arabic. The structure allows it |
 | Shared rate-limit store | Needed only on multi-instance or serverless hosting. See `src/lib/rate-limit.ts` |

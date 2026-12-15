@@ -9,7 +9,7 @@ export function Hero() {
   return (
     <section className="on-dark overflow-hidden bg-navy">
       <div className="shell grid items-center gap-14 pt-14 pb-20 lg:grid-cols-[1.12fr_0.88fr] lg:gap-20 lg:pt-16 lg:pb-28">
-        <div>
+        <div className="enter">
           <OpenNow className="eyebrow" />
           <h1 className="t-display mt-6 max-w-[15ch]">
             Reliable AC Repair &amp; Maintenance Services in Dubai
@@ -72,7 +72,7 @@ export function Hero() {
           </ul>
         </div>
 
-        <CoolingScene />
+        <CoolingScene className="enter-aside" />
       </div>
     </section>
   );

@@ -32,8 +32,10 @@
 
   --ease-out-soft: cubic-bezier(0.22, 0.8, 0.26, 1);
 
-  /* The only shadow on the site, for the two panels that float above the page. */
+  /* The two panels that float above the page. */
   --shadow-float: 0 28px 64px -34px rgb(11 20 38 / 0.5);
+  /* A card lifted under the pointer. Lighter and closer than --shadow-float. */
+  --shadow-lift: 0 18px 38px -24px rgb(11 20 38 / 0.32);
 }
 
 @layer base {
@@ -389,6 +391,178 @@
   }
 }
 
+/* ===========================================================================
+   Motion
+   ---------------------------------------------------------------------------
+   Everything that moves sits inside @media (prefers-reduced-motion: no-preference).
+   A visitor who asks for less motion gets the settled page, which is also what the
+   tests read.
+
+   Two rules keep the content safe:
+   1. A hidden state only ever comes from a running animation, never from a base
+      style. Without CSS animation, without `animation-timeline: view()`, or with
+      the stylesheet half-applied, every element renders finished and visible.
+   2. Only `opacity` and `transform` are animated, so nothing reflows and the
+      layout cannot shift.
+   =========================================================================== */
+
+@media (prefers-reduced-motion: no-preference) {
+  /* --- Entrance ------------------------------------------------------------
+     The hero and the page headers bring their lines in one after another. */
+
+  @keyframes rise-in {
+    from {
+      opacity: 0;
+      transform: translateY(0.75rem);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  /* The h1 slides but never fades. It is the largest paint on most pages, and
+     starting it at zero opacity would push that paint back behind the animation. */
+  @keyframes slide-in {
+    from {
+      transform: translateY(0.75rem);
+    }
+    to {
+      transform: none;
+    }
+  }
+
+  .enter > * {
+    animation: rise-in 480ms var(--ease-out-soft) both;
+  }
+
+  .enter > h1 {
+    animation-name: slide-in;
+  }
+
+  .enter > :nth-child(1) {
+    animation-delay: 40ms;
+  }
+  .enter > :nth-child(2) {
+    animation-delay: 100ms;
+  }
+  .enter > :nth-child(3) {
+    animation-delay: 160ms;
+  }
+  .enter > :nth-child(4) {
+    animation-delay: 220ms;
+  }
+  .enter > :nth-child(5) {
+    animation-delay: 280ms;
+  }
+  .enter > :nth-child(6) {
+    animation-delay: 340ms;
+  }
+  .enter > :nth-child(7) {
+    animation-delay: 400ms;
+  }
+  .enter > :nth-child(n + 8) {
+    animation-delay: 460ms;
+  }
+
+  /* The hero illustration arrives last, after the text it belongs to. */
+  .enter-aside {
+    animation: rise-in 500ms var(--ease-out-soft) 260ms both;
+  }
+
+  /* --- Scroll reveal -------------------------------------------------------
+     Each band brings its own content up as it comes into view. The timeline is
+     the element's own progress through the viewport, so there is no observer and
+     no script. Browsers without `view()` skip the whole block and show the
+     finished page. */
+
+  @supports (animation-timeline: view()) {
+    .section > .shell,
+    .reveal {
+      animation-name: rise-in;
+      animation-timing-function: linear;
+      animation-fill-mode: both;
+      animation-timeline: view();
+      /* Settles early: by the time a third of the band has crossed the fold it is
+         already at full opacity, so no one reads part-faded text. A section taller
+         than the window measures its entry phase against the window, so a long
+         article settles just as quickly as a short band. */
+      animation-range: entry 0% entry 35%;
+    }
+
+    /* The band that opens a page is part of the first view. On a laptop it is already
+       half on screen when the page opens, and revealing it would leave its top lines
+       (a contact or booking form among them) part-faded until the visitor scrolled. */
+    main > .section:first-child > .shell,
+    .page-hero + .section > .shell {
+      animation-name: none;
+    }
+  }
+
+  /* --- Hover lift ----------------------------------------------------------
+     Transform and shadow only, so a card never changes the space it occupies. */
+
+  @media (hover: hover) {
+    .card-lift:hover {
+      transform: translateY(-0.1875rem);
+      box-shadow: var(--shadow-lift);
+    }
+  }
+
+  /* The same lift for a card reached by keyboard. */
+  .card-lift:focus-within {
+    transform: translateY(-0.1875rem);
+    box-shadow: var(--shadow-lift);
+  }
+
+  /* --- Details -------------------------------------------------------------
+     Native <details> opens and closes at its own height. Without
+     `interpolate-size` or `::details-content` the panel simply snaps, as it does
+     today. */
+
+  @supports (interpolate-size: allow-keywords) and selector(::details-content) {
+    details {
+      interpolate-size: allow-keywords;
+    }
+
+    details::details-content {
+      block-size: 0;
+      overflow: clip;
+      transition:
+        block-size 420ms var(--ease-out-soft),
+        content-visibility 420ms var(--ease-out-soft);
+      transition-behavior: allow-discrete;
+    }
+
+    details[open]::details-content {
+      block-size: auto;
+    }
+  }
+
+  /* --- Between pages -------------------------------------------------------
+     A soft crossfade on document navigations. A browser without cross-document view
+     transitions simply swaps the page, as before. Router (<Link>) navigations never
+     reach this; see DESIGN-SYSTEM.md, Motion. */
+
+  @view-transition {
+    navigation: auto;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 320ms;
+    animation-timing-function: var(--ease-out-soft);
+  }
+}
+
+/* A card's border keeps the colour transition it has always had; the lift above
+   adds transform and shadow to the same declaration so the two stay in step. */
+.card-lift {
+  transition-property: transform, box-shadow, border-color;
+  transition-duration: 500ms;
+  transition-timing-function: var(--ease-out-soft);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -398,6 +572,14 @@
   .airflow path,
   .pulse-dot {
     animation: none;
+  }
+
+  /* Nothing above is reachable under reduced motion, but a view transition can
+     still be started by the browser, so its animations are stopped here too. */
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
   }
 
   *,

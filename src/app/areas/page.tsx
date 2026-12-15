@@ -39,7 +39,7 @@ export default function AreasPage() {
               <li key={a.slug}>
                 <Link
                   href={areaPath(a.slug)}
-                  className="group flex h-full flex-col overflow-hidden rounded-lg border border-line transition-colors duration-500 ease-[var(--ease-out-soft)] hover:border-gold"
+                  className="group flex h-full flex-col overflow-hidden rounded-lg border border-line card-lift hover:border-gold"
                 >
                   <div className="aspect-[16/10] overflow-hidden bg-navy">
                     <AreaImage

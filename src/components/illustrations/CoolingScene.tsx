@@ -13,11 +13,13 @@ const flows = [-3, -2, -1, 0, 1, 2, 3].map((i) => {
  * reading falls from 31° to 24°. If a real photo is set in content/media.ts it replaces
  * the drawing and the thermostat card, which would read as a fake measurement over a real photo.
  */
-export function CoolingScene() {
+export function CoolingScene({ className = "" }: { className?: string }) {
   const photo = media.hero;
 
   return (
-    <div className="relative mx-auto aspect-[5/5.4] w-full max-w-[31rem] overflow-hidden rounded-lg border border-gold/25 bg-navy-800">
+    <div
+      className={`relative mx-auto aspect-[5/5.4] w-full max-w-[31rem] overflow-hidden rounded-lg border border-gold/25 bg-navy-800 ${className}`}
+    >
       {photo ? (
         <Image
           src={photo.src}

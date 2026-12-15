@@ -21,8 +21,8 @@ type Props = {
 /** Navy header band for every page except the homepage. */
 export function PageHero({ crumbs, title, lead, actions, whatsappMessage, bookHref, children }: Props) {
   return (
-    <section className="on-dark bg-navy">
-      <div className="shell pt-9 pb-16 lg:pt-12 lg:pb-24">
+    <section className="page-hero on-dark bg-navy">
+      <div className="shell enter pt-9 pb-16 lg:pt-12 lg:pb-24">
         <Breadcrumbs crumbs={crumbs} />
         <h1 className="t-h1 mt-10 max-w-[20ch] lg:mt-14">{title}</h1>
         <span className="rule-gold mt-8" aria-hidden="true" />

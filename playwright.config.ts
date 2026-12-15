@@ -14,6 +14,10 @@ export default defineConfig({
     baseURL: `http://localhost:${PORT}`,
     trace: "off",
     screenshot: "only-on-failure",
+    // Every test but tests/motion.spec.ts reads the settled page. Contrast and axe
+    // checks need the finished colours and positions, not a frame mid-animation.
+    // tests/motion.spec.ts opts back in with test.use({ reducedMotion: "no-preference" }).
+    reducedMotion: "reduce",
   },
   webServer: [
     {
